@@ -1,0 +1,35 @@
+---
+id: https://relaton.org/units/wmo/executive-council
+sdo:
+  ref: https://wmo.int
+  name: World Meteorological Organization
+  abbreviation: WMO
+kind:
+  scheme: wmo
+  concept: Executive Council
+  shared: executive-council
+  duration: standing
+names:
+- language: en
+  text: Executive Council
+status:
+- status: active
+  source:
+    feed: wmo-web
+    page: https://wmo.int/about-us/governance
+    at: '2026-12-06T07:43:59Z'
+    sha256: 0fb97af305ccfc6dfa6ae55deb2d87376f3e539c5a5376dfdc32e76623d848e5
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/wmo/congress
+scope:
+- language: en
+  text: The Executive Council is responsible for implementing the decisions of the
+    World Meteorological Congress. Its members act as representatives of the Organization
+    and not of particular Members.
+sources:
+- feed: wmo-web
+  page: https://wmo.int/about-us/governance
+  at: '2026-12-06T07:43:59Z'
+  sha256: 0fb97af305ccfc6dfa6ae55deb2d87376f3e539c5a5376dfdc32e76623d848e5

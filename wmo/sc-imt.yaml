@@ -1,0 +1,36 @@
+---
+id: https://relaton.org/units/wmo/sc-imt
+sdo:
+  ref: https://wmo.int
+  name: World Meteorological Organization
+  abbreviation: WMO
+kind:
+  scheme: wmo
+  concept: Standing Committee
+  shared: standing-committee
+  duration: standing
+identifiers:
+- scheme: wmo-abbreviation
+  notation: SC-IMT
+names:
+- language: en
+  text: Standing Committee on Information Management and Technology
+abbreviations:
+- language: en
+  text: SC-IMT
+status:
+- status: active
+  source:
+    feed: wmo-web
+    page: https://community.wmo.int/site/knowledge-hub/governance/infcom
+    at: '2026-12-06T07:44:08Z'
+    sha256: c2e891f48225658fd8d6ef3ab713a11104b797cdba481e133e8ba5513c1c435a
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/wmo/infcom
+sources:
+- feed: wmo-web
+  page: https://community.wmo.int/site/knowledge-hub/governance/infcom
+  at: '2026-12-06T07:44:08Z'
+  sha256: c2e891f48225658fd8d6ef3ab713a11104b797cdba481e133e8ba5513c1c435a

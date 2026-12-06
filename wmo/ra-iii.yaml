@@ -1,0 +1,36 @@
+---
+id: https://relaton.org/units/wmo/ra-iii
+sdo:
+  ref: https://wmo.int
+  name: World Meteorological Organization
+  abbreviation: WMO
+kind:
+  scheme: wmo
+  concept: Regional Association
+  shared: regional-association
+  duration: standing
+identifiers:
+- scheme: wmo-abbreviation
+  notation: RA III
+names:
+- language: en
+  text: Region III (South America)
+abbreviations:
+- language: en
+  text: RA III
+status:
+- status: active
+  source:
+    feed: wmo-web
+    page: https://wmo.int/about-us/governance
+    at: '2026-12-06T07:43:59Z'
+    sha256: 0fb97af305ccfc6dfa6ae55deb2d87376f3e539c5a5376dfdc32e76623d848e5
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/wmo/congress
+sources:
+- feed: wmo-web
+  page: https://wmo.int/about-us/governance
+  at: '2026-12-06T07:43:59Z'
+  sha256: 0fb97af305ccfc6dfa6ae55deb2d87376f3e539c5a5376dfdc32e76623d848e5
