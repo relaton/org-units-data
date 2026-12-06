@@ -1,0 +1,36 @@
+---
+id: https://relaton.org/units/csa/technical-committee-on-consumer-and-commercial-products
+sdo:
+  ref: https://www.csagroup.org
+  name: CSA Group
+kind:
+  scheme: csa
+  concept: Technical Committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: csa-committee-name
+  notation: Technical Committee on Consumer and Commercial Products
+names:
+- language: en
+  text: Technical Committee on Consumer and Commercial Products
+- language: fr
+  text: Comité technique CSA sur les produits commerciaux et grand public
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:52:08Z'
+  source:
+    feed: csa-scc-standardsdb-record
+    page: https://scc-ccn.ca/standardsdb/standards/4027804
+    at: '2026-12-06T07:52:08Z'
+    sha256: aa8f637ca2d2ba0e8b97a871ba5a6371631acbbd4d3da26650027c1a5f1389b0
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/csa/strategic-steering-committee-on-requirements-for-electrical-safety
+sources:
+- feed: csa-scc-standardsdb-record
+  page: https://scc-ccn.ca/standardsdb/standards/4027804
+  at: '2026-12-06T07:52:08Z'
+  sha256: aa8f637ca2d2ba0e8b97a871ba5a6371631acbbd4d3da26650027c1a5f1389b0

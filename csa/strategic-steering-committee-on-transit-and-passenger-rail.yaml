@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/csa/strategic-steering-committee-on-transit-and-passenger-rail
+sdo:
+  ref: https://www.csagroup.org
+  name: CSA Group
+kind:
+  scheme: csa
+  concept: Strategic Steering Committee
+  shared: steering-committee
+  duration: standing
+identifiers:
+- scheme: csa-committee-name
+  notation: Strategic Steering Committee on Transit and Passenger Rail
+names:
+- language: en
+  text: Strategic Steering Committee on Transit and Passenger Rail
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:58:26Z'
+  source:
+    feed: csa-transit-page
+    page: https://www.csagroup.org/standards/areas-of-focus/transit
+    at: '2026-12-06T07:58:26Z'
+    sha256: a12ee537fd091e6c76838bcdc409e95bf19eae0cedd3eedc4ab31d1d4579865f
+  certainty: inferred
+scope:
+- language: en
+  text: CSA has established a Strategic Steering Committee on Transit and Passenger
+    Rail, comprised of representatives of various interest groups involved in transit
+    planning, design, construction, and operations. This Steering Committee helps
+    guide standards initiatives and standards development in this sector.
+events:
+- type: formation
+  certainty: stated
+sources:
+- feed: csa-transit-page
+  page: https://www.csagroup.org/standards/areas-of-focus/transit
+  at: '2026-12-06T07:58:26Z'
+  sha256: a12ee537fd091e6c76838bcdc409e95bf19eae0cedd3eedc4ab31d1d4579865f
+- feed: org-units-research csa.md
+  at: '2026-12-05'
