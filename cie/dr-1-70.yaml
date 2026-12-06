@@ -1,0 +1,39 @@
+---
+id: https://relaton.org/units/cie/dr-1-70
+sdo:
+  ref: https://www.cie.co.at
+  name: CIE
+  abbreviation: CIE
+kind:
+  scheme: cie
+  concept: Reportership
+  shared: reportership
+  duration: time-bound
+identifiers:
+- scheme: cie-dr
+  notation: DR 1-70
+  canonical: true
+names:
+- language: en
+  text: Visual assessment methods of perceptual colour shifts in high-dynamic-range
+    (HDR) luminance conditions
+status:
+- status: active
+  source:
+    feed: cie-web
+    page: https://www.cie.co.at/technical-work/divisions/division1/reporters
+    at: '2026-12-06T07:44:53Z'
+    sha256: 0a62cf220d80627efdd12ec8bd3fd6b7747fc7b34a1656d1809887b8fbd69958
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/cie/div-1
+posts:
+- role: rapporteur
+  holder:
+    name: Jisoo Hwang
+sources:
+- feed: cie-web
+  page: https://www.cie.co.at/technical-work/divisions/division1/reporters
+  at: '2026-12-06T07:44:53Z'
+  sha256: 0a62cf220d80627efdd12ec8bd3fd6b7747fc7b34a1656d1809887b8fbd69958

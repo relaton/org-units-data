@@ -1,0 +1,34 @@
+---
+id: https://relaton.org/units/cie/tc-1-101
+sdo:
+  ref: https://www.cie.co.at
+  name: CIE
+  abbreviation: CIE
+kind:
+  scheme: cie
+  concept: Technical Committee
+  shared: technical-committee
+  duration: time-bound
+identifiers:
+- scheme: cie-tc
+  notation: 1-101
+  canonical: true
+names:
+- language: en
+  text: Influence of ipRGCs on brightness perception
+status:
+- status: active
+  source:
+    feed: cie-web
+    page: https://www.cie.co.at/technical-work/division/div1/technical-committees
+    at: '2026-12-06T07:44:51Z'
+    sha256: e31b8436389c990b1913c4e1d3e0f1a9c4418876650d66729578dd755d25266a
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/cie/div-1
+sources:
+- feed: cie-web
+  page: https://www.cie.co.at/technical-work/division/div1/technical-committees
+  at: '2026-12-06T07:44:51Z'
+  sha256: e31b8436389c990b1913c4e1d3e0f1a9c4418876650d66729578dd755d25266a
