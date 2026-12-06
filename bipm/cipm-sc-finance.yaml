@@ -1,0 +1,37 @@
+---
+id: https://relaton.org/units/bipm/cipm-sc-finance
+sdo:
+  ref: https://www.bipm.org
+  name: BIPM
+kind:
+  scheme: bipm
+  concept: CIPM Sub-Committee
+  shared: subcommittee
+  duration: standing
+identifiers:
+- scheme: bipm-abbreviation
+  notation: CIPM-SC-FINANCE
+names:
+- language: en
+  text: CIPM Sub-Committee on Finance
+abbreviations:
+- language: en
+  text: CIPM-SC-FINANCE
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:40:07Z'
+  source:
+    feed: bipm-cipm
+    page: https://www.bipm.org/en/committees/ci/cipm
+    at: '2026-12-06T07:40:07Z'
+    sha256: f442c9d9df853eaf6fb9548ad5623570ff3043119b24fb329f9ce1da3376c4bc
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/bipm/cipm
+sources:
+- feed: bipm-cipm
+  page: https://www.bipm.org/en/committees/ci/cipm
+  at: '2026-12-06T07:40:07Z'
+  sha256: f442c9d9df853eaf6fb9548ad5623570ff3043119b24fb329f9ce1da3376c4bc

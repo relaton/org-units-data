@@ -1,0 +1,86 @@
+---
+id: https://relaton.org/units/bipm/cctf
+sdo:
+  ref: https://www.bipm.org
+  name: BIPM
+kind:
+  scheme: bipm
+  concept: Consultative Committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: bipm-abbreviation
+  notation: CCDS
+  valid:
+    from: '1956'
+    to: '1997'
+- scheme: bipm-abbreviation
+  notation: CCTF
+  valid:
+    from: '1997'
+- scheme: bipm-url
+  notation: https://www.bipm.org/en/committees/cc/cctf
+  canonical: true
+names:
+- language: en
+  text: Consultative Committee for the Definition of the Second
+  valid:
+    from: '1956'
+    to: '1997'
+- language: en
+  text: Consultative Committee for Time and Frequency
+  valid:
+    from: '1997'
+abbreviations:
+- language: en
+  text: CCTF
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:40:03Z'
+  source:
+    feed: bipm-cctf
+    page: https://www.bipm.org/en/committees/cc/cctf
+    at: '2026-12-06T07:40:03Z'
+    sha256: 0d3c453fe61c39c1fa16ed042b238361042b7f23471806a23335628a53569e21
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/bipm/cipm
+posts:
+- role: president
+  holder:
+    name: Dr N. Dimarcq
+- role: executive-secretary
+  holder:
+    name: Dr P. Tavella
+charter:
+  document:
+    ref: https://www.bipm.org/documents/20126/258863167/CIPM-D-01.pdf/b1a4abb0-8d65-78fd-7e27-76aeb3c7d525
+    identifier: CIPM-D-01
+scope:
+- language: en
+  text: Present activities concern matters related to the definition and realization
+    of the second, establishment and diffusion of International Atomic Time (TAI)
+    and Coordinated Universal Time (UTC), and advice to the CIPM on matters related
+    to time and time scales.
+events:
+- type: formation
+  date: '1956'
+  certainty: stated
+- type: renaming
+  date: '1997'
+  decidedBy:
+    ref: https://relaton.org/units/bipm/cipm
+    name: Comité international des poids et mesures
+    abbreviation: CIPM
+  certainty: stated
+sources:
+- feed: bipm-cc-index
+  page: https://www.bipm.org/en/committees/cc
+  at: '2026-12-06T07:40:00Z'
+  sha256: 0244303dfaf4a9e2f9a31d39aa2593c7d0b2dafb6375353d4ed24b0691b803d9
+- feed: bipm-cctf
+  page: https://www.bipm.org/en/committees/cc/cctf
+  at: '2026-12-06T07:40:03Z'
+  sha256: 0d3c453fe61c39c1fa16ed042b238361042b7f23471806a23335628a53569e21

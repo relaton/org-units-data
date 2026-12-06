@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/bipm/cgpm
+sdo:
+  ref: https://www.bipm.org
+  name: BIPM
+kind:
+  scheme: bipm
+  concept: Conférence générale des poids et mesures
+  shared: general-assembly
+  duration: standing
+identifiers:
+- scheme: bipm-abbreviation
+  notation: CGPM
+- scheme: bipm-url
+  notation: https://www.bipm.org/en/committees/cg/cgpm
+  canonical: true
+names:
+- language: en
+  text: General Conference on Weights and Measures
+- language: fr
+  text: Conférence générale des poids et mesures
+abbreviations:
+- language: en
+  text: CGPM
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:40:12Z'
+  source:
+    feed: bipm-cgpm
+    page: https://www.bipm.org/en/committees/cg/cgpm
+    at: '2026-12-06T07:40:12Z'
+    sha256: fba428fca879c16a9020b1fb35b6a1c983f2ec3a890060703a39ce4485fb94a3
+  certainty: inferred
+sources:
+- feed: bipm-cgpm
+  page: https://www.bipm.org/en/committees/cg/cgpm
+  at: '2026-12-06T07:40:12Z'
+  sha256: fba428fca879c16a9020b1fb35b6a1c983f2ec3a890060703a39ce4485fb94a3
+- feed: org-units-research bipm.md
+  page: https://www.bipm.org/en/committees/cg/cgpm
+  at: '2026-12-05'

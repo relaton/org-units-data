@@ -1,0 +1,41 @@
+---
+id: https://relaton.org/units/bipm/cipm-stg-cenv
+sdo:
+  ref: https://www.bipm.org
+  name: BIPM
+kind:
+  scheme: bipm
+  concept: CIPM Sectoral Task Group
+  shared: task-group
+  duration: time-bound
+identifiers:
+- scheme: bipm-abbreviation
+  notation: CIPM-STG-CENV
+names:
+- language: en
+  text: CIPM Sectoral Task Group on Climate and Environment
+abbreviations:
+- language: en
+  text: CIPM-STG-CENV
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:40:07Z'
+  source:
+    feed: bipm-cipm
+    page: https://www.bipm.org/en/committees/ci/cipm
+    at: '2026-12-06T07:40:07Z'
+    sha256: f442c9d9df853eaf6fb9548ad5623570ff3043119b24fb329f9ce1da3376c4bc
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/bipm/cipm
+charter:
+  document:
+    ref: https://www.bipm.org/documents/20126/258863167/CIPM-D-01.pdf/b1a4abb0-8d65-78fd-7e27-76aeb3c7d525
+    identifier: CIPM-D-01
+sources:
+- feed: bipm-cipm
+  page: https://www.bipm.org/en/committees/ci/cipm
+  at: '2026-12-06T07:40:07Z'
+  sha256: f442c9d9df853eaf6fb9548ad5623570ff3043119b24fb329f9ce1da3376c4bc
