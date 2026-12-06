@@ -1,0 +1,36 @@
+---
+id: https://relaton.org/units/nist/cnst-nanofab
+sdo:
+  ref: https://www.nist.gov
+  name: NIST
+kind:
+  scheme: nist
+  concept: User Facility
+  shared: user-facility
+  duration: standing
+identifiers:
+- scheme: nist-unit-name
+  notation: CNST NanoFab
+names:
+- language: en
+  text: CNST NanoFab
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:38:38Z'
+  source:
+    feed: nist-itl
+    page: https://www.nist.gov/itl
+    at: '2026-12-06T07:38:38Z'
+    sha256: 6243c85fe1246e5db726ee0448054c11250b1f487b8bcf34920ffe6c670fb8ad
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/nist/laboratory-programs
+sources:
+- feed: nist-itl
+  page: https://www.nist.gov/itl
+  at: '2026-12-06T07:38:38Z'
+  sha256: 6243c85fe1246e5db726ee0448054c11250b1f487b8bcf34920ffe6c670fb8ad
+- feed: org-units-research nist.md
+  at: '2026-12-05'

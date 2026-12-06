@@ -1,0 +1,29 @@
+---
+id: https://relaton.org/units/nist/office-of-weights-and-measures
+sdo:
+  ref: https://www.nist.gov
+  name: NIST
+kind:
+  scheme: nist
+  concept: Office
+  shared: office
+  duration: standing
+identifiers:
+- scheme: nist-path
+  notation: pml/owm
+- scheme: nist-unit-name
+  notation: Office of Weights and Measures
+names:
+- language: en
+  text: Office of Weights and Measures
+status:
+- status: active
+  valid:
+    from: '2026-12-05'
+  source:
+    feed: org-units-research nist.md
+    at: '2026-12-05'
+  certainty: inferred
+sources:
+- feed: org-units-research nist.md
+  at: '2026-12-05'

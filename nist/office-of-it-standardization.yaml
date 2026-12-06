@@ -1,0 +1,36 @@
+---
+id: https://relaton.org/units/nist/office-of-it-standardization
+sdo:
+  ref: https://www.nist.gov
+  name: NIST
+kind:
+  scheme: nist
+  concept: Office
+  shared: office
+  duration: standing
+identifiers:
+- scheme: nist-unit-name
+  notation: Office of IT Standardization
+names:
+- language: en
+  text: Office of IT Standardization
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:38:39Z'
+  source:
+    feed: nist-itl-leadership
+    page: https://www.nist.gov/itl/about-itl/itl-leadership
+    at: '2026-12-06T07:38:39Z'
+    sha256: abd7e0d515124f39ea8a917272d69c84001ee04db0f2f65f224b4cdadb3f0478
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/nist/information-technology-laboratory
+sources:
+- feed: nist-itl-leadership
+  page: https://www.nist.gov/itl/about-itl/itl-leadership
+  at: '2026-12-06T07:38:39Z'
+  sha256: abd7e0d515124f39ea8a917272d69c84001ee04db0f2f65f224b4cdadb3f0478
+- feed: org-units-research nist.md
+  at: '2026-12-05'

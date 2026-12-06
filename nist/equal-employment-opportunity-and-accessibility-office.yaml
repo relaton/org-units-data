@@ -1,0 +1,39 @@
+---
+id: https://relaton.org/units/nist/equal-employment-opportunity-and-accessibility-office
+sdo:
+  ref: https://www.nist.gov
+  name: NIST
+kind:
+  scheme: nist
+  concept: Office
+  shared: office
+  duration: standing
+identifiers:
+- scheme: nist-path
+  notation: associate-director-management-resources/equal-employment-opportunity-and-accessibility-office
+- scheme: nist-unit-name
+  notation: Equal Employment Opportunity and Accessibility Office
+names:
+- language: en
+  text: Equal Employment Opportunity and Accessibility Office
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:38:37Z'
+  source:
+    feed: nist-organization-structure
+    page: https://www.nist.gov/director/nist-organization-structure
+    at: '2026-12-06T07:38:37Z'
+    sha256: 27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/nist/management-resources
+posts:
+- holder:
+    name: Jeremy Lawson
+sources:
+- feed: nist-organization-structure
+  page: https://www.nist.gov/director/nist-organization-structure
+  at: '2026-12-06T07:38:37Z'
+  sha256: 27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63
