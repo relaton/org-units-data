@@ -1,0 +1,255 @@
+---
+id: https://relaton.org/units/3gpp/CT6
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: C6
+- scheme: 3gpp-url-code
+  notation: TSG-WG--C6
+names:
+- language: en
+  text: Smart Card Application Aspects
+abbreviations:
+- language: en
+  text: CT6
+status:
+- status: active
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/core-network-terminals-ct
+    at: '2026-12-06T06:17:19Z'
+    sha256: 7921fac4ee69e96aeb09aac9b62977279401f192fd89a69f807943bc82a679f2
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/CT
+posts:
+- role: convener
+  holder:
+    name: BARNES, Nigel
+  term:
+    from: '2005-03-11'
+    to: '2005-08-09'
+- role: chair
+  holder:
+    name: BARNES, Nigel
+  term:
+    from: '2005-08-09'
+    to: '2007-08-21'
+- role: chair
+  holder:
+    name: BARNES, Nigel
+  term:
+    from: '2007-08-21'
+    to: '2009-03-11'
+- role: chair
+  holder:
+    name: KRUSE, Heiko
+  term:
+    from: '2009-09-04'
+    to: '2011-11-20'
+- role: chair
+  holder:
+    name: KRUSE, Heiko
+  term:
+    from: '2011-11-20'
+    to: '2013-11-15'
+- role: chair
+  holder:
+    name: JOLIVET, Paul
+  term:
+    from: '2013-11-15'
+    to: '2015-11-20'
+- role: chair
+  holder:
+    name: JOLIVET, Paul
+  term:
+    from: '2015-11-20'
+    to: '2017-08-22'
+- role: chair
+  holder:
+    name: KRUSE, Heiko
+  term:
+    from: '2017-08-22'
+    to: '2018-01-01'
+- role: chair
+  holder:
+    name: KRUSE, Heiko
+  term:
+    from: '2018-01-10'
+    to: '2021-05-24'
+- role: chair
+  holder:
+    name: KRUSE, Heiko
+  term:
+    from: '2021-05-25'
+    to: '2023-05-26'
+- role: chair
+  holder:
+    name: KRUSE, Heiko
+  term:
+    from: '2023-05-26'
+    to: '2025-05-23'
+- role: chair
+  holder:
+    name: KRUSE, Heiko
+  term:
+    from: '2025-05-24'
+- role: vice-chair
+  holder:
+    name: JOLIVET, Paul
+  term:
+    from: '2005-08-09'
+    to: '2007-08-21'
+- role: vice-chair
+  holder:
+    name: DIETZE, Claus
+  term:
+    from: '2005-08-09'
+    to: '2007-08-21'
+- role: vice-chair
+  holder:
+    name: DIETZE, Claus
+  term:
+    from: '2007-08-21'
+    to: '2008-03-12'
+- role: vice-chair
+  holder:
+    name: JOLIVET, Paul
+  term:
+    from: '2007-08-21'
+    to: '2009-09-04'
+- role: vice-chair
+  holder:
+    name: KRUSE, Heiko
+  term:
+    from: '2008-08-26'
+    to: '2009-09-04'
+- role: vice-chair
+  holder:
+    name: JOLIVET, Paul
+  term:
+    from: '2009-09-04'
+    to: '2011-11-20'
+- role: vice-chair
+  holder:
+    name: PRATONE, Davide
+  term:
+    from: '2009-09-04'
+    to: '2011-11-20'
+- role: vice-chair
+  holder:
+    name: PRATONE, Davide
+  term:
+    from: '2011-11-20'
+    to: '2013-11-15'
+- role: vice-chair
+  holder:
+    name: JOLIVET, Paul
+  term:
+    from: '2011-11-20'
+    to: '2013-11-15'
+- role: vice-chair
+  holder:
+    name: KRUSE, Heiko
+  term:
+    from: '2013-11-15'
+    to: '2015-11-20'
+- role: vice-chair
+  holder:
+    name: BERIONNE, Michele
+  term:
+    from: '2013-11-15'
+    to: '2015-11-20'
+- role: vice-chair
+  holder:
+    name: BERIONNE, Michele
+  term:
+    from: '2015-11-20'
+    to: '2017-12-01'
+- role: vice-chair
+  holder:
+    name: KRUSE, Heiko
+  term:
+    from: '2015-11-20'
+    to: '2017-08-22'
+- role: vice-chair
+  holder:
+    name: PHAN, Ly Thanh
+  term:
+    from: '2017-12-01'
+    to: '2019-11-15'
+- role: vice-chair
+  holder:
+    name: PHAN, Ly Thanh
+  term:
+    from: '2019-11-16'
+    to: '2020-01-28'
+- role: vice-chair
+  holder:
+    name: PHAN, Ly-Thanh
+  term:
+    from: '2020-01-29'
+    to: '2021-11-19'
+- role: vice-chair
+  holder:
+    name: PHAN, Ly-Thanh
+  term:
+    from: '2023-11-14'
+    to: '2025-11-21'
+- role: vice-chair
+  holder:
+    name: ZHOU, Daiwei
+  term:
+    from: '2025-11-21'
+- role: secretary
+  holder:
+    name: THOMASEN, Gert
+  term:
+    from: '2005-03-11'
+    to: '2005-05-02'
+- role: secretary
+  holder:
+    name: LENHART, Gaby
+  term:
+    from: '2005-05-02'
+    to: '2007-05-02'
+- role: secretary
+  holder:
+    name: POPE, Maurice
+  term:
+    from: '2007-05-09'
+    to: '2007-09-17'
+- role: secretary
+  holder:
+    name: PIEDNOIR, Xavier
+  term:
+    from: '2007-09-17'
+    to: '2017-02-06'
+- role: secretary
+  holder:
+    name: MKINSI, Hakim
+  term:
+    from: '2017-02-06'
+    to: '2019-02-28'
+- role: secretary
+  holder:
+    name: KYMALAINEN, Kimmo
+  term:
+    from: '2020-01-02'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/core-network-terminals-ct
+  at: '2026-12-06T06:17:19Z'
+  sha256: 7921fac4ee69e96aeb09aac9b62977279401f192fd89a69f807943bc82a679f2
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--C6--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: 252415025a8142cd71876b8a76ffe79bccd408e2f30fd9c152546f7142aef6c1

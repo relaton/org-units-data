@@ -1,0 +1,826 @@
+{
+  "code": "PCG",
+  "group": "3GPP PCG",
+  "officials": [
+    {
+      "elected": "1999-03-04",
+      "ended": "2001-01-01",
+      "name": "ROSENBROCK, Karl Heinz",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-01-01",
+      "ended": "2003-12-31",
+      "name": "CHATTERJEE, Asok",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-01-01",
+      "ended": "2005-01-01",
+      "name": "WEE, Kyu-Jin",
+      "op": "TTC",
+      "organization": "TTC",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-01-01",
+      "ended": "2005-12-31",
+      "name": "ROSENBROCK, Karl Heinz",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2006-01-01",
+      "ended": "2006-12-31",
+      "name": "CHATTERJEE, Asok",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-01-01",
+      "ended": "2007-12-31",
+      "name": "ZHIQIN, Wang",
+      "op": "ETSI",
+      "organization": "CATR",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2008-01-01",
+      "ended": "2008-12-31",
+      "name": "WEIGEL, Walter",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2009-01-01",
+      "ended": "2009-12-31",
+      "name": "CHATTERJEE, Asok",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2010-01-01",
+      "ended": "2010-12-31",
+      "name": "SATOH, Kohei",
+      "op": "ARIB",
+      "organization": "ARIB",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2011-01-01",
+      "ended": "2011-06-30",
+      "name": "WEIGEL, Walter",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Chair",
+      "remarks": "Retired at end of contract as DG ETSI"
+    },
+    {
+      "elected": "2012-01-01",
+      "ended": "2012-12-31",
+      "name": "CHATTERJEE, Asok",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2014-01-31",
+      "ended": "2015-01-01",
+      "name": "ROMERO, Luis Jorge",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2015-01-15",
+      "ended": "2016-01-01",
+      "name": "MILLER, Susan",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Chair",
+      "remarks": "Appointed at 3GPP/PCG#33(14)17"
+    },
+    {
+      "elected": "2016-01-01",
+      "ended": "2016-12-31",
+      "name": "ZHIQIN, Wang",
+      "op": "CCSA",
+      "organization": "CCSA",
+      "position": "Chair",
+      "remarks": "Appointed at 3GPP/PCG#35(15)12"
+    },
+    {
+      "elected": "2017-01-01",
+      "ended": "2017-12-31",
+      "name": "ROMERO, Luis Jorge",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Chair",
+      "remarks": "Re-appointed PCG#37"
+    },
+    {
+      "elected": "2018-01-01",
+      "ended": "2018-12-31",
+      "name": "MILLER, Susan",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Chair",
+      "remarks": "Appointed at 3GPP/PCG#39(17)07"
+    },
+    {
+      "elected": "2019-01-01",
+      "ended": "2019-12-31",
+      "name": "ZHIQIN, Wang",
+      "op": "CCSA",
+      "organization": "CCSA",
+      "position": "Chair",
+      "remarks": "Appointed at 3GPP/PCG#41(18)12"
+    },
+    {
+      "elected": "2020-01-01",
+      "ended": "2020-12-31",
+      "name": "ROMERO, Luis Jorge",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Chair",
+      "remarks": "Re-appointed at 3GPP/PCG#43(19)13"
+    },
+    {
+      "elected": "2021-01-01",
+      "ended": "2021-12-31",
+      "name": "MILLER, Susan",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Chair",
+      "remarks": "Appointed at 3GPP/PCG#45(20)12"
+    },
+    {
+      "elected": "2022-01-01",
+      "ended": "2022-12-31",
+      "name": "SUBRAMANIAM, N Ganapathy",
+      "op": "TSDSI",
+      "organization": "TSDSI",
+      "position": "Chair",
+      "remarks": "Appointed at 3GPP/PCG#47(21)14"
+    },
+    {
+      "elected": "2023-01-01",
+      "ended": "2023-12-31",
+      "name": "ROMERO, Luis Jorge",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Chair",
+      "remarks": "Appointed at 3GPP/PCG#49(22)11"
+    },
+    {
+      "elected": "2024-01-01",
+      "ended": "2025-12-31",
+      "name": "MILLER, Susan",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Chair",
+      "remarks": "Appointed at 3GPP/PCG#51(23)13"
+    },
+    {
+      "elected": "2025-01-01",
+      "ended": "2025-12-31",
+      "name": "NISHIOKA, Seiji",
+      "op": "ARIB",
+      "organization": "ARIB",
+      "position": "Chair",
+      "remarks": "Appinted at PCG#53"
+    },
+    {
+      "elected": "2026-01-01",
+      "ended": "(current)",
+      "name": "ELLSBERGER, Jan",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Chair",
+      "remarks": "Appointed at PCG#55"
+    },
+    {
+      "elected": "1999-03-04",
+      "ended": "2001-01-01",
+      "name": "CHATTERJEE, Asok",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-04",
+      "ended": "2001-09-05",
+      "name": "SASAKI, Akio",
+      "op": "ARIB",
+      "organization": "ARIB",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-01-01",
+      "ended": "2002-01-01",
+      "name": "ROSENBROCK, Karl Heinz",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-01-01",
+      "ended": "2003-12-31",
+      "name": "HORISAKI, Nobuhiro",
+      "op": "TTC",
+      "organization": "TTC",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-01-01",
+      "ended": "2005-12-31",
+      "name": "CHATTERJEE, Asok",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": "Re-appointed 2005-01-01"
+    },
+    {
+      "elected": "2005-01-01",
+      "ended": "2005-12-31",
+      "name": "SATOH, Kohei",
+      "op": "ARIB",
+      "organization": "ARIB",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2006-01-01",
+      "ended": "2006-06-30",
+      "name": "ROSENBROCK, Karl Heinz",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": "Retired as CEO of ETSI"
+    },
+    {
+      "elected": "2006-01-01",
+      "ended": "2006-12-31",
+      "name": "ZHIQIN, Wang",
+      "op": "ETSI",
+      "organization": "CATR",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-01-01",
+      "ended": "2007-12-31",
+      "name": "CHATTERJEE, Asok",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-01-01",
+      "ended": "2007-12-31",
+      "name": "WEIGEL, Walter",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2008-01-01",
+      "ended": "2008-12-31",
+      "name": "CHATTERJEE, Asok",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2008-01-01",
+      "ended": "2008-12-31",
+      "name": "SATOH, Kohei",
+      "op": "ARIB",
+      "organization": "ARIB",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2009-01-01",
+      "ended": "2009-12-31",
+      "name": "CHIN, Byoung-Moon",
+      "op": "TTA",
+      "organization": "TTA",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2009-01-01",
+      "ended": "2009-12-31",
+      "name": "WEIGEL, Walter",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2010-01-01",
+      "ended": "2010-12-31",
+      "name": "WEIGEL, Walter",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2010-01-01",
+      "ended": "2010-01-01",
+      "name": "CHATTERJEE, Asok",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2011-01-01",
+      "ended": "2012-01-01",
+      "name": "CHATTERJEE, Asok",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2011-01-01",
+      "ended": "2012-01-01",
+      "name": "CHIN, Byoung-Moon",
+      "op": "TTA",
+      "organization": "TTA",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2011-01-01",
+      "ended": "2012-01-01",
+      "name": "SHIGETA, Noriyuki",
+      "op": "TTC",
+      "organization": "TTC",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2012-01-01",
+      "ended": "2012-12-31",
+      "name": "WANG, Zhiqin",
+      "op": "CCSA",
+      "organization": "CCSA",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2012-01-01",
+      "ended": "2012-12-31",
+      "name": "SATOH, Kohei",
+      "op": "ARIB",
+      "organization": "ARIB",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2012-01-01",
+      "ended": "2012-12-31",
+      "name": "ROMERO, Luis Jorge",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2013-01-01",
+      "ended": "2013-07-31",
+      "name": "CHATTERJEE, Asok",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": "Retired as Ho(3GPP)D of ATIS"
+    },
+    {
+      "elected": "2013-01-01",
+      "ended": "2014-01-31",
+      "name": "ROMERO, Luis Jorge",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2013-01-01",
+      "ended": "2014-01-31",
+      "name": "SHIGETA, Noriyuki",
+      "op": "TTC",
+      "organization": "TTC",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2014-01-31",
+      "ended": "2015-01-01",
+      "name": "MILLER, Susan",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2014-01-31",
+      "ended": "2015-01-01",
+      "name": "SATOH, Kohei",
+      "op": "ARIB",
+      "organization": "ARIB",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2014-01-31",
+      "ended": "2015-01-01",
+      "name": "ZHIQIN, Wang",
+      "op": "ETSI",
+      "organization": "CATR",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2015-01-15",
+      "ended": "2016-01-01",
+      "name": "ROMERO, Luis Jorge",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#33(14)17"
+    },
+    {
+      "elected": "2015-01-15",
+      "ended": "2016-01-01",
+      "name": "WEE, Kyu-jin",
+      "op": "TTA",
+      "organization": "TTA",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#33(14)17"
+    },
+    {
+      "elected": "2015-01-15",
+      "ended": "2016-01-01",
+      "name": "KANAYA, Manabu",
+      "op": "TTC",
+      "organization": "TTC",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#33(14)17"
+    },
+    {
+      "elected": "2016-01-01",
+      "ended": "2016-12-01",
+      "name": "MILLER, Susan",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#35(15)12"
+    },
+    {
+      "elected": "2016-01-01",
+      "ended": "2016-12-31",
+      "name": "ISHIDA, Yoshihide",
+      "op": "ARIB",
+      "organization": "ARIB",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#35(15)12"
+    },
+    {
+      "elected": "2016-01-01",
+      "ended": "2016-12-31",
+      "name": "ROMERO, Luis Jorge",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#35(15)12"
+    },
+    {
+      "elected": "2017-01-01",
+      "ended": "2017-12-31",
+      "name": "MILLER, Susan",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": "Re-appointed PCG#37"
+    },
+    {
+      "elected": "2017-01-01",
+      "ended": "2017-12-31",
+      "name": "LEE, Keun Ku",
+      "op": "TTA",
+      "organization": "TTA",
+      "position": "Vice Chair",
+      "remarks": "Appointed PCG#37"
+    },
+    {
+      "elected": "2017-01-01",
+      "ended": "2017-12-31",
+      "name": "KARANDIKAR, Abhay",
+      "op": "TSDSI",
+      "organization": "TSDSI",
+      "position": "Vice Chair",
+      "remarks": "Appointed PCG#37"
+    },
+    {
+      "elected": "2018-01-01",
+      "ended": "2018-12-31",
+      "name": "INADA, Shuichi",
+      "op": "TTC",
+      "organization": "TTC",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#39(17)07"
+    },
+    {
+      "elected": "2018-01-01",
+      "ended": "2018-12-31",
+      "name": "ZHIQIN, Wang",
+      "op": "CCSA",
+      "organization": "CCSA",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#39(17)07"
+    },
+    {
+      "elected": "2018-01-01",
+      "ended": "2018-12-31",
+      "name": "ROMERO, Luis Jorge",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#39(17)07"
+    },
+    {
+      "elected": "2019-01-01",
+      "ended": "2019-12-31",
+      "name": "ROMERO, Luis Jorge",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": "Re-appointed at 3GPP/PCG#41"
+    },
+    {
+      "elected": "2019-01-01",
+      "ended": "2019-12-31",
+      "name": "NISHIOKA, Seiji",
+      "op": "ARIB",
+      "organization": "ARIB",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#41(18)12"
+    },
+    {
+      "elected": "2019-01-01",
+      "ended": "2019-12-31",
+      "name": "MILLER, Susan",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG(18)12"
+    },
+    {
+      "elected": "2020-01-01",
+      "ended": "2020-12-31",
+      "name": "MILLER, Susan",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": "Re-appointed at 3GPP/PCG#43(19)13"
+    },
+    {
+      "elected": "2020-01-01",
+      "ended": "2020-12-31",
+      "name": "KOO, Kyoung Cheol",
+      "op": "TTA",
+      "organization": "TTA",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#43(19)13"
+    },
+    {
+      "elected": "2020-01-01",
+      "ended": "2020-12-31",
+      "name": "NATARAJAN, Mohanram",
+      "op": "TSDSI",
+      "organization": "TSDSI",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#43(19)13"
+    },
+    {
+      "elected": "2021-01-01",
+      "ended": "2021-12-31",
+      "name": "NISHIOKA, Seiji",
+      "op": "ARIB",
+      "organization": "ARIB",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#45(20)12"
+    },
+    {
+      "elected": "2021-01-01",
+      "ended": "2021-12-31",
+      "name": "ROMERO, Luis Jorge",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#45(20)12"
+    },
+    {
+      "elected": "2021-01-08",
+      "ended": "2021-12-31",
+      "name": "ZHIQIN, Wang",
+      "op": "CCSA",
+      "organization": "CCSA",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#45(20)12"
+    },
+    {
+      "elected": "2022-01-01",
+      "ended": "2022-12-31",
+      "name": "KOO, Kyoung Cheol",
+      "op": "TTA",
+      "organization": "TTA",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#47(21)14"
+    },
+    {
+      "elected": "2022-01-01",
+      "ended": "2022-12-31",
+      "name": "MILLER, Susan",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#47(21)14"
+    },
+    {
+      "elected": "2022-01-01",
+      "ended": "2022-12-31",
+      "name": "ROMERO, Luis Jorge",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#47(21)14"
+    },
+    {
+      "elected": "2023-01-01",
+      "ended": "2023-12-31",
+      "name": "MILLER, Susan",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#49(22)11"
+    },
+    {
+      "elected": "2023-01-01",
+      "ended": "2023-12-31",
+      "name": "ZHIQIN, Wang",
+      "op": "CCSA",
+      "organization": "CCSA",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#49(22)11"
+    },
+    {
+      "elected": "2023-01-01",
+      "ended": "2023-12-31",
+      "name": "SUBRAMANIAM, N Ganapathy",
+      "op": "TSDSI",
+      "organization": "TSDSI",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#49(22)11"
+    },
+    {
+      "elected": "2024-01-01",
+      "ended": "2024-12-31",
+      "name": "TAJIRI, Nobuyuki",
+      "op": "TTC",
+      "organization": "TTC",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#51(23)13"
+    },
+    {
+      "elected": "2024-01-01",
+      "ended": "2024-02-09",
+      "name": "KOO, Kyoung Cheol",
+      "op": "TTA",
+      "organization": "TTA",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#51(23)13 Appointed to a new role in TTA, replaced by Dr. Daejoong (DJ) Kim"
+    },
+    {
+      "elected": "2024-01-01",
+      "ended": "2024-06-30",
+      "name": "ROMERO, Luis Jorge",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": "Appointed at 3GPP/PCG#51(23)13. End of DG mandate on 30/06/2024"
+    },
+    {
+      "elected": "2024-02-02",
+      "ended": "2024-12-31",
+      "name": "KIM, Daejung",
+      "op": "TTA",
+      "organization": "TTA",
+      "position": "Vice Chair",
+      "remarks": "Appointed by correspondence in January 2024"
+    },
+    {
+      "elected": "2024-09-01",
+      "ended": "2025-12-31",
+      "name": "ELLSBERGER, Jan",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": "Appointed by correspondence on 30 August 2024"
+    },
+    {
+      "elected": "2025-01-01",
+      "ended": "2025-12-31",
+      "name": "WANG, Zhiqin",
+      "op": "CCSA",
+      "organization": "CCSA",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2025-01-01",
+      "ended": "2025-12-31",
+      "name": "MILLER, Susan",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": "Appinted at PCG#53"
+    },
+    {
+      "elected": "2026-01-01",
+      "ended": "(current)",
+      "name": "MILLER, Susan",
+      "op": "ATIS",
+      "organization": "ATIS",
+      "position": "Vice Chair",
+      "remarks": "Appointed at PCG#55"
+    },
+    {
+      "elected": "2026-01-01",
+      "ended": "(current)",
+      "name": "NISHIOKA, Seiji",
+      "op": "ARIB",
+      "organization": "ARIB",
+      "position": "Vice Chair",
+      "remarks": "Appointed at PCG#55"
+    },
+    {
+      "elected": "2026-01-01",
+      "ended": "(current)",
+      "name": "JAMADAGNI N.S, Satish",
+      "op": "TSDSI",
+      "organization": "TSDSI",
+      "position": "Vice Chair",
+      "remarks": "Appointed at PCG#55"
+    },
+    {
+      "elected": "1999-03-04",
+      "ended": "2023-07-03",
+      "name": "SCRASE, Adrian",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2023-07-04",
+      "ended": "(current)",
+      "name": "TOUFIK, Issam",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--PCG--officialsHistory.htm"
+}

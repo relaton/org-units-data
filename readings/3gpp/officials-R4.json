@@ -1,0 +1,511 @@
+{
+  "code": "R4",
+  "group": "3GPP RAN 4",
+  "officials": [
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-02-15",
+      "name": "BENN, Howard",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Convenor",
+      "remarks": "0"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2005-09-02",
+      "name": "BENN, Howard",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Convenor",
+      "remarks": "elected chairman of new RAN4 at #36"
+    },
+    {
+      "elected": "2001-02-19",
+      "ended": "2005-03-11",
+      "name": "BENN, Howard",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Chair",
+      "remarks": "elected at RAN4#2 15-19/02/99 to 2001/02/18 and re"
+    },
+    {
+      "elected": "2005-08-22",
+      "ended": "2007-08-22",
+      "name": "BENN, Howard",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Chair",
+      "remarks": "re-elected at R4#36"
+    },
+    {
+      "elected": "2007-08-21",
+      "ended": "2009-08-28",
+      "name": "NAKAMURA, Takaharu",
+      "op": "ARIB",
+      "organization": "1FINITY Inc.",
+      "position": "Chair",
+      "remarks": "elected at RAN4#44"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "NAKAMURA, Takaharu",
+      "op": "ARIB",
+      "organization": "1FINITY Inc.",
+      "position": "Chair",
+      "remarks": "re-elected at RAN4#52"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2011-11-20",
+      "name": "ZHANG, Dawei",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Chair",
+      "remarks": "elected RAN4#60"
+    },
+    {
+      "elected": "2011-11-20",
+      "ended": "2013-11-15",
+      "name": "SÄYNÄJÄKANGAS, Tuomo",
+      "op": "ETSI",
+      "organization": "Nokia Networks Oy",
+      "position": "Chair",
+      "remarks": "elected at RAN4#61"
+    },
+    {
+      "elected": "2013-11-05",
+      "ended": "2015-11-20",
+      "name": "SÄYNÄJÄKANGAS, Tuomo",
+      "op": "ETSI",
+      "organization": "Nokia Networks Oy",
+      "position": "Chair",
+      "remarks": "re-elected at RAN4#69"
+    },
+    {
+      "elected": "2015-11-20",
+      "ended": "2017-12-01",
+      "name": "ZHOU, Xutao",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Chair",
+      "remarks": "elected at RAN4#77"
+    },
+    {
+      "elected": "2017-12-01",
+      "ended": "2019-11-22",
+      "name": "ZHOU, Xutao",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Chair",
+      "remarks": "re-elected at R4#85 (2nd term)"
+    },
+    {
+      "elected": "2019-11-23",
+      "ended": "2020-10-02",
+      "name": "CHEN, Xiang (Steven)",
+      "op": "ETSI",
+      "organization": "Futurewei",
+      "position": "Chair",
+      "remarks": "elected at R4#93"
+    },
+    {
+      "elected": "2020-10-02",
+      "ended": "2021-04-21",
+      "name": "CHEN, Xiang (Steven)",
+      "op": "ETSI",
+      "organization": "Apple (UK) Limited",
+      "position": "Chair",
+      "remarks": "Elected 23.11.2019 but changed company 02.10.20"
+    },
+    {
+      "elected": "2021-04-22",
+      "ended": "2023-04-21",
+      "name": "DAI, Xizeng",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "elected at RAN4#98-bis-e"
+    },
+    {
+      "elected": "2023-04-21",
+      "ended": "2025-04-11",
+      "name": "DAI, Xizeng",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "re-elected at RAN4#106-bis-e (2nd term)"
+    },
+    {
+      "elected": "2025-04-12",
+      "ended": "(current)",
+      "name": "TANG, Yang",
+      "op": "ATIS",
+      "organization": "Apple Inc",
+      "position": "Chair",
+      "remarks": "Elected at RAN4#114-bis"
+    },
+    {
+      "elected": "1999-02-15",
+      "ended": "2001-02-19",
+      "name": "FUKUDA, Eisuke",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN4#2 15-19/02/99"
+    },
+    {
+      "elected": "2001-02-19",
+      "ended": "2007-08-21",
+      "name": "NAKAMURA, Takaharu",
+      "op": "ARIB",
+      "organization": "1FINITY Inc.",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN4#16; re-elected #36"
+    },
+    {
+      "elected": "2005-08-22",
+      "ended": "2007-08-22",
+      "name": "NAKAMURA, Takaharu",
+      "op": "ARIB",
+      "organization": "1FINITY Inc.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at R4#36"
+    },
+    {
+      "elected": "2005-09-02",
+      "ended": "2007-08-22",
+      "name": "NG, Man Hung",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent Telecom Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN4#16"
+    },
+    {
+      "elected": "2007-08-22",
+      "ended": "2009-08-28",
+      "name": "FERNANDES, Edgar",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN4#44"
+    },
+    {
+      "elected": "2007-08-23",
+      "ended": "2009-08-28",
+      "name": "GRANT, Marc",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN4#44"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "FERNANDES, Edgar",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN4#52"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2010-06-23",
+      "name": "BERGLJUNG, Christian",
+      "op": "ETSI",
+      "organization": "ST-Ericsson SA",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN4#52 - (23.06.10) Changed company fr"
+    },
+    {
+      "elected": "2010-06-23",
+      "ended": "2010-08-27",
+      "name": "BERGLJUNG, Christian",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "Elected 28.08.2009 but changed company (23.06.2010"
+    },
+    {
+      "elected": "2010-08-27",
+      "ended": "2011-08-27",
+      "name": "ZHANG, Dawei",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN4#56"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2013-08-23",
+      "name": "JI, Tingfang",
+      "op": "ETSI",
+      "organization": "Qualcomm Germany",
+      "position": "Vice Chair",
+      "remarks": "elected RAN4#60"
+    },
+    {
+      "elected": "2011-10-14",
+      "ended": "2013-10-11",
+      "name": "CHEN, Xiang (Steven)",
+      "op": "ATIS",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN4#60bis"
+    },
+    {
+      "elected": "2013-08-24",
+      "ended": "2015-08-28",
+      "name": "JI, Tingfang",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN4#68"
+    },
+    {
+      "elected": "2013-10-11",
+      "ended": "2015-08-28",
+      "name": "CHEN, Xiang (Steven)",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN4#68bis"
+    },
+    {
+      "elected": "2015-08-28",
+      "ended": "2017-08-21",
+      "name": "DAI, Xizeng",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN4#76"
+    },
+    {
+      "elected": "2015-08-28",
+      "ended": "2017-08-21",
+      "name": "UMEDA, Hiromasa",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN4#76"
+    },
+    {
+      "elected": "2017-08-21",
+      "ended": "2019-08-30",
+      "name": "UMEDA, Hiromasa",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN4#84"
+    },
+    {
+      "elected": "2017-08-21",
+      "ended": "2019-08-30",
+      "name": "DAI, Xizeng",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN4#84"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-08-27",
+      "name": "CHERVYAKOV, Andrey",
+      "op": "ATIS",
+      "organization": "Intel",
+      "position": "Vice Chair",
+      "remarks": "elected at R4#92b"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-08-27",
+      "name": "QUI, Haijie",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at R4#92b"
+    },
+    {
+      "elected": "2021-08-27",
+      "ended": "2023-08-25",
+      "name": "QUI, Haijie",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at R4-100-e 2nd term"
+    },
+    {
+      "elected": "2021-08-27",
+      "ended": "2023-08-25",
+      "name": "CHERVYAKOV, Andrey",
+      "op": "ATIS",
+      "organization": "Intel",
+      "position": "Vice Chair",
+      "remarks": "re-elected at R4-100-e 2nd term"
+    },
+    {
+      "elected": "2023-08-25",
+      "ended": "2025-08-29",
+      "name": "FONG, Gene",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN4#108"
+    },
+    {
+      "elected": "2023-08-25",
+      "ended": "2025-08-29",
+      "name": "YANG, Shan",
+      "op": "CCSA",
+      "organization": "China Telecom Corporation Ltd.",
+      "position": "Vice Chair",
+      "remarks": "Elected at R4#108"
+    },
+    {
+      "elected": "2025-08-30",
+      "ended": "(current)",
+      "name": "YANG, Shan",
+      "op": "CCSA",
+      "organization": "China Telecom Corporation Ltd.",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at RAN4#116 (2nd term)"
+    },
+    {
+      "elected": "2025-08-30",
+      "ended": "(current)",
+      "name": "FONG, Gene",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at RAN4#116 (2nd term)"
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-08",
+      "name": "SHARPE, Michael",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-10-15",
+      "ended": "2000-08-31",
+      "name": "WILLIAMS, David Hugh",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2000-08-31",
+      "ended": "2006-09-27",
+      "name": "GUTIERREZ MIGUELEZ, Cesar",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2006-09-27",
+      "ended": "2007-09-17",
+      "name": "THOMASEN, Gert",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-09-17",
+      "ended": "2009-11-01",
+      "name": "SESIA, Stefania",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2009-11-01",
+      "ended": "2016-09-28",
+      "name": "TOUFIK, Issam",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2016-09-28",
+      "ended": "2017-01-01",
+      "name": "KORHONEN, Juha",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2016-11-22",
+      "ended": "2017-03-01",
+      "name": "MEREDITH, John M",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "For NR ad hoc mtg 2017-01 only"
+    },
+    {
+      "elected": "2017-01-01",
+      "ended": "2019-12-31",
+      "name": "OH, Kyoungseok",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2020-01-01",
+      "ended": "2021-02-23",
+      "name": "SUNELL, Kai-Erik",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2020-01-22",
+      "ended": "2020-06-01",
+      "name": "JO, Young Ik",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2021-02-23",
+      "ended": "2025-09-29",
+      "name": "TAYLOR, Carolyn",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "Taking over RAN1 from 1st October 2025"
+    },
+    {
+      "elected": "2024-09-23",
+      "ended": "(current)",
+      "name": "LIAN, Jin",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2025-11-03",
+      "ended": "(current)",
+      "name": "OH, Kyoungseok",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--R4--officialsHistory.htm"
+}

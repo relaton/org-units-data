@@ -1,0 +1,67 @@
+{
+  "groups": [
+    {
+      "_heading": "3GPP RAN",
+      "acronym": "RAN",
+      "code": "RP",
+      "kind": "Technical Specification Group",
+      "name": "Radio Access Network",
+      "urlCode": "TSG-WG--RP"
+    },
+    {
+      "_heading": "3GPP RAN 1",
+      "acronym": "RAN1",
+      "code": "R1",
+      "kind": "Working Group",
+      "name": "Radio Layer 1 (Physical Layer)",
+      "parent": "RAN",
+      "urlCode": "TSG-WG--R1"
+    },
+    {
+      "_heading": "3GPP RAN 2",
+      "acronym": "RAN2",
+      "code": "R2",
+      "kind": "Working Group",
+      "name": "Radio Layer 2 and Radio Layer 3 Radio Resource Control",
+      "parent": "RAN",
+      "urlCode": "TSG-WG--R2"
+    },
+    {
+      "_heading": "3GPP RAN 3",
+      "acronym": "RAN3",
+      "code": "R3",
+      "kind": "Working Group",
+      "name": "UTRAN/E-UTRAN/NG-RAN Architecture and Related Network Interfaces",
+      "parent": "RAN",
+      "urlCode": "TSG-WG--R3"
+    },
+    {
+      "_heading": "3GPP RAN 4",
+      "acronym": "RAN4",
+      "code": "R4",
+      "kind": "Working Group",
+      "name": "Radio Performance and Protocol Aspects",
+      "parent": "RAN",
+      "urlCode": "TSG-WG--R4"
+    },
+    {
+      "_heading": "3GPP RAN 5",
+      "acronym": "RAN5",
+      "code": "R5",
+      "kind": "Working Group",
+      "name": "RAN5 – Mobile Terminal Conformance Testing",
+      "parent": "RAN",
+      "urlCode": "TSG-WG--R5"
+    },
+    {
+      "_heading": "3GPP RAN AHG-ITU",
+      "acronym": "RAN AH1",
+      "code": "Ritu",
+      "kind": "Ad hoc group",
+      "name": "TSG RAN ITU-R Ad Hoc",
+      "parent": "RAN",
+      "urlCode": "TSG-WG--Ritu"
+    }
+  ],
+  "page": "https://www.3gpp.org/3gpp-groups/radio-access-networks-ran"
+}

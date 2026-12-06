@@ -1,0 +1,52 @@
+{
+  "code": "R6",
+  "group": "3GPP RAN 6",
+  "officials": [
+    {
+      "elected": "2016-06-16",
+      "ended": "2016-11-18",
+      "name": "HOFMANN, Juergen",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Convenor",
+      "remarks": "Appointed at TSG RAN#72"
+    },
+    {
+      "elected": "2016-11-18",
+      "ended": "2018-11-16",
+      "name": "HOFMANN, Juergen",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "Elected at RAN6#02"
+    },
+    {
+      "elected": "2018-11-16",
+      "ended": "2020-08-10",
+      "name": "HOFMANN, Juergen",
+      "op": "ETSI",
+      "organization": "Nokia Germany",
+      "position": "Chair",
+      "remarks": "Re-elected at RAN6#10"
+    },
+    {
+      "elected": "2016-06-16",
+      "ended": "2019-12-31",
+      "name": "USAI, Paolino",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "0"
+    },
+    {
+      "elected": "2020-01-07",
+      "ended": "2020-08-10",
+      "name": "KRAUSE, Joern",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--R6--officialsHistory.htm"
+}

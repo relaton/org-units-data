@@ -1,0 +1,115 @@
+{
+  "code": "T1",
+  "group": "3GPP T 1",
+  "officials": [
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "THOMAS, Rémi",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-02-08",
+      "ended": "2003-02-14",
+      "name": "NIELSEN, Bjarke",
+      "op": "ETSI",
+      "organization": "Qualcomm Germany",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-02-14",
+      "ended": "2005-03-11",
+      "name": "BROWN, Phillip",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Chair",
+      "remarks": "elected at T1#18"
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2001-02-08",
+      "name": "GEORGE, Peter R.",
+      "op": "ETSI",
+      "organization": "Anritsu EMEA Ltd",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-02-08",
+      "ended": "2003-02-14",
+      "name": "GEORGE, Peter R.",
+      "op": "ETSI",
+      "organization": "Anritsu EMEA Ltd",
+      "position": "Vice Chair",
+      "remarks": "1999/03/01 1st election"
+    },
+    {
+      "elected": "2001-02-08",
+      "ended": "2003-02-14",
+      "name": "NAKAGOMI, Hisashi",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-02-14",
+      "ended": "2005-03-11",
+      "name": "NAKAGOMI, Hisashi",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "relected at T1#18"
+    },
+    {
+      "elected": "2003-02-14",
+      "ended": "2005-03-11",
+      "name": "FOX, Daniel",
+      "op": "ETSI",
+      "organization": "Anritsu EMEA Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at T1#18"
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "ZOICAS, Adrian",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2003-06-30",
+      "name": "SALMERON, Lidia",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-07-01",
+      "ended": "2005-02-14",
+      "name": "SULTAN, Alain",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "final hand over to Baev at TP-27"
+    },
+    {
+      "elected": "2005-02-14",
+      "ended": "2005-03-11",
+      "name": "BAEV, Stoyan",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--T1--officialsHistory.htm"
+}

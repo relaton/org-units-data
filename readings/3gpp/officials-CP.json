@@ -1,0 +1,448 @@
+{
+  "code": "CP",
+  "group": "3GPP CT",
+  "officials": [
+    {
+      "elected": "2005-03-11",
+      "ended": "2007-03-07",
+      "name": "HIETALAHTI, Hannu",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "elected at RAN#27"
+    },
+    {
+      "elected": "2007-03-07",
+      "ended": "2009-03-06",
+      "name": "HIETALAHTI, Hannu",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "re-elected at CT#35"
+    },
+    {
+      "elected": "2009-03-06",
+      "ended": "2011-03-18",
+      "name": "HIETALAHTI, Hannu",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "re-elected at CT#43"
+    },
+    {
+      "elected": "2011-03-18",
+      "ended": "2013-04-03",
+      "name": "MONRAD, Atle",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "elected at RAN#51"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-28",
+      "name": "MONRAD, Atle",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected at CT#59"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2017-03-07",
+      "name": "MAYER, Georg",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "elected at CT#67"
+    },
+    {
+      "elected": "2017-03-07",
+      "ended": "2019-03-19",
+      "name": "MAYER, Georg",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "re-elected at CT#75"
+    },
+    {
+      "elected": "2019-03-19",
+      "ended": "2021-04-27",
+      "name": "MORAND, Lionel",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Chair",
+      "remarks": "elected at CT#83"
+    },
+    {
+      "elected": "2021-04-28",
+      "ended": "2023-04-28",
+      "name": "MORAND, Lionel",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Chair",
+      "remarks": "re-elected at CT#91-e 2nd term"
+    },
+    {
+      "elected": "2023-04-28",
+      "ended": "2025-03-14",
+      "name": "SCHMITT, Peter",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "Elected at CT#99"
+    },
+    {
+      "elected": "2025-03-14",
+      "ended": "(current)",
+      "name": "SCHMITT, Peter",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "Re-elected at CT#107 (second term)"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2007-03-07",
+      "name": "MECROW, Steve",
+      "op": "ETSI",
+      "organization": "Telefonica Germany GmbH",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN#27"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2007-03-07",
+      "name": "JONES, Gary",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN#27"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2007-03-07",
+      "name": "NODA, Aki",
+      "op": "TTC",
+      "organization": "1Finity",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN#27"
+    },
+    {
+      "elected": "2007-03-07",
+      "ended": "2009-03-06",
+      "name": "NODA, Aki",
+      "op": "TTC",
+      "organization": "1Finity",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT#35"
+    },
+    {
+      "elected": "2007-03-07",
+      "ended": "2009-03-06",
+      "name": "JONES, Gary",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT#35"
+    },
+    {
+      "elected": "2007-03-07",
+      "ended": "2009-03-06",
+      "name": "SHARP, Iain",
+      "op": "ETSI",
+      "organization": "GENBAND TELECOMMUNICATIONS",
+      "position": "Vice Chair",
+      "remarks": "elected at CT#35"
+    },
+    {
+      "elected": "2009-03-06",
+      "ended": "2011-03-18",
+      "name": "FARHOUMAND, Rouzbeh",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at CT#43"
+    },
+    {
+      "elected": "2009-03-06",
+      "ended": "2011-03-18",
+      "name": "MARCHETTO, Luisa",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "elected at CT#43"
+    },
+    {
+      "elected": "2009-03-06",
+      "ended": "2011-03-18",
+      "name": "NEAL, Adrian",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Vice Chair",
+      "remarks": "elected at CT#43"
+    },
+    {
+      "elected": "2011-03-18",
+      "ended": "2013-04-03",
+      "name": "MARCHETTO, Luisa",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#51"
+    },
+    {
+      "elected": "2011-03-18",
+      "ended": "2013-04-03",
+      "name": "FARHOUMAND, Rouzbeh",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#51"
+    },
+    {
+      "elected": "2011-03-18",
+      "ended": "2013-04-03",
+      "name": "KIM, Ki Young",
+      "op": "TTA",
+      "organization": "LG Electronics Inc.",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN#51"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-25",
+      "name": "DOLLY, Martin",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT#59"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-28",
+      "name": "NISHIDA, Katsutoshi",
+      "op": "TTC",
+      "organization": "NTT DOCOMO INC.",
+      "position": "Vice Chair",
+      "remarks": "Ekected at CT#59"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-28",
+      "name": "NEAL, Adrian",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT#59"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2017-03-07",
+      "name": "MINOKUCHI, Atsushi",
+      "op": "TTC",
+      "organization": "NTT DOCOMO INC.",
+      "position": "Vice Chair",
+      "remarks": "elected at CT#59"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2016-03-29",
+      "name": "BERRY, Nigel. H",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Vice Chair",
+      "remarks": "elected at CT#67"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2017-03-07",
+      "name": "DOLLY, Martin",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT#59"
+    },
+    {
+      "elected": "2016-03-29",
+      "ended": "2016-11-08",
+      "name": "BERRY, Nigel. H",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "Acquisition of ALU by Nokia - End of term March 2017"
+    },
+    {
+      "elected": "2016-11-08",
+      "ended": "2017-03-07",
+      "name": "BERRY, Nigel. H",
+      "op": "ETSI",
+      "organization": "Nokia Germany",
+      "position": "Vice Chair",
+      "remarks": "Acquisition of ALU by Nokia - End of term March 2017"
+    },
+    {
+      "elected": "2017-03-07",
+      "ended": "2019-03-19",
+      "name": "ACHTER, Johannes",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "elected at CT#75"
+    },
+    {
+      "elected": "2017-03-07",
+      "ended": "2019-03-19",
+      "name": "MINOKUCHI, Atsushi",
+      "op": "TTC",
+      "organization": "NTT DOCOMO INC.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT#75"
+    },
+    {
+      "elected": "2017-03-07",
+      "ended": "2019-03-19",
+      "name": "AGHILI, Behrouz",
+      "op": "ATIS",
+      "organization": "InterDigital Communications",
+      "position": "Vice Chair",
+      "remarks": "elected at CT#75"
+    },
+    {
+      "elected": "2019-03-19",
+      "ended": "2021-04-27",
+      "name": "AGHILI, Behrouz",
+      "op": "ATIS",
+      "organization": "InterDigital Communications",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT#83"
+    },
+    {
+      "elected": "2019-03-19",
+      "ended": "2021-04-27",
+      "name": "AI, Ming",
+      "op": "CCSA",
+      "organization": "CATT",
+      "position": "Vice Chair",
+      "remarks": "elected at CT#83"
+    },
+    {
+      "elected": "2019-03-19",
+      "ended": "2021-04-27",
+      "name": "ACHTER, Johannes",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT#83"
+    },
+    {
+      "elected": "2021-04-28",
+      "ended": "2023-04-28",
+      "name": "AI, Ming",
+      "op": "CCSA",
+      "organization": "CATT",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT#91-e 2nd term"
+    },
+    {
+      "elected": "2021-04-28",
+      "ended": "2023-04-27",
+      "name": "MONRAD, Atle",
+      "op": "ETSI",
+      "organization": "InterDigital, Europe, Ltd.",
+      "position": "Vice Chair",
+      "remarks": "elected at CT#91-e"
+    },
+    {
+      "elected": "2021-04-28",
+      "ended": "2023-04-27",
+      "name": "CHIN, ChenHo",
+      "op": "ETSI",
+      "organization": "OPPO",
+      "position": "Vice Chair",
+      "remarks": "elected at CT#91-e"
+    },
+    {
+      "elected": "2023-04-28",
+      "ended": "2025-03-14",
+      "name": "CHIN, ChenHo",
+      "op": "ETSI",
+      "organization": "OPPO",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT#99 2nd term."
+    },
+    {
+      "elected": "2023-04-28",
+      "ended": "2024-06-21",
+      "name": "MONRAD, Atle",
+      "op": "ATIS",
+      "organization": "InterDigital Communications",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT#99 2nd term. Stepped down from CT VC as elected Chair of SA6. Replaced by Mr. Hiroshi ISHIKAWA"
+    },
+    {
+      "elected": "2023-04-28",
+      "ended": "2025-03-14",
+      "name": "LONG, Biao",
+      "op": "CCSA",
+      "organization": "China Telecom Corporation Ltd.",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT#99"
+    },
+    {
+      "elected": "2024-06-22",
+      "ended": "2025-03-14",
+      "name": "ISHIKAWA, Hiroshi",
+      "op": "TTC",
+      "organization": "NTT DOCOMO INC.",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT#104 (special election)"
+    },
+    {
+      "elected": "2025-03-15",
+      "ended": "(current)",
+      "name": "ISHIKAWA, Hiroshi",
+      "op": "TTC",
+      "organization": "NTT DOCOMO INC.",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT#107"
+    },
+    {
+      "elected": "2025-03-15",
+      "ended": "(current)",
+      "name": "LONG, Biao",
+      "op": "CCSA",
+      "organization": "China Telecom Corporation Ltd.",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at CT#107 (second term)"
+    },
+    {
+      "elected": "2025-03-15",
+      "ended": "(current)",
+      "name": "PIROARD, Francois",
+      "op": "ETSI",
+      "organization": "Airbus",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT#107"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2019-12-31",
+      "name": "KYMALAINEN, Kimmo",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2020-01-02",
+      "ended": "(current)",
+      "name": "KYMALAINEN, Kimmo",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--CP--officialsHistory.htm"
+}

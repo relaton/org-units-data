@@ -1,0 +1,115 @@
+{
+  "code": "T2",
+  "group": "3GPP T 2",
+  "officials": [
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "HOLLEY, Kevin",
+      "op": "ETSI",
+      "organization": "BT Group Plc",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2001-05-15",
+      "name": "HOLLEY, Kevin",
+      "op": "ETSI",
+      "organization": "BT Group Plc",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-05-12",
+      "ended": "2005-03-11",
+      "name": "HARRIS, Ian",
+      "op": "ETSI",
+      "organization": "BlackBerry UK Limited",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2001-05-15",
+      "name": "SHIMIZU, Toshihiro",
+      "op": "ETSI",
+      "organization": "Panasonic (PMCDE)",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2001-05-15",
+      "name": "NEUMANN, Peter",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-05-15",
+      "ended": "2003-05-12",
+      "name": "NEUMANN, Peter",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "1st election 1999/03/01"
+    },
+    {
+      "elected": "2001-05-15",
+      "ended": "2003-05-12",
+      "name": "BRATT, Gunilla",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-05-12",
+      "ended": "2005-03-11",
+      "name": "VOSKAR, Paul",
+      "op": "ETSI",
+      "organization": "NOKIA UK R&D Ltd",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-04-19",
+      "ended": "2005-03-11",
+      "name": "VOTE, Nicola",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "ZOICAS, Adrian",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2004-12-31",
+      "name": "RODERMUND, Friedhelm",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-01-01",
+      "ended": "2005-03-11",
+      "name": "HAN, Seung Don",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--T2--officialsHistory.htm"
+}

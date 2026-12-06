@@ -9,6 +9,8 @@ iso/<numeric id>.yaml      one record per unit, named by the number the body giv
 ietf/<acronym>.yaml
 iec/<FSP_ORG_ID or reference slug>.yaml
 cen/<FSP_ORG_ID>.yaml
+3gpp/<acronym>.yaml
+readings/3gpp/             the page readings a register was generated from, where the body publishes no data feed
 ```
 
 A record carries the unit's identity (`id`, a register URI under `https://relaton.org/units/<body>/<key>`), its kind in the shared scheme, its identifiers with the body's notation kept whole, its names, every status assignment with the date it applies from and its certainty, its parents (units, or the body itself as an organization), its members, posts, secretariat, liaisons, charter, scope, events, and for every fact the source it was read from with the fetch time and the digest of what was read.
@@ -36,6 +38,7 @@ A unit present in the previous snapshot and absent from the new one keeps its re
 | IETF | 1356 | datatracker `group` API, 1614 groups (258 held by the exclusions scheme as not units) | 2026-12-06T04:39:07Z | f162244792 |
 | IEC | 372 | the committee list and its disbanded table, read from the Internet Archive capture of 2026-07-15 13:00:50 UTC (`https://web.archive.org/web/20260715130050id_/https://www.iec.ch/technical-committees-and-subcommittees`; the live page answers a WAF challenge): 222 current and 150 disbanded rows, transcribed as the parser reads them | 2026-12-06 | 0bb0d457bd |
 | CEN and CENELEC | 1065 | the APEX register read live with a session: 617 active rows and the 448 disbanded rows with their notes | 2026-12-06 | 0bb0d457bd |
+| 3GPP | 34 | the TSG and working group pages, the Closed Groups page, the PCG and MCC pages and the 33 histories of officials, read as 39 page readings (`readings/3gpp/`, fetched 2026-12-06T06:14:27Z): 1,137 officer posts | 2026-12-06T06:14:27Z | dc33b6cd18 |
 
 The text of a record is the text of the feed as published: a title a body publishes between quotation marks is carried between quotation marks.
 

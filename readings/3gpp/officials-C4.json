@@ -1,0 +1,367 @@
+{
+  "code": "C4",
+  "group": "3GPP CT 4",
+  "officials": [
+    {
+      "elected": "2005-03-11",
+      "ended": "2005-08-31",
+      "name": "SCHMITT, Peter",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2007-08-21",
+      "name": "SCHMITT, Peter",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-08-21",
+      "ended": "2009-08-28",
+      "name": "SCHMITT, Peter",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "re-elected at CT1#48"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "SCHMITT, Peter",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "re-elected at CT4#45"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2012-04-30",
+      "name": "SCHMITT, Peter",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "re-elected at CT4#54"
+    },
+    {
+      "elected": "2012-08-10",
+      "ended": "2014-07-18",
+      "name": "BERRY, Nigel. H",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "elected at CT4#58"
+    },
+    {
+      "elected": "2014-07-19",
+      "ended": "2016-03-29",
+      "name": "BERRY, Nigel. H",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "re-elected at CT4#66"
+    },
+    {
+      "elected": "2016-03-29",
+      "ended": "2016-07-29",
+      "name": "BERRY, Nigel. H",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "Acquisition of ALU by NOKIA - End of term July 2016"
+    },
+    {
+      "elected": "2016-07-30",
+      "ended": "2018-07-13",
+      "name": "MORAND, Lionel",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Chair",
+      "remarks": "Elected at CT4#74"
+    },
+    {
+      "elected": "2018-07-13",
+      "ended": "2019-04-12",
+      "name": "MORAND, Lionel",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Chair",
+      "remarks": "re-elected at CT4#85bis"
+    },
+    {
+      "elected": "2019-04-15",
+      "ended": "2021-04-23",
+      "name": "SCHMITT, Peter",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "Elected at CT4#90"
+    },
+    {
+      "elected": "2021-04-23",
+      "ended": "2023-04-21",
+      "name": "SCHMITT, Peter",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "re-elected at C4#103-e 2nd term"
+    },
+    {
+      "elected": "2023-04-21",
+      "ended": "2025-04-11",
+      "name": "SONG, Yue",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Chair",
+      "remarks": "Elected at CT4#115-e"
+    },
+    {
+      "elected": "2025-04-12",
+      "ended": "(current)",
+      "name": "SONG, Yue",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Chair",
+      "remarks": "re-elected at CT4#128 (second term)"
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2007-08-21",
+      "name": "WILD, Peter A.",
+      "op": "ETSI",
+      "organization": "Vodafone GmbH",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2007-08-21",
+      "name": "TAMURA, Toshiyuki",
+      "op": "TTC",
+      "organization": "NEC Corporation.",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-08-21",
+      "ended": "2008-08-28",
+      "name": "TAMURA, Toshiyuki",
+      "op": "TTC",
+      "organization": "NEC Corporation.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT4#48"
+    },
+    {
+      "elected": "2007-08-21",
+      "ended": "2009-08-28",
+      "name": "WILD, Peter A.",
+      "op": "ETSI",
+      "organization": "Vodafone GmbH",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT4#48"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "BERRY, Nigel. H",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "elected at CT4#45"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "HUTTON, David",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Vice Chair",
+      "remarks": "elected at CT4#45"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2012-02-21",
+      "name": "HUTTON, David",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT4#54"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2012-08-10",
+      "name": "BERRY, Nigel. H",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT4#54"
+    },
+    {
+      "elected": "2012-05-21",
+      "ended": "2014-05-23",
+      "name": "MORAND, Lionel",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Vice Chair",
+      "remarks": "elected CT4#57"
+    },
+    {
+      "elected": "2012-11-12",
+      "ended": "2014-11-21",
+      "name": "KOZA, Yvette",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "elected at CT4#59"
+    },
+    {
+      "elected": "2014-05-23",
+      "ended": "2016-07-29",
+      "name": "MORAND, Lionel",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT4#65"
+    },
+    {
+      "elected": "2014-11-21",
+      "ended": "2016-11-18",
+      "name": "KOZA, Yvette",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT#67"
+    },
+    {
+      "elected": "2016-07-30",
+      "ended": "2018-07-13",
+      "name": "SCHMITT, Peter",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT4#74"
+    },
+    {
+      "elected": "2016-11-18",
+      "ended": "2018-11-30",
+      "name": "KOZA, Yvette",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT#75"
+    },
+    {
+      "elected": "2018-07-13",
+      "ended": "2019-05-17",
+      "name": "SCHMITT, Peter",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT4#85bis"
+    },
+    {
+      "elected": "2018-11-30",
+      "ended": "2021-04-23",
+      "name": "SONG, Yue",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at CT4#87"
+    },
+    {
+      "elected": "2019-05-18",
+      "ended": "2021-04-23",
+      "name": "KOZA, Yvette",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "elected at CT4#91"
+    },
+    {
+      "elected": "2021-04-23",
+      "ended": "2023-04-21",
+      "name": "SONG, Yue",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at C4#103-e 2nd term"
+    },
+    {
+      "elected": "2021-04-23",
+      "ended": "2023-04-21",
+      "name": "ISHIKAWA, Hiroshi",
+      "op": "TTC",
+      "organization": "NTT DOCOMO INC.",
+      "position": "Vice Chair",
+      "remarks": "elected at C4#103-e"
+    },
+    {
+      "elected": "2023-04-21",
+      "ended": "2025-04-11",
+      "name": "ISHIKAWA, Hiroshi",
+      "op": "TTC",
+      "organization": "NTT DOCOMO INC.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT4#115-e 2nd term"
+    },
+    {
+      "elected": "2023-04-21",
+      "ended": "2025-04-11",
+      "name": "LI, Zhijun",
+      "op": "ETSI",
+      "organization": "ZTE Corporation",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT4#115-e"
+    },
+    {
+      "elected": "2025-04-12",
+      "ended": "(current)",
+      "name": "LI, Zhijun",
+      "op": "ETSI",
+      "organization": "ZTE Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT4#128 (second term)"
+    },
+    {
+      "elected": "2025-04-12",
+      "ended": "(current)",
+      "name": "ASKERUP, Anders",
+      "op": "ATIS",
+      "organization": "Cisco Systems",
+      "position": "Vice Chair",
+      "remarks": "elected at CT4#128"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2019-12-31",
+      "name": "KYMALAINEN, Kimmo",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2018-07-05",
+      "ended": "2018-07-31",
+      "name": "KRAUSE, Joern",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "One meeting only"
+    },
+    {
+      "elected": "2020-01-02",
+      "ended": "(current)",
+      "name": "KYMALAINEN, Kimmo",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--C4--officialsHistory.htm"
+}

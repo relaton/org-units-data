@@ -1,0 +1,205 @@
+{
+  "code": "S6",
+  "group": "3GPP SA 6",
+  "officials": [
+    {
+      "elected": "2015-02-25",
+      "ended": "2016-02-05",
+      "name": "HOWELL, Andrew",
+      "op": "ETSI",
+      "organization": "HOME OFFICE",
+      "position": "Chair",
+      "remarks": "Appointed at TSG SA#65, elected at SA6#2"
+    },
+    {
+      "elected": "2016-02-07",
+      "ended": "2018-02-23",
+      "name": "LAIR, Yannick",
+      "op": "TTA",
+      "organization": "LG Electronics Inc.",
+      "position": "Chair",
+      "remarks": "Elected at SA6#09"
+    },
+    {
+      "elected": "2018-02-26",
+      "ended": "2018-03-09",
+      "name": "LAIR, Yannick",
+      "op": "ETSI",
+      "organization": "Nokia UK",
+      "position": "Chair",
+      "remarks": "For SA6#22 only"
+    },
+    {
+      "elected": "2018-03-10",
+      "ended": "2020-02-28",
+      "name": "CHITTURI, Suresh",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Chair",
+      "remarks": "Elected at SA6#22"
+    },
+    {
+      "elected": "2020-02-28",
+      "ended": "2022-02-22",
+      "name": "CHITTURI, Suresh",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Chair",
+      "remarks": "Re-elected SA6#36-e (2nd term)"
+    },
+    {
+      "elected": "2022-02-22",
+      "ended": "2024-03-01",
+      "name": "SOLOWAY, Alan",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Chair",
+      "remarks": "Elected at SA6#47-e End of mandate on March 2024"
+    },
+    {
+      "elected": "2024-03-01",
+      "ended": "2026-02-09",
+      "name": "MONRAD, Atle",
+      "op": "ATIS",
+      "organization": "InterDigital Communications",
+      "position": "Chair",
+      "remarks": "Elected at SA6#59"
+    },
+    {
+      "elected": "2026-02-10",
+      "ended": "(current)",
+      "name": "MONRAD, Atle",
+      "op": "ATIS",
+      "organization": "InterDigital Communications",
+      "position": "Chair",
+      "remarks": "Re-elected at SA6#71 (2nd term)"
+    },
+    {
+      "elected": "2015-02-25",
+      "ended": "2017-02-17",
+      "name": "CHITTURI, Suresh",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA6#2"
+    },
+    {
+      "elected": "2015-02-26",
+      "ended": "2017-02-17",
+      "name": "CHATER-LEA, David",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA6#2"
+    },
+    {
+      "elected": "2017-02-18",
+      "ended": "2019-03-01",
+      "name": "CHATER-LEA, David",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Vice Chair",
+      "remarks": "Re-elected 2nd Term at SA6#15"
+    },
+    {
+      "elected": "2017-02-18",
+      "ended": "2018-03-09",
+      "name": "CHITTURI, Suresh",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "Re-elected 2nd Term at SA6#15"
+    },
+    {
+      "elected": "2018-04-17",
+      "ended": "2021-04-20",
+      "name": "SOLOWAY, Alan",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA6#23"
+    },
+    {
+      "elected": "2019-02-26",
+      "ended": "2021-04-20",
+      "name": "VIALEN, Jukka",
+      "op": "ETSI",
+      "organization": "Airbus",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA6#29"
+    },
+    {
+      "elected": "2021-04-20",
+      "ended": "2023-04-21",
+      "name": "VIALEN, Jukka",
+      "op": "ETSI",
+      "organization": "Airbus",
+      "position": "Vice Chair",
+      "remarks": "re-elected SA6#42bis-e 2nd term"
+    },
+    {
+      "elected": "2021-04-20",
+      "ended": "2022-02-22",
+      "name": "SOLOWAY, Alan",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "re-elected SA6#42bis-e 2nd term"
+    },
+    {
+      "elected": "2022-07-02",
+      "ended": "2024-08-23",
+      "name": "PATTAN, Basavaraj (Basu)",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA6#49-bis-e"
+    },
+    {
+      "elected": "2023-04-21",
+      "ended": "2025-04-11",
+      "name": "VIALEN, Jukka",
+      "op": "ETSI",
+      "organization": "Airbus",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at SA6#54-e (3rd term)"
+    },
+    {
+      "elected": "2024-08-24",
+      "ended": "2026-08-28",
+      "name": "PATTAN, Basavaraj (Basu)",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at SA6#62 (2nd term)"
+    },
+    {
+      "elected": "2025-04-12",
+      "ended": "(current)",
+      "name": "VIALEN, Jukka",
+      "op": "ETSI",
+      "organization": "Airbus",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at SA6#66 (4th term)"
+    },
+    {
+      "elected": "2026-08-29",
+      "ended": "(current)",
+      "name": "PATEROMICHELAKIS, Emmanouil",
+      "op": "CCSA",
+      "organization": "Lenovo (Beijing) Ltd",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA6#74"
+    },
+    {
+      "elected": "2014-12-12",
+      "ended": "(current)",
+      "name": "MATTSSON, Bernt",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--S6--officialsHistory.htm"
+}

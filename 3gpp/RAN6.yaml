@@ -1,0 +1,80 @@
+---
+id: https://relaton.org/units/3gpp/RAN6
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: R6
+- scheme: 3gpp-url-code
+  notation: TSG-WG--r6
+names:
+- language: en
+  text: GERAN and UTRAN radio and protocol
+abbreviations:
+- language: en
+  text: RAN6
+status:
+- status: concluded
+  valid:
+    from: 2020-06
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/closed-groups
+    at: '2026-12-06T06:17:19Z'
+    sha256: 14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/RAN
+posts:
+- role: convener
+  holder:
+    name: HOFMANN, Juergen
+  term:
+    from: '2016-06-16'
+    to: '2016-11-18'
+- role: chair
+  holder:
+    name: HOFMANN, Juergen
+  term:
+    from: '2016-11-18'
+    to: '2018-11-16'
+- role: chair
+  holder:
+    name: HOFMANN, Juergen
+  term:
+    from: '2018-11-16'
+    to: '2020-08-10'
+- role: secretary
+  holder:
+    name: USAI, Paolino
+  term:
+    from: '2016-06-16'
+    to: '2019-12-31'
+- role: secretary
+  holder:
+    name: KRAUSE, Joern
+  term:
+    from: '2020-01-07'
+    to: '2020-08-10'
+events:
+- type: transfer-of-work
+  date: 2020-06
+  successors:
+  - ref: https://relaton.org/units/3gpp/RAN
+  certainty: stated
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/closed-groups
+  at: '2026-12-06T06:17:19Z'
+  sha256: 14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--R6--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: fb1144552c03d332272cd5851236cc4fa088c8a647e537790bd7c74f9bee86d7

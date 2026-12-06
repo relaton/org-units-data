@@ -1,0 +1,484 @@
+{
+  "code": "S5",
+  "group": "3GPP SA 5",
+  "officials": [
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "YUHAN, Albert",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "CABRERA, Inaki",
+      "op": "ETSI",
+      "organization": "Vodafone España SA",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2001-02-27",
+      "name": "YUHAN, Albert",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-02-27",
+      "ended": "2002-02-18",
+      "name": "YUHAN, Albert",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Chair",
+      "remarks": "1999/03/01 1st election"
+    },
+    {
+      "elected": "2002-04-05",
+      "ended": "2004-03-30",
+      "name": "TRUSS, Michael",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-03-30",
+      "ended": "2005-08-31",
+      "name": "TRUSS, Michael",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2006-05-08",
+      "name": "TOCHE, Christian",
+      "op": "ETSI",
+      "organization": "GENBAND TELECOMMUNICATIONS",
+      "position": "Chair",
+      "remarks": "Stood for re-election following change of company."
+    },
+    {
+      "elected": "2006-05-08",
+      "ended": "2007-08-28",
+      "name": "TOCHE, Christian",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "re-elected to finish term started 2005-08-31"
+    },
+    {
+      "elected": "2007-08-28",
+      "ended": "2009-09-04",
+      "name": "TOCHE, Christian",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "re-elected S5#55"
+    },
+    {
+      "elected": "2009-09-04",
+      "ended": "2011-08-26",
+      "name": "TOCHE, Christian",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Chair",
+      "remarks": "re-elected at S5#67"
+    },
+    {
+      "elected": "2011-08-27",
+      "ended": "2013-08-23",
+      "name": "TOCHE, Christian",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Chair",
+      "remarks": "re-elected at S5#78"
+    },
+    {
+      "elected": "2013-08-24",
+      "ended": "2015-08-28",
+      "name": "TOCHE, Christian",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "re-elected at S5#90"
+    },
+    {
+      "elected": "2015-08-28",
+      "ended": "2017-08-22",
+      "name": "TOVINGER, Thomas",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "Elected at SA5#102"
+    },
+    {
+      "elected": "2017-08-22",
+      "ended": "2019-08-30",
+      "name": "TOVINGER, Thomas",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected SA5#114"
+    },
+    {
+      "elected": "2019-08-24",
+      "ended": "2019-08-30",
+      "name": "TOVINGER, Thomas",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected at S5#126"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-08-31",
+      "name": "TOVINGER, Thomas",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected at S5#126 3rd term"
+    },
+    {
+      "elected": "2021-08-31",
+      "ended": "2023-08-25",
+      "name": "TOVINGER, Thomas",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected at S5#138-e 4th term"
+    },
+    {
+      "elected": "2023-08-25",
+      "ended": "2025-08-29",
+      "name": "ZOU, Lan",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "Elected at SA5#150"
+    },
+    {
+      "elected": "2025-08-30",
+      "ended": "(current)",
+      "name": "ZOU, Lan",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "Elected at SA5#162"
+    },
+    {
+      "elected": "2001-02-27",
+      "ended": "2002-04-05",
+      "name": "TRUSS, Michael",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Vice Chair",
+      "remarks": "1999/06/04 1st election"
+    },
+    {
+      "elected": "2002-04-05",
+      "ended": "2004-03-30",
+      "name": "TOCHE, Christian",
+      "op": "ETSI",
+      "organization": "GENBAND TELECOMMUNICATIONS",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2002-04-05",
+      "ended": "2003-07-21",
+      "name": "RICHTER, Thomas",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-07-21",
+      "ended": "2005-08-31",
+      "name": "LI, Yewen",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-03-30",
+      "ended": "2005-08-31",
+      "name": "TOCHE, Christian",
+      "op": "ETSI",
+      "organization": "GENBAND TELECOMMUNICATIONS",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2007-08-28",
+      "name": "LI, Yewen",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2007-08-28",
+      "name": "GOERMER, Gerald",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-08-28",
+      "ended": "2009-09-04",
+      "name": "ABA, Istvan",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "elected S5#55"
+    },
+    {
+      "elected": "2007-08-28",
+      "ended": "2009-09-04",
+      "name": "TOVINGER, Thomas",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "elected S5#55"
+    },
+    {
+      "elected": "2009-09-04",
+      "ended": "2011-08-26",
+      "name": "TOVINGER, Thomas",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S5#67"
+    },
+    {
+      "elected": "2009-09-04",
+      "ended": "2011-08-26",
+      "name": "ABA, Istvan",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S5#67"
+    },
+    {
+      "elected": "2011-08-27",
+      "ended": "2013-08-23",
+      "name": "ABA, Istvan",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S5#78"
+    },
+    {
+      "elected": "2011-08-27",
+      "ended": "2013-08-23",
+      "name": "TOVINGER, Thomas",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S5#78"
+    },
+    {
+      "elected": "2013-08-24",
+      "ended": "2015-08-28",
+      "name": "TOVINGER, Thomas",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S5#90"
+    },
+    {
+      "elected": "2013-08-24",
+      "ended": "2015-08-28",
+      "name": "CORNILY, Jean Michel",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Vice Chair",
+      "remarks": "elected at S5#90"
+    },
+    {
+      "elected": "2015-08-28",
+      "ended": "2017-08-22",
+      "name": "CORNILY, Jean Michel",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S5#102"
+    },
+    {
+      "elected": "2015-08-28",
+      "ended": "2017-08-22",
+      "name": "TOCHE, Christian",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at S5#102"
+    },
+    {
+      "elected": "2017-08-22",
+      "ended": "2019-08-23",
+      "name": "TOCHE, Christian",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected SA5#114"
+    },
+    {
+      "elected": "2017-08-22",
+      "ended": "2019-08-23",
+      "name": "CORNILY, Jean Michel",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Vice Chair",
+      "remarks": "re-elected SA5#114"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-08-31",
+      "name": "ZOU, Lan",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at S5#126"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-08-31",
+      "name": "GARDELLA, Maryse",
+      "op": "ETSI",
+      "organization": "Nokia France",
+      "position": "Vice Chair",
+      "remarks": "elected at S5#126"
+    },
+    {
+      "elected": "2021-08-31",
+      "ended": "2023-08-25",
+      "name": "GÖRMER, Gerald",
+      "op": "ETSI",
+      "organization": "MATRIXX Software",
+      "position": "Vice Chair",
+      "remarks": "elected at S5#138-e"
+    },
+    {
+      "elected": "2021-08-31",
+      "ended": "2023-08-25",
+      "name": "ZOU, Lan",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S5#138-e 2nd term"
+    },
+    {
+      "elected": "2023-08-25",
+      "ended": "2025-08-29",
+      "name": "TOVINGER, Thomas",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA5#150"
+    },
+    {
+      "elected": "2023-08-25",
+      "ended": "2025-08-29",
+      "name": "ANDRIANOV, Anatoly",
+      "op": "ETSI",
+      "organization": "Nokia Germany",
+      "position": "Vice Chair",
+      "remarks": "Elected at S5#150"
+    },
+    {
+      "elected": "2025-08-30",
+      "ended": "(current)",
+      "name": "WANG, Zhaoning",
+      "op": "CCSA",
+      "organization": "China Unicom",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA5#162"
+    },
+    {
+      "elected": "2025-08-30",
+      "ended": "(current)",
+      "name": "AYANI, Zhulia",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA5#162"
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "2000-01-24",
+      "name": "SANDERS, Michael",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2000-01-26",
+      "ended": "2008-03-17",
+      "name": "ZOICAS, Adrian",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2008-03-17",
+      "ended": "2012-03-05",
+      "name": "ZUMERLE, Dionisio",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2012-03-05",
+      "ended": "2024-01-01",
+      "name": "CANO SOVERI, Mirko",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "Replaced by Antoine Mouquet"
+    },
+    {
+      "elected": "2018-07-05",
+      "ended": "2018-08-31",
+      "name": "KRAUSE, Joern",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "For one meeting only."
+    },
+    {
+      "elected": "2024-01-01",
+      "ended": "2025-03-25",
+      "name": "MOUQUET, Antoine",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2026-03-25",
+      "ended": "(current)",
+      "name": "SIGOVICH, Ingbert",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--S5--officialsHistory.htm"
+}

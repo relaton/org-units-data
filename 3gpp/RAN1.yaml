@@ -1,0 +1,362 @@
+---
+id: https://relaton.org/units/3gpp/RAN1
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: R1
+- scheme: 3gpp-url-code
+  notation: TSG-WG--R1
+names:
+- language: en
+  text: Radio Layer 1 (Physical Layer)
+abbreviations:
+- language: en
+  text: RAN1
+status:
+- status: active
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/radio-access-networks-ran
+    at: '2026-12-06T06:17:19Z'
+    sha256: 98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/RAN
+posts:
+- role: convener
+  holder:
+    name: FURUYA, Yukitsuna
+  term:
+    from: '1998-12-07'
+    to: '1999-02-22'
+- role: convener
+  holder:
+    name: GERSTENBERGER, Dirk
+  term:
+    from: '2005-03-11'
+    to: '2005-08-31'
+- role: chair
+  holder:
+    name: TOSKALA, Antti
+  term:
+    from: '1999-02-26'
+    to: '2001-03-01'
+- role: chair
+  holder:
+    name: TOSKALA, Antti
+  term:
+    from: '2001-03-01'
+    to: '2003-02-18'
+- role: chair
+  holder:
+    name: GERSTENBERGER, Dirk
+  term:
+    from: '2003-02-18'
+    to: '2005-03-11'
+- role: chair
+  holder:
+    name: GERSTENBERGER, Dirk
+  term:
+    from: '2005-08-31'
+    to: '2007-08-21'
+- role: chair
+  holder:
+    name: GERSTENBERGER, Dirk
+  term:
+    from: '2007-08-21'
+    to: '2009-08-28'
+- role: chair
+  holder:
+    name: BAKER, Matthew
+  term:
+    from: '2009-08-28'
+    to: '2011-08-27'
+- role: chair
+  holder:
+    name: BAKER, Matthew
+  term:
+    from: '2011-08-28'
+    to: '2013-08-23'
+- role: chair
+  holder:
+    name: NAGATA, Satoshi
+  term:
+    from: '2013-08-24'
+    to: '2015-08-28'
+- role: chair
+  holder:
+    name: NAGATA, Satoshi
+  term:
+    from: '2015-08-28'
+    to: '2017-08-21'
+- role: chair
+  holder:
+    name: CHEN, Wanshi
+  term:
+    from: '2017-08-21'
+    to: '2019-08-30'
+- role: chair
+  holder:
+    name: CHEN, Wanshi
+  term:
+    from: '2019-08-31'
+    to: '2021-05-11'
+- role: chair
+  holder:
+    name: KIM, Younsun
+  term:
+    from: '2021-05-11'
+    to: '2023-05-26'
+- role: chair
+  holder:
+    name: KIM, Younsun
+  term:
+    from: '2023-05-26'
+    to: '2025-05-23'
+- role: chair
+  holder:
+    name: XU, Xiaodong
+  term:
+    from: '2025-05-24'
+- role: vice-chair
+  holder:
+    name: NAKAMURA, Takehiro
+  term:
+    from: '1999-02-22'
+    to: '2001-03-01'
+- role: vice-chair
+  holder:
+    name: USUDA, Masafumi
+  term:
+    from: '2001-03-01'
+    to: '2003-02-18'
+- role: vice-chair
+  holder:
+    name: LEE, Hyeon Woo
+  term:
+    from: '2001-03-01'
+    to: '2003-02-18'
+- role: vice-chair
+  holder:
+    name: USUDA, Masafumi
+  term:
+    from: '2003-02-18'
+    to: '2005-03-11'
+- role: vice-chair
+  holder:
+    name: LEE, Juho
+  term:
+    from: '2003-02-18'
+    to: '2005-03-11'
+- role: vice-chair
+  holder:
+    name: LEE, Juho
+  term:
+    from: '2005-08-31'
+    to: '2007-08-21'
+- role: vice-chair
+  holder:
+    name: ABETA, Sadayuki
+  term:
+    from: '2005-08-31'
+    to: '2007-08-21'
+- role: vice-chair
+  holder:
+    name: ABETA, Sadayuki
+  term:
+    from: '2007-08-21'
+    to: '2009-08-28'
+- role: vice-chair
+  holder:
+    name: LEE, Juho
+  term:
+    from: '2007-08-21'
+    to: '2008-08-28'
+- role: vice-chair
+  holder:
+    name: ABE, Tetsushi
+  term:
+    from: '2009-08-28'
+    to: '2011-08-27'
+- role: vice-chair
+  holder:
+    name: ZHANG, Charlie (jianzhong)
+  term:
+    from: '2009-08-28'
+    to: '2011-08-27'
+- role: vice-chair
+  holder:
+    name: ZHANG, Jianzhong (charlie)
+  term:
+    from: '2011-08-28'
+    to: '2013-08-23'
+- role: vice-chair
+  holder:
+    name: ABE, Tetsushi
+  term:
+    from: '2011-08-28'
+    to: '2011-10-16'
+- role: vice-chair
+  holder:
+    name: NAGATA, Satoshi
+  term:
+    from: '2011-11-20'
+    to: '2013-08-23'
+- role: vice-chair
+  holder:
+    name: CHEN, Wanshi
+  term:
+    from: '2013-08-24'
+    to: '2015-08-28'
+- role: vice-chair
+  holder:
+    name: BAKER, Matthew
+  term:
+    from: '2013-10-11'
+    to: '2015-10-09'
+- role: vice-chair
+  holder:
+    name: CHEN, Wanshi
+  term:
+    from: '2015-08-28'
+    to: '2017-08-21'
+- role: vice-chair
+  holder:
+    name: BAKER, Matthew
+  term:
+    from: '2015-10-10'
+    to: '2016-01-04'
+- role: vice-chair
+  holder:
+    name: BAKER, Matthew
+  term:
+    from: '2016-01-04'
+    to: '2016-04-11'
+- role: vice-chair
+  holder:
+    name: BAKER, Matthew
+  term:
+    from: '2016-04-11'
+    to: '2017-10-13'
+- role: vice-chair
+  holder:
+    name: KIM, Younsun
+  term:
+    from: '2017-08-23'
+    to: '2019-08-30'
+- role: vice-chair
+  holder:
+    name: KOORAPATY, Havish
+  term:
+    from: '2017-10-09'
+    to: '2019-10-20'
+- role: vice-chair
+  holder:
+    name: KIM, Younsun
+  term:
+    from: '2019-08-31'
+    to: '2021-05-11'
+- role: vice-chair
+  holder:
+    name: KOORAPATY, Havish
+  term:
+    from: '2019-10-21'
+    to: '2021-10-19'
+- role: vice-chair
+  holder:
+    name: XU, Xiaodong
+  term:
+    from: '2021-05-14'
+    to: '2023-05-26'
+- role: vice-chair
+  holder:
+    name: MAZZARESE, David
+  term:
+    from: '2021-10-19'
+    to: '2023-10-13'
+- role: vice-chair
+  holder:
+    name: XU, Xiaodong
+  term:
+    from: '2023-05-26'
+    to: '2025-05-23'
+- role: vice-chair
+  holder:
+    name: MAZZARESE, David
+  term:
+    from: '2023-10-14'
+    to: '2025-10-17'
+- role: vice-chair
+  holder:
+    name: FALAHATI, Sorour
+  term:
+    from: '2025-05-24'
+- role: vice-chair
+  holder:
+    name: HARADA, Hiroki
+  term:
+    from: '2025-10-19'
+- role: secretary
+  holder:
+    name: IKEDA, Shinobu
+  term:
+    from: '1999-08-01'
+    to: '2002-09-13'
+- role: secretary
+  holder:
+    name: SASAKI, Tsukasa
+  term:
+    from: '2002-09-13'
+    to: '2004-10-01'
+- role: secretary
+  holder:
+    name: ISHII, Yoshikazu
+  term:
+    from: '2004-10-01'
+    to: '2007-03-21'
+- role: secretary
+  holder:
+    name: MERIAS, Patrick
+  term:
+    from: '2007-02-19'
+    to: '2013-09-30'
+- role: secretary
+  holder:
+    name: MERIAS, Patrick
+  term:
+    from: '2013-10-01'
+    to: '2025-09-30'
+- role: secretary
+  holder:
+    name: TAYLOR, Carolyn
+  term:
+    from: '2025-09-12'
+    to: '2025-12-15'
+- role: secretary
+  holder:
+    name: MERIAS, Patrick
+  term:
+    from: '2026-01-12'
+    to: '2026-07-10'
+- role: secretary
+  holder:
+    name: KAHTAVA, Jussi
+  term:
+    from: '2026-07-13'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/radio-access-networks-ran
+  at: '2026-12-06T06:17:19Z'
+  sha256: 98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--R1--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: a09ede8b2641e2a970da5ebef275650032b02377d65381de93922cbcf6b6cadb

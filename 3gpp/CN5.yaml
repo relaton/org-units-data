@@ -1,0 +1,90 @@
+---
+id: https://relaton.org/units/3gpp/CN5
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: N5
+- scheme: 3gpp-url-code
+  notation: TSG-WG--n5
+names:
+- language: en
+  text: OSA
+abbreviations:
+- language: en
+  text: CN5
+status:
+- status: concluded
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/closed-groups
+    at: '2026-12-06T06:17:19Z'
+    sha256: 14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/CN
+posts:
+- role: chair
+  holder:
+    name: HU, Yun-Chao
+  term:
+    from: '1999-11-04'
+    to: '2000-03-17'
+- role: chair
+  holder:
+    name: MOERDIJK, Ard-Jan
+  term:
+    from: '2001-07-16'
+    to: '2003-01-28'
+- role: chair
+  holder:
+    name: ABARCA, Chelo
+  term:
+    from: '2003-01-28'
+    to: '2005-03-11'
+- role: vice-chair
+  holder:
+    name: ABARCA, Chelo
+  term:
+    from: '2000-05-26'
+    to: '2001-09-14'
+- role: vice-chair
+  holder:
+    name: UNMEHOPA, Musa
+  term:
+    from: '2001-10-16'
+    to: '2003-10-30'
+- role: secretary
+  holder:
+    name: HELLMAN, Monica
+  term:
+    from: '2000-03-17'
+    to: '2000-10-30'
+- role: secretary
+  holder:
+    name: JORGENSEN, Per Johan
+  term:
+    from: '2000-11-01'
+    to: '2001-01-08'
+- role: secretary
+  holder:
+    name: ZOICAS, Adrian
+  term:
+    from: '2001-01-09'
+    to: '2005-03-11'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/closed-groups
+  at: '2026-12-06T06:17:19Z'
+  sha256: 14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--N5--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: 1a12fb15f0f6c4262004615e016c1bf0658e8e18705f96db39ec333e75c09f19

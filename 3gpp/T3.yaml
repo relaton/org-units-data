@@ -1,0 +1,132 @@
+---
+id: https://relaton.org/units/3gpp/T3
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: T3
+- scheme: 3gpp-url-code
+  notation: TSG-WG--T3
+names:
+- language: en
+  text: Universal Subscriber Identity Module (USIM)
+abbreviations:
+- language: en
+  text: T3
+status:
+- status: concluded
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/closed-groups
+    at: '2026-12-06T06:17:19Z'
+    sha256: 14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/T
+posts:
+- role: convener
+  holder:
+    name: VEDDER, Klaus
+  term:
+    from: '1998-12-07'
+    to: '1999-03-01'
+- role: chair
+  holder:
+    name: VEDDER, Klaus
+  term:
+    from: '2001-03-02'
+    to: '2002-08-20'
+- role: chair
+  holder:
+    name: BARNES, Nigel
+  term:
+    from: '2002-08-20'
+    to: '2004-08-09'
+- role: chair
+  holder:
+    name: BARNES, Nigel
+  term:
+    from: '2004-08-10'
+    to: '2005-03-11'
+- role: vice-chair
+  holder:
+    name: MARINGER, Günter
+  term:
+    from: '1999-03-01'
+    to: '2001-03-02'
+- role: vice-chair
+  holder:
+    name: BARNES, Nigel
+  term:
+    from: '2001-03-02'
+    to: '2002-08-20'
+- role: vice-chair
+  holder:
+    name: JOLIVET, Paul
+  term:
+    from: '2001-03-02'
+    to: '2003-02-12'
+- role: vice-chair
+  holder:
+    name: RUBON, Jean-Francois
+  term:
+    from: '2002-11-05'
+    to: '2005-03-11'
+- role: vice-chair
+  holder:
+    name: JOLIVET, Paul
+  term:
+    from: '2003-02-12'
+    to: '2005-03-11'
+- role: secretary
+  holder:
+    name: ZOICAS, Adrian
+  term:
+    from: '1998-12-07'
+    to: '1999-03-01'
+- role: secretary
+  holder:
+    name: SANDERS, Michael
+  term:
+    from: '1999-03-01'
+    to: '2002-02-28'
+- role: secretary
+  holder:
+    name: DIETZE, Claus
+  term:
+    from: '2002-03-01'
+    to: '2004-01-09'
+- role: secretary
+  holder:
+    name: BREKALO, Andrijana
+  term:
+    from: '2004-01-09'
+    to: '2004-06-17'
+- role: secretary
+  holder:
+    name: RODERMUND, Friedhelm
+  term:
+    from: '2004-06-17'
+    to: '2004-12-31'
+- role: secretary
+  holder:
+    name: THOMASEN, Gert
+  term:
+    from: '2005-01-01'
+    to: '2005-03-11'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/closed-groups
+  at: '2026-12-06T06:17:19Z'
+  sha256: 14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--T3--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: 90f8a305f29a54f337c73ff56cd91a83fbe0c4b6cb87db9be9d7024d228ac9c7

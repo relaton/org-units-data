@@ -1,0 +1,258 @@
+---
+id: https://relaton.org/units/3gpp/GERAN
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Technical Specification Group
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: 3gpp-tsg
+  notation: GERAN
+- scheme: 3gpp-wg-code
+  notation: GP
+- scheme: 3gpp-url-code
+  notation: TSG-WG--gp
+names:
+- language: en
+  text: GERAN
+abbreviations:
+- language: en
+  text: GERAN
+status:
+- status: concluded
+  valid:
+    from: 2016-05
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/closed-groups
+    at: '2026-12-06T06:17:19Z'
+    sha256: 14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/3gpp
+    abbreviation: 3GPP
+posts:
+- role: convener
+  holder:
+    name: ANDERSEN, Niels Peter Skov
+  term:
+    from: '2000-07-31'
+    to: '2001-04-03'
+- role: chair
+  holder:
+    name: ANDERSEN, Niels Peter Skov
+  term:
+    from: '2001-04-03'
+    to: '2003-04-07'
+- role: chair
+  holder:
+    name: ANDERSEN, Niels Peter Skov
+  term:
+    from: '2003-04-07'
+    to: '2005-04-04'
+- role: chair
+  holder:
+    name: HOWELL, Andrew
+  term:
+    from: '2005-04-04'
+    to: '2007-05-18'
+- role: chair
+  holder:
+    name: ACHARD, Jacques
+  term:
+    from: '2007-05-18'
+    to: '2009-05-15'
+- role: chair
+  holder:
+    name: HOWELL, Andrew
+  term:
+    from: '2009-05-15'
+    to: '2011-05-20'
+- role: chair
+  holder:
+    name: HOWELL, Andrew
+  term:
+    from: '2011-05-20'
+    to: '2013-04-03'
+- role: chair
+  holder:
+    name: HOWELL, Andrew
+  term:
+    from: '2013-04-03'
+    to: '2014-01-29'
+- role: chair
+  holder:
+    name: LIBERG, Olof
+  term:
+    from: '2014-07-18'
+    to: '2015-04-28'
+- role: chair
+  holder:
+    name: LIBERG, Olof
+  term:
+    from: '2015-04-28'
+    to: '2016-05-27'
+- role: vice-chair
+  holder:
+    name: GRANT, Marc
+  term:
+    from: '2001-04-03'
+    to: '2003-04-07'
+- role: vice-chair
+  holder:
+    name: FAERBER, Michael
+  term:
+    from: '2001-04-03'
+    to: '2003-04-07'
+- role: vice-chair
+  holder:
+    name: FAERBER, Michael
+  term:
+    from: '2003-04-07'
+    to: '2005-04-04'
+- role: vice-chair
+  holder:
+    name: GRANT, Marc
+  term:
+    from: '2003-04-07'
+    to: '2005-04-04'
+- role: vice-chair
+  holder:
+    name: GRANT, Marc
+  term:
+    from: '2005-04-04'
+    to: '2007-05-18'
+- role: vice-chair
+  holder:
+    name: SEBIRE, Guillaume
+  term:
+    from: '2005-04-04'
+    to: '2007-05-18'
+- role: vice-chair
+  holder:
+    name: HOFMANN, Juergen
+  term:
+    from: '2005-04-04'
+    to: '2007-05-18'
+- role: vice-chair
+  holder:
+    name: CHOI, Jongsoo
+  term:
+    from: '2007-05-18'
+    to: '2009-05-15'
+- role: vice-chair
+  holder:
+    name: GONOROVSKY, Ilya
+  term:
+    from: '2007-05-18'
+    to: '2009-03-26'
+- role: vice-chair
+  holder:
+    name: VAN BUSSEL, Han
+  term:
+    from: '2007-05-18'
+    to: '2009-05-15'
+- role: vice-chair
+  holder:
+    name: CHOI, Jongsoo
+  term:
+    from: '2009-05-15'
+    to: '2011-05-20'
+- role: vice-chair
+  holder:
+    name: WANG, Zhixi
+  term:
+    from: '2009-05-15'
+    to: '2011-05-20'
+- role: vice-chair
+  holder:
+    name: PATANAPONGPIBUL, Leo
+  term:
+    from: '2009-05-15'
+    to: '2011-05-20'
+- role: vice-chair
+  holder:
+    name: PATANAPONGPIBUL, Leo
+  term:
+    from: '2011-05-20'
+    to: '2013-04-03'
+- role: vice-chair
+  holder:
+    name: WANG, Zhixi
+  term:
+    from: '2011-05-20'
+    to: '2013-04-03'
+- role: vice-chair
+  holder:
+    name: WANG, Xinhui
+  term:
+    from: '2011-05-20'
+    to: '2013-04-03'
+- role: vice-chair
+  holder:
+    name: WANG, Xinhui
+  term:
+    from: '2013-04-03'
+    to: '2015-04-28'
+- role: vice-chair
+  holder:
+    name: WANG, Zhixi
+  term:
+    from: '2013-04-03'
+    to: '2014-11-04'
+- role: vice-chair
+  holder:
+    name: SORBARA, Davide
+  term:
+    from: '2013-04-03'
+    to: '2015-04-28'
+- role: vice-chair
+  holder:
+    name: WANG, Zhixi
+  term:
+    from: '2014-11-04'
+    to: '2015-04-28'
+- role: vice-chair
+  holder:
+    name: WANG, Zhixi
+  term:
+    from: '2015-04-28'
+    to: '2016-05-27'
+- role: vice-chair
+  holder:
+    name: WANG, Xinhui
+  term:
+    from: '2015-04-28'
+    to: '2016-05-27'
+- role: vice-chair
+  holder:
+    name: SORBARA, Davide
+  term:
+    from: '2015-04-28'
+    to: '2016-05-27'
+- role: secretary
+  holder:
+    name: USAI, Paolino
+  term:
+    from: '2000-07-31'
+    to: '2016-05-27'
+events:
+- type: transfer-of-work
+  date: 2016-05
+  successors:
+  - ref: https://relaton.org/units/3gpp/RAN6
+  - ref: https://relaton.org/units/3gpp/RAN5
+  certainty: stated
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/closed-groups
+  at: '2026-12-06T06:17:19Z'
+  sha256: 14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--GP--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: 8758a7e9fc6a287cb0eb89775d7d47f27c27d9ebb3feabfae01b05316615381b

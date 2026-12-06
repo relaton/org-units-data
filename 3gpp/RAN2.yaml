@@ -1,0 +1,344 @@
+---
+id: https://relaton.org/units/3gpp/RAN2
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: R2
+- scheme: 3gpp-url-code
+  notation: TSG-WG--R2
+names:
+- language: en
+  text: Radio Layer 2 and Radio Layer 3 Radio Resource Control
+abbreviations:
+- language: en
+  text: RAN2
+status:
+- status: active
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/radio-access-networks-ran
+    at: '2026-12-06T06:17:19Z'
+    sha256: 98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/RAN
+posts:
+- role: convener
+  holder:
+    name: FAUCONNIER, Denis
+  term:
+    from: '1998-12-07'
+    to: '1999-03-08'
+- role: convener
+  holder:
+    name: FAUCONNIER, Denis
+  term:
+    from: '2005-03-11'
+    to: '2005-09-02'
+- role: chair
+  holder:
+    name: FAUCONNIER, Denis
+  term:
+    from: '2001-02-19'
+    to: '2003-02-17'
+- role: chair
+  holder:
+    name: FAUCONNIER, Denis
+  term:
+    from: '2005-09-02'
+    to: '2007-08-24'
+- role: chair
+  holder:
+    name: VAN LIESHOUT, Gert-Jan
+  term:
+    from: '2007-08-24'
+    to: '2009-08-28'
+- role: chair
+  holder:
+    name: VAN LIESHOUT, Gert-Jan
+  term:
+    from: '2009-08-28'
+    to: '2011-08-27'
+- role: chair
+  holder:
+    name: WIEMANN, Henning
+  term:
+    from: '2011-08-28'
+    to: '2013-08-23'
+- role: chair
+  holder:
+    name: WIEMANN, Henning
+  term:
+    from: '2013-08-24'
+    to: '2015-08-28'
+- role: chair
+  holder:
+    name: BURBIDGE, Richard
+  term:
+    from: '2015-08-28'
+    to: '2017-08-21'
+- role: chair
+  holder:
+    name: BURBIDGE, Richard
+  term:
+    from: '2017-08-21'
+    to: '2019-08-30'
+- role: chair
+  holder:
+    name: JOHANSSON, Johan
+  term:
+    from: '2019-08-31'
+    to: '2021-08-27'
+- role: chair
+  holder:
+    name: JOHANSSON, Johan
+  term:
+    from: '2021-08-27'
+    to: '2023-08-25'
+- role: chair
+  holder:
+    name: PANI, Diana
+  term:
+    from: '2023-08-25'
+    to: '2025-08-29'
+- role: chair
+  holder:
+    name: PANI, Diana
+  term:
+    from: '2025-08-30'
+- role: vice-chair
+  holder:
+    name: GRILLI, Francesco
+  term:
+    from: '2001-02-19'
+    to: '2003-02-17'
+- role: vice-chair
+  holder:
+    name: GRILLI, Francesco
+  term:
+    from: '2003-02-17'
+    to: '2005-03-11'
+- role: vice-chair
+  holder:
+    name: FAUCONNIER, Denis
+  term:
+    from: '2003-02-17'
+    to: '2005-03-11'
+- role: vice-chair
+  holder:
+    name: BURBIDGE, Richard
+  term:
+    from: '2005-09-02'
+    to: '2007-08-24'
+- role: vice-chair
+  holder:
+    name: ROBERTS, Michael
+  term:
+    from: '2005-09-02'
+    to: '2007-08-24'
+- role: vice-chair
+  holder:
+    name: BURBIDGE, Richard
+  term:
+    from: '2007-08-24'
+    to: '2009-08-28'
+- role: vice-chair
+  holder:
+    name: FISCHER, Patrick
+  term:
+    from: '2007-08-27'
+    to: '2008-06-30'
+- role: vice-chair
+  holder:
+    name: CHAPONNIERE, Etienne
+  term:
+    from: '2008-06-30'
+    to: '2009-08-28'
+- role: vice-chair
+  holder:
+    name: CHAPONNIERE, Etienne
+  term:
+    from: '2009-08-28'
+    to: '2011-08-27'
+- role: vice-chair
+  holder:
+    name: SEBIRE, Benoist
+  term:
+    from: '2009-08-28'
+    to: '2011-08-27'
+- role: vice-chair
+  holder:
+    name: PROVVEDI, Simone
+  term:
+    from: '2011-08-28'
+    to: '2013-08-23'
+- role: vice-chair
+  holder:
+    name: YI, SeungJune
+  term:
+    from: '2011-08-28'
+    to: '2013-08-23'
+- role: vice-chair
+  holder:
+    name: YI, SeungJune
+  term:
+    from: '2013-08-24'
+    to: '2015-08-28'
+- role: vice-chair
+  holder:
+    name: PANI, Diana
+  term:
+    from: '2013-08-24'
+    to: '2015-08-28'
+- role: vice-chair
+  holder:
+    name: PANI, Diana
+  term:
+    from: '2015-08-28'
+    to: '2017-01-01'
+- role: vice-chair
+  holder:
+    name: HU, Nan
+  term:
+    from: '2015-08-28'
+    to: '2017-08-21'
+- role: vice-chair
+  holder:
+    name: PANI, Diana
+  term:
+    from: '2015-08-28'
+    to: '2017-08-21'
+- role: vice-chair
+  holder:
+    name: HU, Nan
+  term:
+    from: '2017-08-21'
+    to: '2019-08-30'
+- role: vice-chair
+  holder:
+    name: JOHANSSON, Johan
+  term:
+    from: '2017-08-21'
+    to: '2019-08-30'
+- role: vice-chair
+  holder:
+    name: HENTTONEN, Tero
+  term:
+    from: '2019-08-31'
+    to: '2021-08-27'
+- role: vice-chair
+  holder:
+    name: PAROLARI, Sergio
+  term:
+    from: '2019-08-31'
+    to: '2021-08-27'
+- role: vice-chair
+  holder:
+    name: PAROLARI, Sergio
+  term:
+    from: '2021-08-27'
+    to: '2023-08-25'
+- role: vice-chair
+  holder:
+    name: HENTTONEN, Tero
+  term:
+    from: '2021-08-27'
+    to: '2023-08-25'
+- role: vice-chair
+  holder:
+    name: ZENG, Erlin
+  term:
+    from: '2023-08-25'
+    to: '2023-08-25'
+- role: vice-chair
+  holder:
+    name: JEONG, Kyeongin
+  term:
+    from: '2023-08-25'
+    to: '2025-08-29'
+- role: vice-chair
+  holder:
+    name: ZENG, Erlin
+  term:
+    from: '2023-08-25'
+    to: '2025-08-29'
+- role: vice-chair
+  holder:
+    name: ZENG, Erlin
+  term:
+    from: '2025-08-30'
+- role: vice-chair
+  holder:
+    name: JEONG, Kyeongin
+  term:
+    from: '2025-08-30'
+- role: secretary
+  holder:
+    name: SHARPE, Michael
+  term:
+    from: '1998-12-07'
+    to: '1999-03-08'
+- role: secretary
+  holder:
+    name: WILLIAMS, David Hugh
+  term:
+    from: '1999-03-08'
+    to: '1999-09-30'
+- role: secretary
+  holder:
+    name: VAN DER VEEN, Hans
+  term:
+    from: '1999-07-01'
+    to: '2002-06-18'
+- role: secretary
+  holder:
+    name: ARZELIER, Claude
+  term:
+    from: '2002-08-01'
+    to: '2008-02-01'
+- role: secretary
+  holder:
+    name: KRAUSE, Joern
+  term:
+    from: '2008-01-28'
+    to: '2013-12-07'
+- role: secretary
+  holder:
+    name: MEREDITH, John M
+  term:
+    from: '2013-12-07'
+    to: '2014-01-01'
+- role: secretary
+  holder:
+    name: CHUNG, Yong-jun
+  term:
+    from: '2014-01-01'
+    to: '2016-12-31'
+- role: secretary
+  holder:
+    name: KORHONEN, Juha
+  term:
+    from: '2017-01-01'
+    to: '2026-08-28'
+- role: secretary
+  holder:
+    name: KIM, Kihun
+  term:
+    from: '2026-08-04'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/radio-access-networks-ran
+  at: '2026-12-06T06:17:19Z'
+  sha256: 98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--R2--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: e22f2f197df4677c53c0a101910417417565435274a886d64b26ab767207a3fa

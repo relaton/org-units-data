@@ -1,0 +1,313 @@
+{
+  "code": "GP",
+  "group": "3GPP GERAN",
+  "officials": [
+    {
+      "elected": "2000-07-31",
+      "ended": "2001-04-03",
+      "name": "ANDERSEN, Niels Peter Skov",
+      "op": "ETSI",
+      "organization": "Qualcomm Germany",
+      "position": "Convenor",
+      "remarks": "whereupon, elected Chairman"
+    },
+    {
+      "elected": "2001-04-03",
+      "ended": "2003-04-07",
+      "name": "ANDERSEN, Niels Peter Skov",
+      "op": "ETSI",
+      "organization": "Motorola Solutions Danmark A/S",
+      "position": "Chair",
+      "remarks": "on 2000-11-10 continue as Convenor TD GP-000486 ti"
+    },
+    {
+      "elected": "2003-04-07",
+      "ended": "2005-04-04",
+      "name": "ANDERSEN, Niels Peter Skov",
+      "op": "ETSI",
+      "organization": "Qualcomm Germany",
+      "position": "Chair",
+      "remarks": "Re-elected at GERAN#14; stepped down GERAN#24."
+    },
+    {
+      "elected": "2005-04-04",
+      "ended": "2007-05-18",
+      "name": "HOWELL, Andrew",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Chair",
+      "remarks": "Elected GERAN#24"
+    },
+    {
+      "elected": "2007-05-18",
+      "ended": "2009-05-15",
+      "name": "ACHARD, Jacques",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Chair",
+      "remarks": "Elected at GERAN#34"
+    },
+    {
+      "elected": "2009-05-15",
+      "ended": "2011-05-20",
+      "name": "HOWELL, Andrew",
+      "op": "ETSI",
+      "organization": "BlackBerry UK Limited",
+      "position": "Chair",
+      "remarks": "Elected at GERAN#42"
+    },
+    {
+      "elected": "2011-05-20",
+      "ended": "2013-04-03",
+      "name": "HOWELL, Andrew",
+      "op": "ETSI",
+      "organization": "BlackBerry UK Limited",
+      "position": "Chair",
+      "remarks": "re-elected at GERAN#50"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2014-01-29",
+      "name": "HOWELL, Andrew",
+      "op": "ETSI",
+      "organization": "BlackBerry UK Limited",
+      "position": "Chair",
+      "remarks": "re-elected at GERAN#57; retired due to change of employer"
+    },
+    {
+      "elected": "2014-07-18",
+      "ended": "2015-04-28",
+      "name": "LIBERG, Olof",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "elected at GERAN#62"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2016-05-27",
+      "name": "LIBERG, Olof",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected at GERAN#65"
+    },
+    {
+      "elected": "2001-04-03",
+      "ended": "2003-04-07",
+      "name": "GRANT, Marc",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "TD GP-000759 1st election 2001:11:10"
+    },
+    {
+      "elected": "2001-04-03",
+      "ended": "2003-04-07",
+      "name": "FAERBER, Michael",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "TD GP-000758 1st election 2000.11.10"
+    },
+    {
+      "elected": "2003-04-07",
+      "ended": "2005-04-04",
+      "name": "FAERBER, Michael",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at GERAN#14"
+    },
+    {
+      "elected": "2003-04-07",
+      "ended": "2005-04-04",
+      "name": "GRANT, Marc",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at GERAN#14"
+    },
+    {
+      "elected": "2005-04-04",
+      "ended": "2007-05-18",
+      "name": "GRANT, Marc",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at GERAN#24"
+    },
+    {
+      "elected": "2005-04-04",
+      "ended": "2007-05-18",
+      "name": "SEBIRE, Guillaume",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Vice Chair",
+      "remarks": "Elected GERAN#24"
+    },
+    {
+      "elected": "2005-04-04",
+      "ended": "2007-05-18",
+      "name": "HOFMANN, Juergen",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "Elected GERAN#24"
+    },
+    {
+      "elected": "2007-05-18",
+      "ended": "2009-05-15",
+      "name": "CHOI, Jongsoo",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "Elected at GERAN#34"
+    },
+    {
+      "elected": "2007-05-18",
+      "ended": "2009-03-26",
+      "name": "GONOROVSKY, Ilya",
+      "op": "ETSI",
+      "organization": "Motorola Solutions Danmark A/S",
+      "position": "Vice Chair",
+      "remarks": "Elected at GERAN#34"
+    },
+    {
+      "elected": "2007-05-18",
+      "ended": "2009-05-15",
+      "name": "VAN BUSSEL, Han",
+      "op": "ETSI",
+      "organization": "T-Mobile International AG",
+      "position": "Vice Chair",
+      "remarks": "Elected at GERAN#34"
+    },
+    {
+      "elected": "2009-05-15",
+      "ended": "2011-05-20",
+      "name": "CHOI, Jongsoo",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at GERAN#42"
+    },
+    {
+      "elected": "2009-05-15",
+      "ended": "2011-05-20",
+      "name": "WANG, Zhixi",
+      "op": "ATIS",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "Elected at GERAN#42"
+    },
+    {
+      "elected": "2009-05-15",
+      "ended": "2011-05-20",
+      "name": "PATANAPONGPIBUL, Leo",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Vice Chair",
+      "remarks": "Elected at GERAN#42"
+    },
+    {
+      "elected": "2011-05-20",
+      "ended": "2013-04-03",
+      "name": "PATANAPONGPIBUL, Leo",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Vice Chair",
+      "remarks": "re-elected at GERAN#50"
+    },
+    {
+      "elected": "2011-05-20",
+      "ended": "2013-04-03",
+      "name": "WANG, Zhixi",
+      "op": "ATIS",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at GERAN#50"
+    },
+    {
+      "elected": "2011-05-20",
+      "ended": "2013-04-03",
+      "name": "WANG, Xinhui",
+      "op": "CCSA",
+      "organization": "ZTE Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at GERAN#50"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-28",
+      "name": "WANG, Xinhui",
+      "op": "CCSA",
+      "organization": "ZTE Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at GERAN#57"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2014-11-04",
+      "name": "WANG, Zhixi",
+      "op": "ATIS",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at GERAN#57"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-28",
+      "name": "SORBARA, Davide",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Vice Chair",
+      "remarks": "elected at GERAN#57"
+    },
+    {
+      "elected": "2014-11-04",
+      "ended": "2015-04-28",
+      "name": "WANG, Zhixi",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Vice Chair",
+      "remarks": "Change of OP (ATIS) -> (ETSI) (sk)"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2016-05-27",
+      "name": "WANG, Zhixi",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at GERAN#65"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2016-05-27",
+      "name": "WANG, Xinhui",
+      "op": "CCSA",
+      "organization": "ZTE Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at GERAN#65(2nd election)"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2016-05-27",
+      "name": "SORBARA, Davide",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at GERAN#65(2nd election)"
+    },
+    {
+      "elected": "2000-07-31",
+      "ended": "2016-05-27",
+      "name": "USAI, Paolino",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "Secretary of TSG GERAN"
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--GP--officialsHistory.htm"
+}

@@ -1,0 +1,106 @@
+{
+  "code": "N1",
+  "group": "3GPP CN 1",
+  "officials": [
+    {
+      "elected": "2001-02-26",
+      "ended": "2003-02-11",
+      "name": "HIETALAHTI, Hannu",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "1st election: from 1998/12/07 to 2001/02/25"
+    },
+    {
+      "elected": "2003-02-12",
+      "ended": "2005-03-11",
+      "name": "HIETALAHTI, Hannu",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-02-26",
+      "ended": "2003-02-11",
+      "name": "HOWELL, Andrew",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Vice Chair",
+      "remarks": "1st election 2000/05/15"
+    },
+    {
+      "elected": "2003-02-12",
+      "ended": "2005-03-11",
+      "name": "HOWELL, Andrew",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-02-12",
+      "ended": "2004-03-31",
+      "name": "BROOK, Richard",
+      "op": "ETSI",
+      "organization": "GENBAND TELECOMMUNICATIONS",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-08-19",
+      "ended": "2005-03-11",
+      "name": "MONRAD, Atle",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "MEREDITH, John M",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "1999-08-03",
+      "name": "SULTAN, Alain",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-08-03",
+      "ended": "2000-01-30",
+      "name": "AL-BAKRI, Ban",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-05-01",
+      "ended": "2004-06-17",
+      "name": "JORGENSEN, Per Johan",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-06-17",
+      "ended": "2005-03-11",
+      "name": "BREKALO, Andrijana",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--N1--officialsHistory.htm"
+}

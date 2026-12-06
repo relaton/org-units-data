@@ -1,0 +1,484 @@
+{
+  "code": "S1",
+  "group": "3GPP SA 1",
+  "officials": [
+    {
+      "elected": "2007-08-03",
+      "ended": "2008-01-29",
+      "name": "SCARRONE, Enrico",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Convenor",
+      "remarks": "Joint convenor from end of #37bos"
+    },
+    {
+      "elected": "2007-08-03",
+      "ended": "2008-01-29",
+      "name": "KNIGHT, Dick",
+      "op": "ETSI",
+      "organization": "BT Group Plc",
+      "position": "Convenor",
+      "remarks": "Joint convenor from end of #37bis"
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-08-31",
+      "name": "COX, Alan",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2001-02-09",
+      "name": "COX, Alan",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-02-10",
+      "ended": "2003-01-20",
+      "name": "HOLLEY, Kevin",
+      "op": "ETSI",
+      "organization": "BT Group Plc",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-01-20",
+      "ended": "2005-01-20",
+      "name": "ZARRI, Michele",
+      "op": "ETSI",
+      "organization": "Everything Everywhere Limited",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-01-20",
+      "ended": "2007-01-30",
+      "name": "ZARRI, Michele",
+      "op": "ETSI",
+      "organization": "Everything Everywhere Limited",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-01-30",
+      "ended": "2007-08-03",
+      "name": "SCARRONE, Enrico",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Chair",
+      "remarks": "elected at SA1#35"
+    },
+    {
+      "elected": "2008-01-29",
+      "ended": "2010-02-26",
+      "name": "SCARRONE, Enrico",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Chair",
+      "remarks": "Elected SA1#39"
+    },
+    {
+      "elected": "2010-02-26",
+      "ended": "2011-11-20",
+      "name": "SCARRONE, Enrico",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Chair",
+      "remarks": "re-elected at SA1#49"
+    },
+    {
+      "elected": "2011-11-20",
+      "ended": "2013-11-15",
+      "name": "MUSTAPHA, Mona",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Chair",
+      "remarks": "elected at SA1#56"
+    },
+    {
+      "elected": "2013-11-15",
+      "ended": "2015-04-17",
+      "name": "MUSTAPHA, Mona",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Chair",
+      "remarks": "re-elected at SA1#64"
+    },
+    {
+      "elected": "2015-04-17",
+      "ended": "2017-05-12",
+      "name": "NORP, Toon",
+      "op": "ETSI",
+      "organization": "KPN N.V.",
+      "position": "Chair",
+      "remarks": "elected at SA1#70"
+    },
+    {
+      "elected": "2017-05-12",
+      "ended": "2019-05-10",
+      "name": "NORP, Toon",
+      "op": "ETSI",
+      "organization": "TNO",
+      "position": "Chair",
+      "remarks": "re-elected at SA1#78"
+    },
+    {
+      "elected": "2019-05-11",
+      "ended": "2021-05-20",
+      "name": "ALMODOVAR CHICO, Jose Luis",
+      "op": "ETSI",
+      "organization": "KPN N.V.",
+      "position": "Chair",
+      "remarks": "elected at SA1#86"
+    },
+    {
+      "elected": "2021-05-21",
+      "ended": "2023-05-26",
+      "name": "ALMODOVAR CHICO, Jose Luis",
+      "op": "ETSI",
+      "organization": "KPN N.V.",
+      "position": "Chair",
+      "remarks": "re-elected at SA1#94-e"
+    },
+    {
+      "elected": "2023-05-26",
+      "ended": "2025-05-23",
+      "name": "ALMODOVAR CHICO, Jose Luis",
+      "op": "ETSI",
+      "organization": "KPN N.V.",
+      "position": "Chair",
+      "remarks": "Re-elected at SA1#102 - 3rd term"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "(current)",
+      "name": "ALEKSIEV, Vasil",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Chair",
+      "remarks": "elected at SA1#110"
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "1999-05-31",
+      "name": "COOPER, David",
+      "op": "ETSI",
+      "organization": "NEC Telecom MODUS Ltd.",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-02-10",
+      "ended": "2004-01-14",
+      "name": "WOHLERT, Randolph",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "1st election 1999/09/01"
+    },
+    {
+      "elected": "2001-02-10",
+      "ended": "2003-04-09",
+      "name": "KOKKOLA, Tommi",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Vice Chair",
+      "remarks": "1999/03/01 1st election"
+    },
+    {
+      "elected": "2003-04-09",
+      "ended": "2005-04-06",
+      "name": "CARPENTER, Paul",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-01-15",
+      "ended": "2006-02-17",
+      "name": "SACHNO, Chris",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-04-06",
+      "ended": "2007-04-27",
+      "name": "CARPENTER, Paul",
+      "op": "ETSI",
+      "organization": "BlackBerry UK Limited",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2006-02-17",
+      "ended": "2007-08-03",
+      "name": "SWETINA, Joerg",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "1st election 2006-02-17"
+    },
+    {
+      "elected": "2007-05-02",
+      "ended": "2007-08-03",
+      "name": "LIM, Hanna",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at SA1#37"
+    },
+    {
+      "elected": "2008-01-29",
+      "ended": "2010-02-26",
+      "name": "SWETINA, Joerg",
+      "op": "ETSI",
+      "organization": "NEC Europe Ltd",
+      "position": "Vice Chair",
+      "remarks": "Elected SA1#39"
+    },
+    {
+      "elected": "2008-01-29",
+      "ended": "2010-02-26",
+      "name": "KNIGHT, Dick",
+      "op": "ETSI",
+      "organization": "BT Group Plc",
+      "position": "Vice Chair",
+      "remarks": "Elected SA1#39"
+    },
+    {
+      "elected": "2010-02-26",
+      "ended": "2011-11-20",
+      "name": "SWETINA, Joerg",
+      "op": "ETSI",
+      "organization": "NEC Europe Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at SA1#49"
+    },
+    {
+      "elected": "2010-02-26",
+      "ended": "2011-11-20",
+      "name": "MUSTAPHA, Mona",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Vice Chair",
+      "remarks": "elected at SA1#49"
+    },
+    {
+      "elected": "2011-11-20",
+      "ended": "2013-11-15",
+      "name": "YOUNGE, Mark",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Vice Chair",
+      "remarks": "elected at SA1#56"
+    },
+    {
+      "elected": "2011-11-20",
+      "ended": "2013-11-15",
+      "name": "NAPOLITANO, Antonella",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Vice Chair",
+      "remarks": "elected at SA1#56"
+    },
+    {
+      "elected": "2013-11-15",
+      "ended": "2015-11-20",
+      "name": "NAPOLITANO, Antonella",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA1#64"
+    },
+    {
+      "elected": "2013-11-15",
+      "ended": "2015-11-20",
+      "name": "YOUNGE, Mark",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA1#64"
+    },
+    {
+      "elected": "2015-11-20",
+      "ended": "2017-11-28",
+      "name": "YOUNGE, Mark",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA1#72"
+    },
+    {
+      "elected": "2015-11-20",
+      "ended": "2017-11-28",
+      "name": "LEE, Ki-Dong",
+      "op": "TTA",
+      "organization": "LG Electronics Inc.",
+      "position": "Vice Chair",
+      "remarks": "elected at SA1#72"
+    },
+    {
+      "elected": "2017-11-29",
+      "ended": "2019-11-22",
+      "name": "LEE, Ki-Dong",
+      "op": "TTA",
+      "organization": "LG Electronics Inc.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S1#80 (2nd term)"
+    },
+    {
+      "elected": "2017-11-29",
+      "ended": "2019-11-22",
+      "name": "SCHUMACHER, Greg",
+      "op": "ETSI",
+      "organization": "SPRINT Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected #80"
+    },
+    {
+      "elected": "2019-11-23",
+      "ended": "2020-04-01",
+      "name": "SCHUMACHER, Greg",
+      "op": "ATIS",
+      "organization": "Sprint Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA1#88"
+    },
+    {
+      "elected": "2019-11-23",
+      "ended": "2021-11-18",
+      "name": "XIA, XU",
+      "op": "CCSA",
+      "organization": "China Telecommunications Corp.",
+      "position": "Vice Chair",
+      "remarks": "elected at SA1#88"
+    },
+    {
+      "elected": "2020-04-01",
+      "ended": "2021-11-18",
+      "name": "SCHUMACHER, Greg",
+      "op": "ETSI",
+      "organization": "T-Mobile USA",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA1#88"
+    },
+    {
+      "elected": "2021-11-18",
+      "ended": "2023-11-17",
+      "name": "XIA, XU",
+      "op": "CCSA",
+      "organization": "China Telecommunications Corp.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA1#96-e 2nd term"
+    },
+    {
+      "elected": "2021-11-18",
+      "ended": "2023-11-17",
+      "name": "NAKANO, Yusuke",
+      "op": "ARIB",
+      "organization": "KDDI Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at SA1#96-e"
+    },
+    {
+      "elected": "2023-11-18",
+      "ended": "2025-11-21",
+      "name": "NAKANO, Yusuke",
+      "op": "ARIB",
+      "organization": "KDDI Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA1#104 - 2nd term"
+    },
+    {
+      "elected": "2023-11-18",
+      "ended": "2025-11-21",
+      "name": "WEI, QUN",
+      "op": "CCSA",
+      "organization": "China Unicom",
+      "position": "Vice Chair",
+      "remarks": "elected at SA1#104"
+    },
+    {
+      "elected": "2025-11-21",
+      "ended": "(current)",
+      "name": "WEI, QUN",
+      "op": "CCSA",
+      "organization": "China Unicom",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA1#112 (second term)"
+    },
+    {
+      "elected": "2025-11-21",
+      "ended": "(current)",
+      "name": "LOU, Feifei",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at SA1#112"
+    },
+    {
+      "elected": "1998-12-01",
+      "ended": "1999-03-01",
+      "name": "POPE, Maurice",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "1999-08-27",
+      "name": "TARAZI, Roger",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-09-09",
+      "ended": "2007-05-02",
+      "name": "CLAYTON, Michael",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-05-02",
+      "ended": "2007-06-30",
+      "name": "HAN, Seung Don",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "temporary replacement"
+    },
+    {
+      "elected": "2007-06-19",
+      "ended": "2007-08-03",
+      "name": "SULTAN, Alain",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "0"
+    },
+    {
+      "elected": "2007-08-03",
+      "ended": "(current)",
+      "name": "SULTAN, Alain",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "Re-appointed from end of #37bis"
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--S1--officialsHistory.htm"
+}

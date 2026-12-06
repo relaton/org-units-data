@@ -1,0 +1,493 @@
+{
+  "code": "R1",
+  "group": "3GPP RAN 1",
+  "officials": [
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-02-22",
+      "name": "FURUYA, Yukitsuna",
+      "op": "ETSI",
+      "organization": "NEC Corporation",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2005-08-31",
+      "name": "GERSTENBERGER, Dirk",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-02-26",
+      "ended": "2001-03-01",
+      "name": "TOSKALA, Antti",
+      "op": "ETSI",
+      "organization": "Nokia Networks Oy",
+      "position": "Chair",
+      "remarks": "Elected RAN1#2"
+    },
+    {
+      "elected": "2001-03-01",
+      "ended": "2003-02-18",
+      "name": "TOSKALA, Antti",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "elected at RAN1#2 22-25/02/99"
+    },
+    {
+      "elected": "2003-02-18",
+      "ended": "2005-03-11",
+      "name": "GERSTENBERGER, Dirk",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "elected at RAN1#31"
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2007-08-21",
+      "name": "GERSTENBERGER, Dirk",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-08-21",
+      "ended": "2009-08-28",
+      "name": "GERSTENBERGER, Dirk",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected at RAN1#50"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "BAKER, Matthew",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Chair",
+      "remarks": "elected at RAN1#58"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2013-08-23",
+      "name": "BAKER, Matthew",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Chair",
+      "remarks": "re-elected at RAN1#66"
+    },
+    {
+      "elected": "2013-08-24",
+      "ended": "2015-08-28",
+      "name": "NAGATA, Satoshi",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Chair",
+      "remarks": "Elected at RAN1#74"
+    },
+    {
+      "elected": "2015-08-28",
+      "ended": "2017-08-21",
+      "name": "NAGATA, Satoshi",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Chair",
+      "remarks": "re-elected at RAN1#82"
+    },
+    {
+      "elected": "2017-08-21",
+      "ended": "2019-08-30",
+      "name": "CHEN, Wanshi",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Chair",
+      "remarks": "elected at RAN1#90"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-05-11",
+      "name": "CHEN, Wanshi",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Chair",
+      "remarks": "elected at RAN1#98"
+    },
+    {
+      "elected": "2021-05-11",
+      "ended": "2023-05-26",
+      "name": "KIM, Younsun",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Chair",
+      "remarks": "Elected at RAN1#105-e"
+    },
+    {
+      "elected": "2023-05-26",
+      "ended": "2025-05-23",
+      "name": "KIM, Younsun",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Chair",
+      "remarks": "Re-elected at RAN1#113 - 2nd term"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "(current)",
+      "name": "XU, Xiaodong",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Chair",
+      "remarks": "elected at RAN1#121"
+    },
+    {
+      "elected": "1999-02-22",
+      "ended": "2001-03-01",
+      "name": "NAKAMURA, Takehiro",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN1#2 22-25/02/99"
+    },
+    {
+      "elected": "2001-03-01",
+      "ended": "2003-02-18",
+      "name": "USUDA, Masafumi",
+      "op": "TTC",
+      "organization": "NTT DOCOMO INC.",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-03-01",
+      "ended": "2003-02-18",
+      "name": "LEE, Hyeon Woo",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-02-18",
+      "ended": "2005-03-11",
+      "name": "USUDA, Masafumi",
+      "op": "TTC",
+      "organization": "NTT DOCOMO INC.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN1#31"
+    },
+    {
+      "elected": "2003-02-18",
+      "ended": "2005-03-11",
+      "name": "LEE, Juho",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN1#31"
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2007-08-21",
+      "name": "LEE, Juho",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2007-08-21",
+      "name": "ABETA, Sadayuki",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-08-21",
+      "ended": "2009-08-28",
+      "name": "ABETA, Sadayuki",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN1#50"
+    },
+    {
+      "elected": "2007-08-21",
+      "ended": "2008-08-28",
+      "name": "LEE, Juho",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN1#50"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "ABE, Tetsushi",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN1#58"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "ZHANG, Charlie (jianzhong)",
+      "op": "ATIS",
+      "organization": "Samsung Research America",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN1#58"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2013-08-23",
+      "name": "ZHANG, Jianzhong (charlie)",
+      "op": "ATIS",
+      "organization": "Samsung Research America",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN1#66"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2011-10-16",
+      "name": "ABE, Tetsushi",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN1#66"
+    },
+    {
+      "elected": "2011-11-20",
+      "ended": "2013-08-23",
+      "name": "NAGATA, Satoshi",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN1#67"
+    },
+    {
+      "elected": "2013-08-24",
+      "ended": "2015-08-28",
+      "name": "CHEN, Wanshi",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN1#74"
+    },
+    {
+      "elected": "2013-10-11",
+      "ended": "2015-10-09",
+      "name": "BAKER, Matthew",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2015-08-28",
+      "ended": "2017-08-21",
+      "name": "CHEN, Wanshi",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN1#82"
+    },
+    {
+      "elected": "2015-10-10",
+      "ended": "2016-01-04",
+      "name": "BAKER, Matthew",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN1#82bis"
+    },
+    {
+      "elected": "2016-01-04",
+      "ended": "2016-04-11",
+      "name": "BAKER, Matthew",
+      "op": "ETSI",
+      "organization": "Nokia France",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN1#82bis"
+    },
+    {
+      "elected": "2016-04-11",
+      "ended": "2017-10-13",
+      "name": "BAKER, Matthew",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "Acquisition of ALU by NOKIA - End of term October 2017"
+    },
+    {
+      "elected": "2017-08-23",
+      "ended": "2019-08-30",
+      "name": "KIM, Younsun",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN1#90"
+    },
+    {
+      "elected": "2017-10-09",
+      "ended": "2019-10-20",
+      "name": "KOORAPATY, Havish",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN1#90bis"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-05-11",
+      "name": "KIM, Younsun",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN1#98 2nd term"
+    },
+    {
+      "elected": "2019-10-21",
+      "ended": "2021-10-19",
+      "name": "KOORAPATY, Havish",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN1#98bis 2nd term"
+    },
+    {
+      "elected": "2021-05-14",
+      "ended": "2023-05-26",
+      "name": "XU, Xiaodong",
+      "op": "CCSA",
+      "organization": "CMDI",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN1#105-e"
+    },
+    {
+      "elected": "2021-10-19",
+      "ended": "2023-10-13",
+      "name": "MAZZARESE, David",
+      "op": "ETSI",
+      "organization": "Huawei Technologies France",
+      "position": "Vice Chair",
+      "remarks": "elected at R1#106-bis-e - 1st Term"
+    },
+    {
+      "elected": "2023-05-26",
+      "ended": "2025-05-23",
+      "name": "XU, Xiaodong",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at RAN1#113 - 2nd term"
+    },
+    {
+      "elected": "2023-10-14",
+      "ended": "2025-10-17",
+      "name": "MAZZARESE, David",
+      "op": "ETSI",
+      "organization": "Huawei Tech.(UK) Co.. Ltd",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at RAN1#114-bis - 2nd term"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "(current)",
+      "name": "FALAHATI, Sorour",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN1#121"
+    },
+    {
+      "elected": "2025-10-19",
+      "ended": "(current)",
+      "name": "HARADA, Hiroki",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN1#122-bis"
+    },
+    {
+      "elected": "1999-08-01",
+      "ended": "2002-09-13",
+      "name": "IKEDA, Shinobu",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2002-09-13",
+      "ended": "2004-10-01",
+      "name": "SASAKI, Tsukasa",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-10-01",
+      "ended": "2007-03-21",
+      "name": "ISHII, Yoshikazu",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-02-19",
+      "ended": "2013-09-30",
+      "name": "MERIAS, Patrick",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "(as contracted expert)"
+    },
+    {
+      "elected": "2013-10-01",
+      "ended": "2025-09-30",
+      "name": "MERIAS, Patrick",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "Retired"
+    },
+    {
+      "elected": "2025-09-12",
+      "ended": "2025-12-15",
+      "name": "TAYLOR, Carolyn",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2026-01-12",
+      "ended": "2026-07-10",
+      "name": "MERIAS, Patrick",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2026-07-13",
+      "ended": "(current)",
+      "name": "KAHTAVA, Jussi",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--R1--officialsHistory.htm"
+}

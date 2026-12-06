@@ -1,0 +1,79 @@
+{
+  "code": "C5",
+  "group": "3GPP CT 5",
+  "officials": [
+    {
+      "elected": "2005-03-11",
+      "ended": "2005-05-13",
+      "name": "ABARCA, Chelo",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-05-13",
+      "ended": "2005-09-01",
+      "name": "MCINTYRE, Joe",
+      "op": "ETSI",
+      "organization": "IBM Europe",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-03-09",
+      "ended": "2007-05-11",
+      "name": "MULLIGAN, Catherine",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Convenor",
+      "remarks": "appointed by CT email post CT#35"
+    },
+    {
+      "elected": "2005-09-01",
+      "ended": "2007-03-09",
+      "name": "O'NEILL, Damian",
+      "op": "ETSI",
+      "organization": "AePONA LTD",
+      "position": "Chair",
+      "remarks": "elected at CT5#32, resigned at CT#35"
+    },
+    {
+      "elected": "2007-05-11",
+      "ended": "2008-03-28",
+      "name": "MOUNIR ALAOUI, Salim",
+      "op": "ETSI",
+      "organization": "Orange SA",
+      "position": "Chair",
+      "remarks": "elected at CT5#39. Last meeting CT5#42. OSA moved"
+    },
+    {
+      "elected": "2005-09-01",
+      "ended": "2007-02-20",
+      "name": "GARG, Sukesh",
+      "op": "ETSI",
+      "organization": "Orange SA",
+      "position": "Vice Chair",
+      "remarks": "elected at CT5#32, resigned post CT5#38"
+    },
+    {
+      "elected": "2007-08-08",
+      "ended": "2008-03-28",
+      "name": "TAYLOR, Alan",
+      "op": "ETSI",
+      "organization": "AePONA LTD",
+      "position": "Vice Chair",
+      "remarks": "elected at CT5#40. Last meeting CT5#42. OSA moved"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2008-03-28",
+      "name": "ZOICAS, Adrian",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "Last meeting CT5#42 25-28 Mar 2008. OSA moved to O"
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--C5--officialsHistory.htm"
+}

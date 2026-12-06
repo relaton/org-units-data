@@ -1,0 +1,493 @@
+{
+  "code": "SP",
+  "group": "3GPP SA",
+  "officials": [
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "HARRISON, Fred",
+      "op": "ETSI",
+      "organization": "BT Group Plc",
+      "position": "Convenor",
+      "remarks": "Appointed at SA#1 as convenor"
+    },
+    {
+      "elected": "1998-12-21",
+      "ended": "2003-03-17",
+      "name": "ANDERSEN, Niels Peter Skov",
+      "op": "ETSI",
+      "organization": "Qualcomm Germany",
+      "position": "Chair",
+      "remarks": "re-elected 19/03/2001"
+    },
+    {
+      "elected": "2003-03-17",
+      "ended": "2005-03-14",
+      "name": "ANDERSEN, Niels Peter Skov",
+      "op": "ETSI",
+      "organization": "Qualcomm Germany",
+      "position": "Chair",
+      "remarks": "re-elected at SA#19"
+    },
+    {
+      "elected": "2005-03-14",
+      "ended": "2007-03-13",
+      "name": "HAYES, Stephen",
+      "op": "ATIS",
+      "organization": "Ericsson Inc.",
+      "position": "Chair",
+      "remarks": "Elected at SA#27"
+    },
+    {
+      "elected": "2007-03-13",
+      "ended": "2009-03-06",
+      "name": "HAYES, Stephen",
+      "op": "ATIS",
+      "organization": "Ericsson Inc.",
+      "position": "Chair",
+      "remarks": "Re-elected at TSG#35"
+    },
+    {
+      "elected": "2009-03-06",
+      "ended": "2011-03-18",
+      "name": "HAYES, Stephen",
+      "op": "ATIS",
+      "organization": "Ericsson Inc.",
+      "position": "Chair",
+      "remarks": "re-elected at SA#43"
+    },
+    {
+      "elected": "2011-03-18",
+      "ended": "2013-04-03",
+      "name": "BERTENYI, Balazs",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "elected at TSG#51"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-28",
+      "name": "BERTENYI, Balazs",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "re-elected at SA#59"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2017-03-09",
+      "name": "GUTTMAN, Erik",
+      "op": "ETSI",
+      "organization": "Samsung R&D Institute UK",
+      "position": "Chair",
+      "remarks": "elected at SA#67 (1st election)"
+    },
+    {
+      "elected": "2017-03-09",
+      "ended": "2019-03-22",
+      "name": "GUTTMAN, Erik",
+      "op": "ETSI",
+      "organization": "Samsung R&D Institute UK",
+      "position": "Chair",
+      "remarks": "re-elected at SA#75"
+    },
+    {
+      "elected": "2019-03-22",
+      "ended": "2021-04-27",
+      "name": "MAYER, Georg",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Chair",
+      "remarks": "Elected at SA#83"
+    },
+    {
+      "elected": "2021-04-28",
+      "ended": "2022-08-29",
+      "name": "MAYER, Georg",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Chair",
+      "remarks": "re-elected at SA#91-e 2nd term"
+    },
+    {
+      "elected": "2022-08-29",
+      "ended": "2023-04-27",
+      "name": "MAYER, Georg",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Chair",
+      "remarks": "Continued 2nd term started 2021-04-28 after change of employer. Organization represented for SA Chairmanship not changed"
+    },
+    {
+      "elected": "2023-04-28",
+      "ended": "2025-03-14",
+      "name": "JAIN, Puneet",
+      "op": "ATIS",
+      "organization": "Intel",
+      "position": "Chair",
+      "remarks": "elected at SA#99"
+    },
+    {
+      "elected": "2025-03-15",
+      "ended": "(current)",
+      "name": "JAIN, Puneet",
+      "op": "ATIS",
+      "organization": "Intel",
+      "position": "Chair",
+      "remarks": "re-elected at SA#107 (second term)"
+    },
+    {
+      "elected": "2001-03-19",
+      "ended": "2003-03-17",
+      "name": "JONES, Gary",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Vice Chair",
+      "remarks": "1999/03/01 1ST ELECTION"
+    },
+    {
+      "elected": "2001-03-19",
+      "ended": "2003-03-17",
+      "name": "NAKAMURA, Hiroshi",
+      "op": "ETSI",
+      "organization": "NTT DoCoMo",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-03-17",
+      "ended": "2004-06-07",
+      "name": "NAKAMURA, Hiroshi",
+      "op": "ETSI",
+      "organization": "NTT DoCoMo",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA#19"
+    },
+    {
+      "elected": "2003-03-17",
+      "ended": "2005-03-14",
+      "name": "JONES, Gary",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA#19"
+    },
+    {
+      "elected": "2004-06-07",
+      "ended": "2005-03-14",
+      "name": "KOSHIMIZU, Takashi",
+      "op": "ETSI",
+      "organization": "DOCOMO Communications Lab.",
+      "position": "Vice Chair",
+      "remarks": "elected at SA#24"
+    },
+    {
+      "elected": "2005-03-14",
+      "ended": "2007-03-13",
+      "name": "TOEPFER, Armin",
+      "op": "ETSI",
+      "organization": "Vodafone GmbH",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA#27"
+    },
+    {
+      "elected": "2005-03-14",
+      "ended": "2007-03-13",
+      "name": "HUANG, YuHong",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA#27"
+    },
+    {
+      "elected": "2005-06-06",
+      "ended": "2007-03-13",
+      "name": "SAMPSON, Nick",
+      "op": "ETSI",
+      "organization": "Orange SA",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA#28"
+    },
+    {
+      "elected": "2007-03-13",
+      "ended": "2009-03-06",
+      "name": "TOEPFER, Armin",
+      "op": "ETSI",
+      "organization": "Vodafone GmbH",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at SA#59"
+    },
+    {
+      "elected": "2007-03-13",
+      "ended": "2009-03-06",
+      "name": "KIM, Ki Young",
+      "op": "ETSI",
+      "organization": "LG Electronics France",
+      "position": "Vice Chair",
+      "remarks": "elected at TSG#35"
+    },
+    {
+      "elected": "2009-03-06",
+      "ended": "2011-03-18",
+      "name": "KIM, Ki Young",
+      "op": "TTA",
+      "organization": "LG Electronics Inc.",
+      "position": "Vice Chair",
+      "remarks": "elected at SA#43"
+    },
+    {
+      "elected": "2009-03-06",
+      "ended": "2011-03-18",
+      "name": "NODA, Aki",
+      "op": "ETSI",
+      "organization": "Fujitsu Limited",
+      "position": "Vice Chair",
+      "remarks": "elected at SA#43"
+    },
+    {
+      "elected": "2009-03-06",
+      "ended": "2011-03-18",
+      "name": "HOLLEY, Kevin",
+      "op": "ETSI",
+      "organization": "TELEFONICA S.A.",
+      "position": "Vice Chair",
+      "remarks": "elected at SA#43"
+    },
+    {
+      "elected": "2011-03-18",
+      "ended": "2013-04-03",
+      "name": "JONES, Gary",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Vice Chair",
+      "remarks": "elected at TSG#51"
+    },
+    {
+      "elected": "2011-03-18",
+      "ended": "2013-04-03",
+      "name": "NODA, Aki",
+      "op": "ETSI",
+      "organization": "Fujitsu Limited",
+      "position": "Vice Chair",
+      "remarks": "elected at TSG#51"
+    },
+    {
+      "elected": "2011-03-18",
+      "ended": "2013-04-03",
+      "name": "CHOI, Sungho",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at TSG#51"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-28",
+      "name": "TOCHE, Christian",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA#59 ( 1st election)"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-28",
+      "name": "JONES, Gary",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA#59"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-28",
+      "name": "YOKOTA, Daisuke",
+      "op": "ARIB",
+      "organization": "SoftBank Corp.",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA#59 (1st election)"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2017-03-09",
+      "name": "YOKOTA, Daisuke",
+      "op": "ARIB",
+      "organization": "SoftBank Corp.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA#67(2nd election)"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2017-03-09",
+      "name": "TOCHE, Christian",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA#67(2nd election)"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2017-03-09",
+      "name": "SCHUMACHER, Greg",
+      "op": "ATIS",
+      "organization": "Sprint Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at SA#67(1st election)"
+    },
+    {
+      "elected": "2017-03-09",
+      "ended": "2019-03-22",
+      "name": "SCHUMACHER, Greg",
+      "op": "ATIS",
+      "organization": "Sprint Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA#75"
+    },
+    {
+      "elected": "2017-03-09",
+      "ended": "2019-03-22",
+      "name": "KIM, Laeyoung",
+      "op": "TTA",
+      "organization": "LG Electronics Inc.",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA#75"
+    },
+    {
+      "elected": "2017-03-09",
+      "ended": "2019-03-22",
+      "name": "NAKANO, Yusuke",
+      "op": "ARIB",
+      "organization": "KDDI Corporation",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA#75"
+    },
+    {
+      "elected": "2019-03-22",
+      "ended": "2021-04-27",
+      "name": "NAKANO, Yusuke",
+      "op": "ARIB",
+      "organization": "KDDI Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA#83"
+    },
+    {
+      "elected": "2019-03-22",
+      "ended": "2021-04-27",
+      "name": "KIM, Laeyoung",
+      "op": "TTA",
+      "organization": "LG Electronics Inc.",
+      "position": "Vice Chair",
+      "remarks": "re-elected atSA#83"
+    },
+    {
+      "elected": "2019-03-22",
+      "ended": "2020-04-01",
+      "name": "SCHUMACHER, Greg",
+      "op": "ATIS",
+      "organization": "Sprint Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected atSA#83"
+    },
+    {
+      "elected": "2020-04-01",
+      "ended": "2021-04-27",
+      "name": "SCHUMACHER, Greg",
+      "op": "ATIS",
+      "organization": "Sprint Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected#83 T-Mobile&Sprint"
+    },
+    {
+      "elected": "2021-04-28",
+      "ended": "2023-04-27",
+      "name": "MUSTAPHA, Mona",
+      "op": "ETSI",
+      "organization": "Apple France",
+      "position": "Vice Chair",
+      "remarks": "elected at SA#91-e"
+    },
+    {
+      "elected": "2021-04-28",
+      "ended": "2023-04-27",
+      "name": "YOUNGE, Mark",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Vice Chair",
+      "remarks": "elected at SA#91-e"
+    },
+    {
+      "elected": "2021-04-28",
+      "ended": "2023-04-27",
+      "name": "NAGATA, Satoshi",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "elected at SA#91-e"
+    },
+    {
+      "elected": "2023-04-28",
+      "ended": "2025-03-14",
+      "name": "NAGATA, Satoshi",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA#99 2nd term"
+    },
+    {
+      "elected": "2023-04-28",
+      "ended": "2025-03-14",
+      "name": "YOUNGE, Mark",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA#99 2nd term"
+    },
+    {
+      "elected": "2023-04-28",
+      "ended": "2025-03-14",
+      "name": "MUSTAPHA, Mona",
+      "op": "ETSI",
+      "organization": "Apple France",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA#99 2nd term"
+    },
+    {
+      "elected": "2025-03-15",
+      "ended": "(current)",
+      "name": "ACHTER, Johannes",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "elected at SA#107"
+    },
+    {
+      "elected": "2025-03-15",
+      "ended": "(current)",
+      "name": "SUN, Tao",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at SA#107"
+    },
+    {
+      "elected": "2025-03-15",
+      "ended": "(current)",
+      "name": "KIM, Laeyoung",
+      "op": "TTA",
+      "organization": "LG Electronics Inc.",
+      "position": "Vice Chair",
+      "remarks": "elected at SA#107"
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "(current)",
+      "name": "POPE, Maurice",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--SP--officialsHistory.htm"
+}

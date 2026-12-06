@@ -1,0 +1,356 @@
+---
+id: https://relaton.org/units/3gpp/SA5
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: S5
+- scheme: 3gpp-url-code
+  notation: TSG-WG--S5
+names:
+- language: en
+  text: Management, Orchestration and Charging
+abbreviations:
+- language: en
+  text: SA5
+status:
+- status: active
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/service-system-aspects-sa
+    at: '2026-12-06T06:17:19Z'
+    sha256: df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/SA
+posts:
+- role: convener
+  holder:
+    name: YUHAN, Albert
+  term:
+    from: '1998-12-07'
+    to: '1999-03-01'
+- role: convener
+  holder:
+    name: CABRERA, Inaki
+  term:
+    from: '1998-12-07'
+    to: '1999-03-01'
+- role: chair
+  holder:
+    name: YUHAN, Albert
+  term:
+    from: '1999-03-01'
+    to: '2001-02-27'
+- role: chair
+  holder:
+    name: YUHAN, Albert
+  term:
+    from: '2001-02-27'
+    to: '2002-02-18'
+- role: chair
+  holder:
+    name: TRUSS, Michael
+  term:
+    from: '2002-04-05'
+    to: '2004-03-30'
+- role: chair
+  holder:
+    name: TRUSS, Michael
+  term:
+    from: '2004-03-30'
+    to: '2005-08-31'
+- role: chair
+  holder:
+    name: TOCHE, Christian
+  term:
+    from: '2005-08-31'
+    to: '2006-05-08'
+- role: chair
+  holder:
+    name: TOCHE, Christian
+  term:
+    from: '2006-05-08'
+    to: '2007-08-28'
+- role: chair
+  holder:
+    name: TOCHE, Christian
+  term:
+    from: '2007-08-28'
+    to: '2009-09-04'
+- role: chair
+  holder:
+    name: TOCHE, Christian
+  term:
+    from: '2009-09-04'
+    to: '2011-08-26'
+- role: chair
+  holder:
+    name: TOCHE, Christian
+  term:
+    from: '2011-08-27'
+    to: '2013-08-23'
+- role: chair
+  holder:
+    name: TOCHE, Christian
+  term:
+    from: '2013-08-24'
+    to: '2015-08-28'
+- role: chair
+  holder:
+    name: TOVINGER, Thomas
+  term:
+    from: '2015-08-28'
+    to: '2017-08-22'
+- role: chair
+  holder:
+    name: TOVINGER, Thomas
+  term:
+    from: '2017-08-22'
+    to: '2019-08-30'
+- role: chair
+  holder:
+    name: TOVINGER, Thomas
+  term:
+    from: '2019-08-24'
+    to: '2019-08-30'
+- role: chair
+  holder:
+    name: TOVINGER, Thomas
+  term:
+    from: '2019-08-31'
+    to: '2021-08-31'
+- role: chair
+  holder:
+    name: TOVINGER, Thomas
+  term:
+    from: '2021-08-31'
+    to: '2023-08-25'
+- role: chair
+  holder:
+    name: ZOU, Lan
+  term:
+    from: '2023-08-25'
+    to: '2025-08-29'
+- role: chair
+  holder:
+    name: ZOU, Lan
+  term:
+    from: '2025-08-30'
+- role: vice-chair
+  holder:
+    name: TRUSS, Michael
+  term:
+    from: '2001-02-27'
+    to: '2002-04-05'
+- role: vice-chair
+  holder:
+    name: TOCHE, Christian
+  term:
+    from: '2002-04-05'
+    to: '2004-03-30'
+- role: vice-chair
+  holder:
+    name: RICHTER, Thomas
+  term:
+    from: '2002-04-05'
+    to: '2003-07-21'
+- role: vice-chair
+  holder:
+    name: LI, Yewen
+  term:
+    from: '2003-07-21'
+    to: '2005-08-31'
+- role: vice-chair
+  holder:
+    name: TOCHE, Christian
+  term:
+    from: '2004-03-30'
+    to: '2005-08-31'
+- role: vice-chair
+  holder:
+    name: LI, Yewen
+  term:
+    from: '2005-08-31'
+    to: '2007-08-28'
+- role: vice-chair
+  holder:
+    name: GOERMER, Gerald
+  term:
+    from: '2005-08-31'
+    to: '2007-08-28'
+- role: vice-chair
+  holder:
+    name: ABA, Istvan
+  term:
+    from: '2007-08-28'
+    to: '2009-09-04'
+- role: vice-chair
+  holder:
+    name: TOVINGER, Thomas
+  term:
+    from: '2007-08-28'
+    to: '2009-09-04'
+- role: vice-chair
+  holder:
+    name: TOVINGER, Thomas
+  term:
+    from: '2009-09-04'
+    to: '2011-08-26'
+- role: vice-chair
+  holder:
+    name: ABA, Istvan
+  term:
+    from: '2009-09-04'
+    to: '2011-08-26'
+- role: vice-chair
+  holder:
+    name: ABA, Istvan
+  term:
+    from: '2011-08-27'
+    to: '2013-08-23'
+- role: vice-chair
+  holder:
+    name: TOVINGER, Thomas
+  term:
+    from: '2011-08-27'
+    to: '2013-08-23'
+- role: vice-chair
+  holder:
+    name: TOVINGER, Thomas
+  term:
+    from: '2013-08-24'
+    to: '2015-08-28'
+- role: vice-chair
+  holder:
+    name: CORNILY, Jean Michel
+  term:
+    from: '2013-08-24'
+    to: '2015-08-28'
+- role: vice-chair
+  holder:
+    name: CORNILY, Jean Michel
+  term:
+    from: '2015-08-28'
+    to: '2017-08-22'
+- role: vice-chair
+  holder:
+    name: TOCHE, Christian
+  term:
+    from: '2015-08-28'
+    to: '2017-08-22'
+- role: vice-chair
+  holder:
+    name: TOCHE, Christian
+  term:
+    from: '2017-08-22'
+    to: '2019-08-23'
+- role: vice-chair
+  holder:
+    name: CORNILY, Jean Michel
+  term:
+    from: '2017-08-22'
+    to: '2019-08-23'
+- role: vice-chair
+  holder:
+    name: ZOU, Lan
+  term:
+    from: '2019-08-31'
+    to: '2021-08-31'
+- role: vice-chair
+  holder:
+    name: GARDELLA, Maryse
+  term:
+    from: '2019-08-31'
+    to: '2021-08-31'
+- role: vice-chair
+  holder:
+    name: GÖRMER, Gerald
+  term:
+    from: '2021-08-31'
+    to: '2023-08-25'
+- role: vice-chair
+  holder:
+    name: ZOU, Lan
+  term:
+    from: '2021-08-31'
+    to: '2023-08-25'
+- role: vice-chair
+  holder:
+    name: TOVINGER, Thomas
+  term:
+    from: '2023-08-25'
+    to: '2025-08-29'
+- role: vice-chair
+  holder:
+    name: ANDRIANOV, Anatoly
+  term:
+    from: '2023-08-25'
+    to: '2025-08-29'
+- role: vice-chair
+  holder:
+    name: WANG, Zhaoning
+  term:
+    from: '2025-08-30'
+- role: vice-chair
+  holder:
+    name: AYANI, Zhulia
+  term:
+    from: '2025-08-30'
+- role: secretary
+  holder:
+    name: SANDERS, Michael
+  term:
+    from: '1998-12-07'
+    to: '2000-01-24'
+- role: secretary
+  holder:
+    name: ZOICAS, Adrian
+  term:
+    from: '2000-01-26'
+    to: '2008-03-17'
+- role: secretary
+  holder:
+    name: ZUMERLE, Dionisio
+  term:
+    from: '2008-03-17'
+    to: '2012-03-05'
+- role: secretary
+  holder:
+    name: CANO SOVERI, Mirko
+  term:
+    from: '2012-03-05'
+    to: '2024-01-01'
+- role: secretary
+  holder:
+    name: KRAUSE, Joern
+  term:
+    from: '2018-07-05'
+    to: '2018-08-31'
+- role: secretary
+  holder:
+    name: MOUQUET, Antoine
+  term:
+    from: '2024-01-01'
+    to: '2025-03-25'
+- role: secretary
+  holder:
+    name: SIGOVICH, Ingbert
+  term:
+    from: '2026-03-25'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/service-system-aspects-sa
+  at: '2026-12-06T06:17:19Z'
+  sha256: df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--S5--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: df21c5c860b08f10c2c1ea1c9efa36c01318b06aede6c0997a29f4a09064e922

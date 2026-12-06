@@ -1,0 +1,170 @@
+---
+id: https://relaton.org/units/3gpp/SA6
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: S6
+- scheme: 3gpp-url-code
+  notation: TSG-WG--S6
+names:
+- language: en
+  text: Application Enablement and Critical Communication Applications
+abbreviations:
+- language: en
+  text: SA6
+status:
+- status: active
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/service-system-aspects-sa
+    at: '2026-12-06T06:17:19Z'
+    sha256: df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/SA
+posts:
+- role: chair
+  holder:
+    name: HOWELL, Andrew
+  term:
+    from: '2015-02-25'
+    to: '2016-02-05'
+- role: chair
+  holder:
+    name: LAIR, Yannick
+  term:
+    from: '2016-02-07'
+    to: '2018-02-23'
+- role: chair
+  holder:
+    name: LAIR, Yannick
+  term:
+    from: '2018-02-26'
+    to: '2018-03-09'
+- role: chair
+  holder:
+    name: CHITTURI, Suresh
+  term:
+    from: '2018-03-10'
+    to: '2020-02-28'
+- role: chair
+  holder:
+    name: CHITTURI, Suresh
+  term:
+    from: '2020-02-28'
+    to: '2022-02-22'
+- role: chair
+  holder:
+    name: SOLOWAY, Alan
+  term:
+    from: '2022-02-22'
+    to: '2024-03-01'
+- role: chair
+  holder:
+    name: MONRAD, Atle
+  term:
+    from: '2024-03-01'
+    to: '2026-02-09'
+- role: chair
+  holder:
+    name: MONRAD, Atle
+  term:
+    from: '2026-02-10'
+- role: vice-chair
+  holder:
+    name: CHITTURI, Suresh
+  term:
+    from: '2015-02-25'
+    to: '2017-02-17'
+- role: vice-chair
+  holder:
+    name: CHATER-LEA, David
+  term:
+    from: '2015-02-26'
+    to: '2017-02-17'
+- role: vice-chair
+  holder:
+    name: CHATER-LEA, David
+  term:
+    from: '2017-02-18'
+    to: '2019-03-01'
+- role: vice-chair
+  holder:
+    name: CHITTURI, Suresh
+  term:
+    from: '2017-02-18'
+    to: '2018-03-09'
+- role: vice-chair
+  holder:
+    name: SOLOWAY, Alan
+  term:
+    from: '2018-04-17'
+    to: '2021-04-20'
+- role: vice-chair
+  holder:
+    name: VIALEN, Jukka
+  term:
+    from: '2019-02-26'
+    to: '2021-04-20'
+- role: vice-chair
+  holder:
+    name: VIALEN, Jukka
+  term:
+    from: '2021-04-20'
+    to: '2023-04-21'
+- role: vice-chair
+  holder:
+    name: SOLOWAY, Alan
+  term:
+    from: '2021-04-20'
+    to: '2022-02-22'
+- role: vice-chair
+  holder:
+    name: PATTAN, Basavaraj (Basu)
+  term:
+    from: '2022-07-02'
+    to: '2024-08-23'
+- role: vice-chair
+  holder:
+    name: VIALEN, Jukka
+  term:
+    from: '2023-04-21'
+    to: '2025-04-11'
+- role: vice-chair
+  holder:
+    name: PATTAN, Basavaraj (Basu)
+  term:
+    from: '2024-08-24'
+    to: '2026-08-28'
+- role: vice-chair
+  holder:
+    name: VIALEN, Jukka
+  term:
+    from: '2025-04-12'
+- role: vice-chair
+  holder:
+    name: PATEROMICHELAKIS, Emmanouil
+  term:
+    from: '2026-08-29'
+- role: secretary
+  holder:
+    name: MATTSSON, Bernt
+  term:
+    from: '2014-12-12'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/service-system-aspects-sa
+  at: '2026-12-06T06:17:19Z'
+  sha256: df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--S6--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: baeb747406e3e79fd0c4d8b80ed10f9392f2a51a896588c42d1deda48c1ac6be
