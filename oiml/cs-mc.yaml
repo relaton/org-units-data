@@ -1,0 +1,59 @@
+---
+id: https://relaton.org/units/oiml/cs-mc
+sdo:
+  ref: https://www.oiml.org
+  name: OIML
+kind:
+  scheme: oiml
+  concept: OIML-CS Management Committee
+  shared: systems-committee
+  duration: standing
+names:
+- language: en
+  text: OIML-CS Management Committee
+abbreviations:
+- language: en
+  text: MC
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:47:10Z'
+  source:
+    feed: oiml-cs-management-structure
+    page: https://www.oiml.org/en/oiml-cs/management-structure
+    at: '2026-12-06T07:47:10Z'
+    sha256: 728064a095eec6b4557ecde3191ed050c1b350e289cdc63dd68b75ecfa0c52c8
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/oiml/ciml
+posts:
+- role: chair
+  holder:
+    name: Marc Schmidt
+  term:
+    from: '2025'
+    to: '2027'
+  period: 2025-2027
+- role: deputy
+  holder:
+    name: Katharina Gierschke
+  term:
+    from: '2025'
+    to: '2027'
+  period: 2025-2027
+- role: executive-secretary
+  holder:
+    name: Paul Dixon
+charter:
+  document:
+    ref: https://www.oiml.org/en/oiml-cs/docs/oiml-cs-od-01-edition-5.pdf
+    identifier: OD-01
+sources:
+- feed: oiml-cs-management-structure
+  page: https://www.oiml.org/en/oiml-cs/management-structure
+  at: '2026-12-06T07:47:10Z'
+  sha256: 728064a095eec6b4557ecde3191ed050c1b350e289cdc63dd68b75ecfa0c52c8
+- feed: org-units-research oiml.md
+  page: https://www.oiml.org/en/oiml-cs/management-structure
+  at: '2026-12-05'

@@ -1,0 +1,34 @@
+---
+id: https://relaton.org/units/oiml/ceems-ag
+sdo:
+  ref: https://www.oiml.org
+  name: OIML
+kind:
+  scheme: oiml
+  concept: CEEMS Advisory Group
+  shared: advisory-group
+  duration: standing
+names:
+- language: en
+  text: CEEMS Advisory Group
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:46:58Z'
+  source:
+    feed: oiml-tc-sc-register
+    page: https://www.oiml.org/en/tc-sc-pg/tc-sc
+    at: '2026-12-06T07:46:58Z'
+    sha256: 00d404403b1af0c4e0770e21cf4b84a2499edd6e6657904b659114071adf142d
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/oiml/ceems
+sources:
+- feed: oiml-tc-sc-register
+  page: https://www.oiml.org/en/tc-sc-pg/tc-sc
+  at: '2026-12-06T07:46:58Z'
+  sha256: 00d404403b1af0c4e0770e21cf4b84a2499edd6e6657904b659114071adf142d
+- feed: org-units-research oiml.md
+  page: https://www.oiml.org/en/structure
+  at: '2026-12-05'

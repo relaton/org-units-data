@@ -1,0 +1,63 @@
+---
+id: https://relaton.org/units/oiml/presidential-council
+sdo:
+  ref: https://www.oiml.org
+  name: OIML
+kind:
+  scheme: oiml
+  concept: Presidential Council
+  shared: council
+  duration: standing
+names:
+- language: en
+  text: Presidential Council
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:47:05Z'
+  source:
+    feed: oiml-ciml-presidency
+    page: https://www.oiml.org/en/structure/ciml/presidency
+    at: '2026-12-06T07:47:05Z'
+    sha256: a3989d7b8e329b1871a6d6ed6dbd14c60180cd6131afea15ac3d56e4242cd5c6
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/oiml/ciml
+members:
+- member:
+    name: Dr Bobjoseph Mathew
+  role: president
+- member:
+    name: Ms Renée Hansson
+  role: vice-president
+- member:
+    name: Mr Bill Loizides
+  role: vice-president
+- member:
+    name: Mr Bai Qingyuan
+  role: member
+- member:
+    name: Dr Katya Delak
+  role: member
+- member:
+    name: Mr Robert Lambregts
+  role: member
+- member:
+    name: Mr Humphrey Nkobeni
+  role: member
+- member:
+    name: Dr Akihiro Ota
+  role: member
+posts:
+- role: secretary
+  holder:
+    name: Mr Anthony Donnellan
+sources:
+- feed: oiml-ciml-presidency
+  page: https://www.oiml.org/en/structure/ciml/presidency
+  at: '2026-12-06T07:47:05Z'
+  sha256: a3989d7b8e329b1871a6d6ed6dbd14c60180cd6131afea15ac3d56e4242cd5c6
+- feed: org-units-research oiml.md
+  page: https://www.oiml.org/en/structure/ciml/presidency
+  at: '2026-12-05'

@@ -1,0 +1,52 @@
+---
+id: https://relaton.org/units/oiml/ciml
+sdo:
+  ref: https://www.oiml.org
+  name: OIML
+kind:
+  scheme: oiml
+  concept: International Committee of Legal Metrology
+  shared: executive-council
+  duration: standing
+names:
+- language: en
+  text: International Committee of Legal Metrology
+abbreviations:
+- language: en
+  text: CIML
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:47:02Z'
+  source:
+    feed: oiml-structure-ciml
+    page: https://www.oiml.org/en/structure/ciml
+    at: '2026-12-06T07:47:02Z'
+    sha256: b0d534d831c4a972563cafdbcfdfd7a7a67ec2aed80434f8e7bed9b29e11943b
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/oiml/conference
+posts:
+- role: president
+  holder:
+    name: Dr Bobjoseph Mathew
+- role: vice-president
+  holder:
+    name: Ms Renée Hansson
+- role: vice-president
+  holder:
+    name: Mr Bill Loizides
+sources:
+- feed: oiml-structure
+  page: https://www.oiml.org/en/structure
+  at: '2026-12-06T07:46:52Z'
+  sha256: 65f2ee562a499ecfb64a6bd4ee62f4afd8f13d4917d9e404c3849406e77f906c
+- feed: oiml-structure-ciml
+  page: https://www.oiml.org/en/structure/ciml
+  at: '2026-12-06T07:47:02Z'
+  sha256: b0d534d831c4a972563cafdbcfdfd7a7a67ec2aed80434f8e7bed9b29e11943b
+- feed: oiml-ciml-presidency
+  page: https://www.oiml.org/en/structure/ciml/presidency
+  at: '2026-12-06T07:47:05Z'
+  sha256: a3989d7b8e329b1871a6d6ed6dbd14c60180cd6131afea15ac3d56e4242cd5c6
