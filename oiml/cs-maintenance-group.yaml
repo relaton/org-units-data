@@ -1,0 +1,35 @@
+---
+id: https://relaton.org/units/oiml/cs-maintenance-group
+sdo:
+  ref: https://www.oiml.org
+  name: OIML
+kind:
+  scheme: oiml
+  concept: OIML-CS Maintenance Group
+  shared: working-group
+  duration: standing
+names:
+- language: en
+  text: OIML-CS Maintenance Group
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:47:10Z'
+  source:
+    feed: oiml-cs-management-structure
+    page: https://www.oiml.org/en/oiml-cs/management-structure
+    at: '2026-12-06T07:47:10Z'
+    sha256: 728064a095eec6b4557ecde3191ed050c1b350e289cdc63dd68b75ecfa0c52c8
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/oiml/cs-mc
+posts:
+- role: convener
+  holder:
+    name: Alex Winchester
+sources:
+- feed: oiml-cs-management-structure
+  page: https://www.oiml.org/en/oiml-cs/management-structure
+  at: '2026-12-06T07:47:10Z'
+  sha256: 728064a095eec6b4557ecde3191ed050c1b350e289cdc63dd68b75ecfa0c52c8
