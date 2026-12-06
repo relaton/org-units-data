@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/itu-t/q1-15
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Q
+  shared: question
+  duration: time-bound
+identifiers:
+- scheme: itu-t-q
+  notation: Q1/15
+names:
+- language: en
+  text: Coordination of access and home network transport Standards
+  valid:
+    from: '2022'
+    to: '2024'
+abbreviations:
+- language: en
+  text: Q1/15
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=15&Period=17
+    at: '2026-12-06T07:14:58Z'
+    sha256: a74937108fb285d746bfec6930c1c0fd536eb7333b5ce267ec0bd71feec053e4
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/wp1-15
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=15&Period=17
+  at: '2026-12-06T07:14:58Z'
+  sha256: a74937108fb285d746bfec6930c1c0fd536eb7333b5ce267ec0bd71feec053e4

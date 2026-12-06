@@ -1,0 +1,53 @@
+---
+id: https://relaton.org/units/itu-t/q6-12
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Q
+  shared: question
+  duration: time-bound
+identifiers:
+- scheme: itu-t-q
+  notation: Q6/12
+names:
+- language: en
+  text: Analysis methods for speech and audio using complex measurement signals
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: Q6/12
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=12&Period=17
+    at: '2026-12-06T07:14:58Z'
+    sha256: 57ec08c483e1d1de088b9a06ee4d1d5a625ba41aa07a1362ac239b689b44eaa9
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=12&Period=18
+    at: '2026-12-06T07:14:58Z'
+    sha256: 9b401eeafec84e8627f2dc5bd1ca94411e82fcf45e391be462fa10f3dfac3360
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/wp1-12
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=12&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: 9b401eeafec84e8627f2dc5bd1ca94411e82fcf45e391be462fa10f3dfac3360

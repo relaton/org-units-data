@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/itu-t/wp3-20
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: WP
+  shared: working-party
+  duration: period-bound
+identifiers:
+- scheme: itu-t-wp
+  notation: WP3/20
+names:
+- language: en
+  text: Data, security and decentralization
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: WP3/20
+status:
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=20&Period=18
+    at: '2026-12-06T07:14:58Z'
+    sha256: 1df3f025beaf069fa0accddc4b5c559684f4b6f81fe8d9cf17526cb2550239fe
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/sg20
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=20&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: 1df3f025beaf069fa0accddc4b5c559684f4b6f81fe8d9cf17526cb2550239fe

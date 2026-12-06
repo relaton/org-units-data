@@ -1,0 +1,54 @@
+---
+id: https://relaton.org/units/itu-t/scv
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Standardization Committee for Vocabulary
+  shared: technical-committee
+  duration: standing
+identifiers:
+- notation: SCV
+names:
+- language: en
+  text: Standardization Committee for Vocabulary
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: SCV
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/2022-2024/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: cb8c7da91fbb01fe6547d9201ae65520dbee472f521bf033b7f4ede2d6d69b7b
+  certainty: inferred
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+  certainty: inferred
+parents:
+- organization:
+    ref: https://relaton.org/orgs/itu-t
+    name: Telecommunication Standardization Sector
+    abbreviation: ITU-T
+sources:
+- feed: itu-t-studygroups
+  page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+  at: '2026-12-06T07:14:58Z'
+  sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2

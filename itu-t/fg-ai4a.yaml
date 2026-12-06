@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/itu-t/fg-ai4a
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: FG
+  shared: focus-group
+  duration: time-bound
+identifiers:
+- scheme: itu-fg
+  notation: FG-AI4A
+names:
+- language: en
+  text: ITU-T Focus Group on Artificial Intelligence (AI) and Internet of Things (IoT)
+    for Digital Agriculture
+abbreviations:
+- language: en
+  text: FG-AI4A
+status:
+- status: concluded
+  valid:
+    from: 2024-06
+  source:
+    feed: itu-t-focusgroups-concluded
+    page: https://www.itu.int/en/ITU-T/focusgroups/Pages/concluded.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: a29b5b1e8b770a6bacbd3a18677d415db5279ced5a52e95883f0a0d13f413c89
+  certainty: stated
+events:
+- type: formation
+  date: 2021-10
+  certainty: stated
+- type: state-change
+  date: 2024-06
+  certainty: stated
+sources:
+- feed: itu-t-focusgroups-concluded
+  page: https://www.itu.int/en/ITU-T/focusgroups/Pages/concluded.aspx
+  at: '2026-12-06T07:14:58Z'
+  sha256: a29b5b1e8b770a6bacbd3a18677d415db5279ced5a52e95883f0a0d13f413c89

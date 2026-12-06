@@ -1,0 +1,59 @@
+---
+id: https://relaton.org/units/itu-t/q20-13
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Q
+  shared: question
+  duration: time-bound
+identifiers:
+- scheme: itu-t-q
+  notation: Q20/13
+names:
+- language: en
+  text: 'Networks beyond IMT-2020 and machine learning: Requirements and architecture'
+  valid:
+    from: '2022'
+    to: '2024'
+- language: en
+  text: 'International mobile telecommunications (IMT) networks and artificial intelligence/machine
+    learning: Requirements and architecture'
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: Q20/13
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=13&Period=17
+    at: '2026-12-06T07:14:58Z'
+    sha256: c2bbe42cb6501996ab0f5fbd180ffaec563a5a22b7ca74210e4e8106fc3abe2e
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=13&Period=18
+    at: '2026-12-06T07:14:58Z'
+    sha256: ac3e007d06224d66d979aa29398e42fa0ed86424e9b058170fe74332b007985c
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/wp1-13
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=13&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: ac3e007d06224d66d979aa29398e42fa0ed86424e9b058170fe74332b007985c

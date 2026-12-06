@@ -1,0 +1,456 @@
+---
+id: https://relaton.org/units/itu-t/sg3
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Study Group
+  shared: study-group
+  duration: period-bound
+identifiers:
+- scheme: itu-t-sg
+  notation: SG3
+names:
+- language: en
+  text: Economic & policy issues
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: SG3
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/2022-2024/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: cb8c7da91fbb01fe6547d9201ae65520dbee472f521bf033b7f4ede2d6d69b7b
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/itu-t
+    name: Telecommunication Standardization Sector
+    abbreviation: ITU-T
+posts:
+- role: chair
+  holder:
+    name: Ahmed SAID
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Rasha AL TANBOUR
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Zuhair AL-ZUHAIR
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Omar ALNEMER
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Frederick ASUMANU
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Danilo CAIXETA CARVALHO
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Lanciné FOFANA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Eriko HONDO
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Mc Sathish KUMAR
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Kelsie RUTHERFORD
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Bakhtjan SMANOV
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Marthe UWAMARIYA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Tong WU
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Eriko HONDO
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Danilo CAIXETA CARVALHO
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Lanciné FOFANA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Hilda MUTSEYEKWA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Mc Sathish KUMAR
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Aminata DRAME
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Faisal ALOTAIBI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Tong WU
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Omar ALNEMER
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Frederick ASUMANU
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Tito LOPEZ
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: secretary
+  holder:
+    name: Martin ADOLPH
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: project-officer
+  holder:
+    name: May Thi AYE
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: administrative-assistant
+  holder:
+    name: Carolina LIMA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Ahmed SAID
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Zuhair AL-ZUHAIR
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Omar ALNEMER
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Frederick ASUMANU
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Liliana Nora BEIN
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Hui CHEN
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Ena DEKANIC
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Aminata DRAME
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Eriko HONDO
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Karima MAHMOUDI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Shailendra Kumar MISHRA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Marthe UWAMARIYA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Eriko HONDO
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Ena DEKANIC
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Sultan ALRUWAIS
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Abraão SILVA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Marthe UWAMARIYA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Mihail ION
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Omar ALNEMER
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Aminata DRAME
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Liliana Nora BEIN
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Karima MAHMOUDI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Hui CHEN
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Cynthia REDDOCK-DOWNES
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Zuhair AL-ZUHAIR
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Frederick ASUMANU
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: advisor
+  holder:
+    name: Martin ADOLPH
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: project-officer
+  holder:
+    name: May Thi AYE
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: administrative-assistant
+  holder:
+    name: Carolina LIMA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+sources:
+- feed: itu-t-studygroups
+  page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+  at: '2026-12-06T07:14:58Z'
+  sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+- feed: itu-list-mgmt
+  page: https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=03&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: e5a58ebcdf1bdcc4681fd18120e1ae25d64747c07729acd3000a6e8607753a89
+- feed: itu-list-mgmt
+  page: https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=03&Period=17
+  at: '2026-12-06T07:14:58Z'
+  sha256: b64c08842965f719a8ba7442c3b9495752d9a89b2a13b9b3a99c9ef902d81cf3

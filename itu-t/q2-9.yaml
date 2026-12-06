@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/itu-t/q2-9
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Q
+  shared: question
+  duration: time-bound
+identifiers:
+- scheme: itu-t-q
+  notation: Q2/9
+names:
+- language: en
+  text: Methods and practices for conditional access and content protection
+  valid:
+    from: '2022'
+    to: '2024'
+abbreviations:
+- language: en
+  text: Q2/9
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=09&Period=17
+    at: '2026-12-06T07:14:58Z'
+    sha256: 89a5c027f48ac59ab9198bc5fe3866c1d6d9c5657dbe0eded58ab6baef5d269c
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/wp1-9
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=09&Period=17
+  at: '2026-12-06T07:14:58Z'
+  sha256: 89a5c027f48ac59ab9198bc5fe3866c1d6d9c5657dbe0eded58ab6baef5d269c

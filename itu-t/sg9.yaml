@@ -1,0 +1,168 @@
+---
+id: https://relaton.org/units/itu-t/sg9
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Study Group
+  shared: study-group
+  duration: period-bound
+identifiers:
+- scheme: itu-t-sg
+  notation: Study Group 9
+- scheme: itu-t-sg
+  notation: SG9
+names:
+- language: en
+  text: Broadband cable & TV
+  valid:
+    from: '2022'
+    to: '2024'
+- language: en
+  text: Study Group 9
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: SG9
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/2022-2024/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: cb8c7da91fbb01fe6547d9201ae65520dbee472f521bf033b7f4ede2d6d69b7b
+  certainty: stated
+- status: concluded
+  period: 2025-2028
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+  certainty: stated
+- status: replaced
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/2022-2024/09/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: f631fcd3678217e472c5e5003c512c512942456f3d7d9e4aeba65e5ab1279864
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/itu-t
+    name: Telecommunication Standardization Sector
+    abbreviation: ITU-T
+posts:
+- role: chair
+  holder:
+    name: Satoshi MIYAJI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Pradipta BISWAS
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: TaeKyoon KIM
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Blaise MAMADOU
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Zhifan SHENG
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Zhifan SHENG
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Feng OUYANG
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Tatsuo SHIBATA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: TaeKyoon KIM
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Pradipta BISWAS
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: secretary
+  holder:
+    name: Stefano POLIDORI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: administrative-assistant
+  holder:
+    name: Hiba TAHAWI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+events:
+- type: merger
+  decidedBy:
+    abbreviation: WTSA-24
+  successors:
+  - ref: https://relaton.org/units/itu-t/sg21
+    scheme: itu-t-sg
+    notation: SG21
+  certainty: stated
+sources:
+- feed: itu-t-studygroups
+  page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+  at: '2026-12-06T07:14:58Z'
+  sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+- feed: itu-t-studygroups
+  page: https://www.itu.int/en/ITU-T/studygroups/2022-2024/Pages/default.aspx
+  at: '2026-12-06T07:14:58Z'
+  sha256: cb8c7da91fbb01fe6547d9201ae65520dbee472f521bf033b7f4ede2d6d69b7b
+- feed: itu-list-mgmt
+  page: https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=09&Period=17
+  at: '2026-12-06T07:14:58Z'
+  sha256: 1ea7cd522098f1930dc2b4a978571357e0d41ce654c85062c7b518f641902cfb

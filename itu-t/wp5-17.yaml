@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/itu-t/wp5-17
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: WP
+  shared: working-party
+  duration: period-bound
+identifiers:
+- scheme: itu-t-wp
+  notation: WP5/17
+names:
+- language: en
+  text: Fundamental security technologies
+  valid:
+    from: '2022'
+    to: '2024'
+abbreviations:
+- language: en
+  text: WP5/17
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=17
+    at: '2026-12-06T07:14:58Z'
+    sha256: 0d8866cefda4ecb0a79f1d34b3390a20f6ac56739e8505a25b31a14bb5fbe6db
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/sg17
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=17
+  at: '2026-12-06T07:14:58Z'
+  sha256: 0d8866cefda4ecb0a79f1d34b3390a20f6ac56739e8505a25b31a14bb5fbe6db

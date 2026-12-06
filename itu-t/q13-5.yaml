@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/itu-t/q13-5
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Q
+  shared: question
+  duration: time-bound
+identifiers:
+- scheme: itu-t-q
+  notation: Q13/5
+names:
+- language: en
+  text: Building circular and sustainable cities and communities
+  valid:
+    from: '2022'
+    to: '2024'
+abbreviations:
+- language: en
+  text: Q13/5
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=05&Period=17
+    at: '2026-12-06T07:14:58Z'
+    sha256: 801ae577d08b8317a9827c82f26ee74c49533998ffc9a77b01f5caf03ce44f4e
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/wp2-5
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=05&Period=17
+  at: '2026-12-06T07:14:58Z'
+  sha256: 801ae577d08b8317a9827c82f26ee74c49533998ffc9a77b01f5caf03ce44f4e

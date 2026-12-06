@@ -1,0 +1,358 @@
+---
+id: https://relaton.org/units/itu-t/sg12
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Study Group
+  shared: study-group
+  duration: period-bound
+identifiers:
+- scheme: itu-t-sg
+  notation: SG12
+names:
+- language: en
+  text: Performance, QoS & QoE
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: SG12
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/2022-2024/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: cb8c7da91fbb01fe6547d9201ae65520dbee472f521bf033b7f4ede2d6d69b7b
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/itu-t
+    name: Telecommunication Standardization Sector
+    abbreviation: ITU-T
+posts:
+- role: chair
+  holder:
+    name: Tania VILLA TRÁPALA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Hossam ABD EL MAOULA SAKER
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Abdulrahman ALDHBIBAN
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Arif ARISOY
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Alisher BABAXANOV
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Fiona Mary Kamikazi BEYARAAZA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Stavroula BOUZOUKI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Ahmed ESHAKRUNI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Abdul KAYUM
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Collins MBULO
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Malick SYLLA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Kazuhisa YAMAGISHI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Lei YANG
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Lars B. NIELSEN
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Markus FIEDLER
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Vincent BARRIAC
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Lei YANG
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Kazuhisa YAMAGISHI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Yvonne UMUTONI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: secretary
+  holder:
+    name: Martin ADOLPH
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: project-officer
+  holder:
+    name: Gillian MAKAMARA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: administrative-assistant
+  holder:
+    name: Emmanuelle LABARE
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Tania VILLA TRÁPALA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Ammar ABDALLAH
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Abdulrahman ALDHBIBAN
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Zeid ALKADI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Sergio Daniel D'UVA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Seong-Ho JEONG
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Collins MBULO
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Edoyemi OGOH
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Mehmet ÖZDEM
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Yvonne UMUTONI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Kazuhisa YAMAGISHI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Lei YANG
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Lars Birger NIELSEN
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Gunilla BERNDTSSON
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Vincent BARRIAC
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Ludovic MALFAIT
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Kazuhisa YAMAGISHI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Yvonne UMUTONI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: advisor
+  holder:
+    name: Martin ADOLPH
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: administrative-assistant
+  holder:
+    name: Emmanuelle LABARE
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+sources:
+- feed: itu-t-studygroups
+  page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+  at: '2026-12-06T07:14:58Z'
+  sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+- feed: itu-list-mgmt
+  page: https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=12&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: ba238e5a4918a8e43c047f20ecd18060be9d92584b3719214bb5d930988a47f7
+- feed: itu-list-mgmt
+  page: https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=12&Period=17
+  at: '2026-12-06T07:14:58Z'
+  sha256: bca744361aa6b6764e6db505ba1e1b2daec176279fa82bd1e96701c6d07164ea

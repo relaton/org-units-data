@@ -1,0 +1,44 @@
+---
+id: https://relaton.org/units/itu-r/wp-7c
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Working Party
+  shared: working-party
+  duration: period-bound
+identifiers:
+- scheme: itu-r-wp
+  notation: WP 7C
+names:
+- language: en
+  text: 'Remote sensing systems: active and passive remote sensing applications in
+    the Earth exploration-satellite service and systems of the MetAids service, as
+    well as space research sensors, including planetary sensors'
+  valid:
+    from: '2023'
+    to: '2027'
+abbreviations:
+- language: en
+  text: WP 7C
+status:
+- status: active
+  period: 2023-2027
+  valid:
+    from: '2023'
+    to: '2027'
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg7
+    at: '2026-12-06T07:16:06Z'
+    sha256: 58ae6c4533c0a5f2132f14277dd28bb9a1133b15bce42c9d772c27590a1dc50d
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-r/sg7
+sources:
+- feed: itu-r-studygroups
+  page: https://www.itu.int/en/ITU-R/study-groups/rsg7
+  at: '2026-12-06T07:16:06Z'
+  sha256: 58ae6c4533c0a5f2132f14277dd28bb9a1133b15bce42c9d772c27590a1dc50d

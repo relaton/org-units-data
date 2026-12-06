@@ -1,0 +1,41 @@
+---
+id: https://relaton.org/units/itu-r/jtg-5-6
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Joint Task Group
+  shared: task-group
+  duration: time-bound
+identifiers:
+- scheme: itu-r-jtg
+  notation: JTG 5-6
+names:
+- language: en
+  text: Studies on the use of the band 790-862 MHz by mobile applications and by other
+    services
+abbreviations:
+- language: en
+  text: JTG 5-6
+status:
+- status: concluded
+  source:
+    feed: itu-r-disbanded-groups
+    page: https://www.itu.int/en/ITU-R/study-groups/Pages/Disbanded-Groups.aspx
+    at: '2026-12-06T07:16:06Z'
+    sha256: fbe175a4139eb07dc1fb731aad3c73982573b4401b209bbffe2c6eb4b2fb47e7
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-r/sg5
+- unit:
+    ref: https://relaton.org/units/itu-r/sg6
+events:
+- type: state-change
+  certainty: stated
+sources:
+- feed: itu-r-disbanded-groups
+  page: https://www.itu.int/en/ITU-R/study-groups/Pages/Disbanded-Groups.aspx
+  at: '2026-12-06T07:16:06Z'
+  sha256: fbe175a4139eb07dc1fb731aad3c73982573b4401b209bbffe2c6eb4b2fb47e7

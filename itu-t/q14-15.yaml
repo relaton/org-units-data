@@ -1,0 +1,53 @@
+---
+id: https://relaton.org/units/itu-t/q14-15
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Q
+  shared: question
+  duration: time-bound
+identifiers:
+- scheme: itu-t-q
+  notation: Q14/15
+names:
+- language: en
+  text: Management and control of transport systems and equipment
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: Q14/15
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=15&Period=17
+    at: '2026-12-06T07:14:58Z'
+    sha256: a74937108fb285d746bfec6930c1c0fd536eb7333b5ce267ec0bd71feec053e4
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=15&Period=18
+    at: '2026-12-06T07:14:58Z'
+    sha256: ee22df1203aa3ab952da9994e986595fdcc2236c8ba83d616e217ee9ac1bf632
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/wp3-15
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=15&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: ee22df1203aa3ab952da9994e986595fdcc2236c8ba83d616e217ee9ac1bf632

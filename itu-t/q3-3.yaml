@@ -1,0 +1,54 @@
+---
+id: https://relaton.org/units/itu-t/q3-3
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Q
+  shared: question
+  duration: time-bound
+identifiers:
+- scheme: itu-t-q
+  notation: Q3/3
+names:
+- language: en
+  text: Study of economic and policy factors relevant to the efficient provision of
+    international telecommunication services
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: Q3/3
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=03&Period=17
+    at: '2026-12-06T07:14:58Z'
+    sha256: c47e3e68172ef0a89100a73bb2b1add65270a820c6fc0013fef319e2cb223ab9
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=03&Period=18
+    at: '2026-12-06T07:14:58Z'
+    sha256: 62d22b2446c6d102c12f4f23740b480b136b2766d471d95835c9ef22b5885f88
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/wp2-3
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=03&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: 62d22b2446c6d102c12f4f23740b480b136b2766d471d95835c9ef22b5885f88

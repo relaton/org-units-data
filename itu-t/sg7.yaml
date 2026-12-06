@@ -1,0 +1,63 @@
+---
+id: https://relaton.org/units/itu-t/sg7
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Study Group
+  shared: study-group
+  duration: period-bound
+identifiers:
+- scheme: itu-t-sg
+  notation: Study Group 7
+names:
+- language: en
+  text: Study Group 7
+  valid:
+    from: '2025'
+    to: '2028'
+status:
+- status: concluded
+  period: 2022-2024
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/2022-2024/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: cb8c7da91fbb01fe6547d9201ae65520dbee472f521bf033b7f4ede2d6d69b7b
+  certainty: stated
+- status: concluded
+  period: 2025-2028
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+  certainty: stated
+- status: replaced
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/2025-2028/17/Pages/history.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: 45d416ec57db7d51c322c0df0a6e3182cd0b47b8f50d05923cbf7dab8d382b1b
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/itu-t
+    name: Telecommunication Standardization Sector
+    abbreviation: ITU-T
+events:
+- type: merger
+  date: '2001'
+  decidedBy:
+    abbreviation: TSAG
+  successors:
+  - ref: https://relaton.org/units/itu-t/sg17
+    scheme: itu-t-sg
+    notation: SG17
+  certainty: stated
+sources:
+- feed: itu-t-studygroups
+  page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+  at: '2026-12-06T07:14:58Z'
+  sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2

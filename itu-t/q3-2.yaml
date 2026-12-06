@@ -1,0 +1,53 @@
+---
+id: https://relaton.org/units/itu-t/q3-2
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Q
+  shared: question
+  duration: time-bound
+identifiers:
+- scheme: itu-t-q
+  notation: Q3/2
+names:
+- language: en
+  text: Service and operational aspects of telecommunications, including service definition
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: Q3/2
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=02&Period=17
+    at: '2026-12-06T07:14:58Z'
+    sha256: d035febf22a7a6986b7095a565573e006c8cc5bc45dd43f0ceeb877502936f8a
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=02&Period=18
+    at: '2026-12-06T07:14:58Z'
+    sha256: 9588700dfcf4fc5df3a02f464ffdab1a41c89c06ea236e803236e2911d6a3d57
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/wp1-2
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=02&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: 9588700dfcf4fc5df3a02f464ffdab1a41c89c06ea236e803236e2911d6a3d57

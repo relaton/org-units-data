@@ -1,0 +1,38 @@
+---
+id: https://relaton.org/units/itu-r/tg-5-1
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Task Group
+  shared: task-group
+  duration: time-bound
+identifiers:
+- scheme: itu-r-tg
+  notation: TG 5/1
+names:
+- language: en
+  text: WRC-19 Agenda item 1.13
+abbreviations:
+- language: en
+  text: TG 5/1
+status:
+- status: concluded
+  source:
+    feed: itu-r-disbanded-groups
+    page: https://www.itu.int/en/ITU-R/study-groups/Pages/Disbanded-Groups.aspx
+    at: '2026-12-06T07:16:06Z'
+    sha256: fbe175a4139eb07dc1fb731aad3c73982573b4401b209bbffe2c6eb4b2fb47e7
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-r/sg5
+events:
+- type: state-change
+  certainty: stated
+sources:
+- feed: itu-r-disbanded-groups
+  page: https://www.itu.int/en/ITU-R/study-groups/Pages/Disbanded-Groups.aspx
+  at: '2026-12-06T07:16:06Z'
+  sha256: fbe175a4139eb07dc1fb731aad3c73982573b4401b209bbffe2c6eb4b2fb47e7
