@@ -1,0 +1,45 @@
+---
+id: https://relaton.org/units/ogc/timeseriesml-swg-timeseriesml
+sdo:
+  ref: https://www.ogc.org
+  name: Open Geospatial Consortium
+kind:
+  scheme: ogc
+  concept: Standards Working Group
+  shared: standards-working-group
+  duration: standing
+identifiers:
+- scheme: ogc-slug
+  notation: timeseriesml-swg-timeseriesml
+  canonical: true
+- scheme: ogc-wg-abbrev
+  notation: TimeSeriesML
+- scheme: ogc-rest-id
+  notation: '19892'
+names:
+- language: en
+  text: TimeSeriesML SWG (TimeSeriesML)
+status:
+- status: active
+  valid:
+    from: '2026-12-06T06:28:04Z'
+  source:
+    feed: ogc-rest-swg
+    page: https://www.ogc.org/wp-json/wp/v2/standards-working-gr
+    at: '2026-12-06T06:28:04Z'
+    sha256: a4102e73e396679c23e322b8d5d1ea8908975e716ec2e27074dc116366e5d7d2
+  certainty: inferred
+parents:
+- organization:
+    ref: https://relaton.org/orgs/ogc/tc
+    name: Technical Committee
+    abbreviation: TC
+sources:
+- feed: ogc-rest-swg
+  page: https://www.ogc.org/wp-json/wp/v2/standards-working-gr
+  at: '2026-12-06T06:28:04Z'
+  sha256: a4102e73e396679c23e322b8d5d1ea8908975e716ec2e27074dc116366e5d7d2
+- feed: ogc-rest-swg-area
+  page: https://www.ogc.org/wp-json/wp/v2/standards-working-groups-tag
+  at: '2026-12-06T06:28:04Z'
+  sha256: 2f8c361defd932313a9326033a9a3bd3191c893a1af267f7566bafc33b3a5c2d
