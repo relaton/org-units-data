@@ -1,0 +1,67 @@
+{
+  "groups": [
+    {
+      "_heading": "3GPP SA",
+      "acronym": "SA",
+      "code": "SP",
+      "kind": "Technical Specification Group",
+      "name": "Service and System Aspects",
+      "urlCode": "TSG-WG--SP"
+    },
+    {
+      "_heading": "3GPP SA 1",
+      "acronym": "SA1",
+      "code": "S1",
+      "kind": "Working Group",
+      "name": "Service and System Requirements",
+      "parent": "SA",
+      "urlCode": "TSG-WG--S1"
+    },
+    {
+      "_heading": "3GPP SA 2",
+      "acronym": "SA2",
+      "code": "S2",
+      "kind": "Working Group",
+      "name": "Service and System Architecture",
+      "parent": "SA",
+      "urlCode": "TSG-WG--S2"
+    },
+    {
+      "_heading": "3GPP SA 3",
+      "acronym": "SA3",
+      "code": "S3",
+      "kind": "Working Group",
+      "name": "Security & Privacy",
+      "parent": "SA",
+      "urlCode": "TSG-WG--S3"
+    },
+    {
+      "_heading": "3GPP SA 4",
+      "acronym": "SA4",
+      "code": "S4",
+      "kind": "Working Group",
+      "name": "Codecs, Multimedia Service and System",
+      "parent": "SA",
+      "urlCode": "TSG-WG--S4"
+    },
+    {
+      "_heading": "3GPP SA 5",
+      "acronym": "SA5",
+      "code": "S5",
+      "kind": "Working Group",
+      "name": "Management, Orchestration and Charging",
+      "parent": "SA",
+      "urlCode": "TSG-WG--S5"
+    },
+    {
+      "_heading": "3GPP SA 6",
+      "acronym": "SA6",
+      "code": "S6",
+      "kind": "Working Group",
+      "name": "Application Enablement and Critical Communication Applications",
+      "parent": "SA",
+      "urlCode": "TSG-WG--S6"
+    }
+  ],
+  "page": "https://www.3gpp.org/3gpp-groups/service-system-aspects-sa"
+}

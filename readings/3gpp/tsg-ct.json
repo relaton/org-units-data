@@ -1,0 +1,49 @@
+{
+  "groups": [
+    {
+      "_heading": "3GPP CT",
+      "acronym": "CT",
+      "code": "CP",
+      "kind": "Technical Specification Group",
+      "name": "Core Network and Terminals",
+      "urlCode": "TSG-WG--CP"
+    },
+    {
+      "_heading": "3GPP CT 1",
+      "acronym": "CT1",
+      "code": "C1",
+      "kind": "Working Group",
+      "name": "User Equipment – Core Network Protocols",
+      "parent": "CT",
+      "urlCode": "TSG-WG--C1"
+    },
+    {
+      "_heading": "3GPP CT 3",
+      "acronym": "CT3",
+      "code": "C3",
+      "kind": "Working Group",
+      "name": "Network Capability Exposure, Policy and Charging Control, Artificial Intelligence, Interworking with External Networks",
+      "parent": "CT",
+      "urlCode": "TSG-WG--C3"
+    },
+    {
+      "_heading": "3GPP CT 4",
+      "acronym": "CT4",
+      "code": "C4",
+      "kind": "Working Group",
+      "name": "Core Network Protocols",
+      "parent": "CT",
+      "urlCode": "TSG-WG--C4"
+    },
+    {
+      "_heading": "3GPP CT 6",
+      "acronym": "CT6",
+      "code": "C6",
+      "kind": "Working Group",
+      "name": "Smart Card Application Aspects",
+      "parent": "CT",
+      "urlCode": "TSG-WG--C6"
+    }
+  ],
+  "page": "https://www.3gpp.org/3gpp-groups/core-network-terminals-ct"
+}

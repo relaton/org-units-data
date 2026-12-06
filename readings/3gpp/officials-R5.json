@@ -1,0 +1,367 @@
+{
+  "code": "R5",
+  "group": "3GPP RAN 5",
+  "officials": [
+    {
+      "elected": "2005-03-11",
+      "ended": "2005-08-31",
+      "name": "BROWN, Phillip",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2007-08-20",
+      "name": "BROWN, Phillip",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Chair",
+      "remarks": "elected at RAN5#28"
+    },
+    {
+      "elected": "2007-08-20",
+      "ended": "2009-08-28",
+      "name": "BROWN, Phillip",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Chair",
+      "remarks": "re-elected at RAN5#36"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "BROWN, Phillip",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Chair",
+      "remarks": "re-elected at RAN5#44"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2013-08-09",
+      "name": "BROWN, Phillip",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Chair",
+      "remarks": "re-elected at RAN5#52"
+    },
+    {
+      "elected": "2013-08-12",
+      "ended": "2015-08-28",
+      "name": "BAUSTERT, Nick",
+      "op": "ETSI",
+      "organization": "SPRINT Corporation",
+      "position": "Chair",
+      "remarks": "elected at RAN5#60"
+    },
+    {
+      "elected": "2015-08-28",
+      "ended": "2017-08-21",
+      "name": "JOHN, Jacob",
+      "op": "ETSI",
+      "organization": "Motorola Mobility España SA",
+      "position": "Chair",
+      "remarks": "elected at RAN5#68"
+    },
+    {
+      "elected": "2017-08-21",
+      "ended": "2019-08-30",
+      "name": "JOHN, Jacob",
+      "op": "ETSI",
+      "organization": "Motorola Mobility España SA",
+      "position": "Chair",
+      "remarks": "re-elected at RAN5#76"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-08-27",
+      "name": "JOHN, Jacob",
+      "op": "ETSI",
+      "organization": "Motorola Mobility España SA",
+      "position": "Chair",
+      "remarks": "re-elected at R5#84 3rd term"
+    },
+    {
+      "elected": "2021-08-27",
+      "ended": "2023-08-25",
+      "name": "JOHN, Jacob",
+      "op": "ETSI",
+      "organization": "Motorola Mobility UK Ltd.",
+      "position": "Chair",
+      "remarks": "re-elected at R5#92-e 4th term"
+    },
+    {
+      "elected": "2023-08-25",
+      "ended": "2025-08-29",
+      "name": "JOHN, Jacob",
+      "op": "ETSI",
+      "organization": "Motorola Mobility UK Ltd.",
+      "position": "Chair",
+      "remarks": "re-elected at RAN5#100 (5th term)"
+    },
+    {
+      "elected": "2025-08-30",
+      "ended": "2026-08-24",
+      "name": "JOHN, Jacob",
+      "op": "ETSI",
+      "organization": "Motorola Mobility Aus Pty. Ltd",
+      "position": "Chair",
+      "remarks": "Re-elected at RAN5#108 (6th Term)"
+    },
+    {
+      "elected": "2026-08-25",
+      "ended": "(current)",
+      "name": "GOWDA, Pradeep",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Chair",
+      "remarks": "Elected at RAN5#112"
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2007-08-20",
+      "name": "CHOI, Bosco",
+      "op": "ETSI",
+      "organization": "Anritsu EMEA Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN5#28"
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2007-08-20",
+      "name": "TAYLOR, Carolyn",
+      "op": "ETSI",
+      "organization": "ETSI",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN5#28"
+    },
+    {
+      "elected": "2007-08-20",
+      "ended": "2009-08-28",
+      "name": "TAYLOR, Carolyn",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN5#36"
+    },
+    {
+      "elected": "2007-08-20",
+      "ended": "2009-08-28",
+      "name": "CHOI, Bosco",
+      "op": "ETSI",
+      "organization": "Anritsu EMEA Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN5#36"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "JOHN, Jacob",
+      "op": "ETSI",
+      "organization": "Motorola Mobility UK Ltd.",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN5#44"
+    },
+    {
+      "elected": "2009-10-27",
+      "ended": "2009-11-16",
+      "name": "TAYLOR, Carolyn",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN5#45"
+    },
+    {
+      "elected": "2010-02-26",
+      "ended": "2012-02-15",
+      "name": "SUNDSTRÖM, Fredrik",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN5#46"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2013-08-09",
+      "name": "JOHN, Jacob",
+      "op": "ETSI",
+      "organization": "Motorola Mobility UK Ltd.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN5#52"
+    },
+    {
+      "elected": "2012-02-15",
+      "ended": "2013-11-15",
+      "name": "SUNDSTRÖM, Fredrik",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN5#54"
+    },
+    {
+      "elected": "2013-08-12",
+      "ended": "2015-08-28",
+      "name": "JOHN, Jacob",
+      "op": "ETSI",
+      "organization": "Motorola Mobility UK Ltd.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN5#60"
+    },
+    {
+      "elected": "2013-11-15",
+      "ended": "2015-11-20",
+      "name": "GOWDA, Pradeep",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN5#61"
+    },
+    {
+      "elected": "2015-08-28",
+      "ended": "2017-08-21",
+      "name": "CHEN, Xiaozhong",
+      "op": "CCSA",
+      "organization": "CATT",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN5#68"
+    },
+    {
+      "elected": "2015-11-20",
+      "ended": "2017-12-01",
+      "name": "GOWDA, Pradeep",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN5#69"
+    },
+    {
+      "elected": "2017-08-21",
+      "ended": "2019-08-30",
+      "name": "CHEN, Xiaozhong",
+      "op": "ETSI",
+      "organization": "CATT",
+      "position": "Vice Chair",
+      "remarks": "re-elected at R5#76"
+    },
+    {
+      "elected": "2017-12-01",
+      "ended": "2019-11-22",
+      "name": "GOWDA, Pradeep",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "re-elected at R5#77 (3rd term)"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-08-27",
+      "name": "CHEN, Xiaozhong",
+      "op": "CCSA",
+      "organization": "CATT",
+      "position": "Vice Chair",
+      "remarks": "re-elected at R5#84 3rd term"
+    },
+    {
+      "elected": "2019-11-23",
+      "ended": "2021-11-19",
+      "name": "GOWDA, Pradeep",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "re-elected at R5#85"
+    },
+    {
+      "elected": "2021-08-30",
+      "ended": "2023-08-25",
+      "name": "CHEN, Xiaozhong",
+      "op": "CCSA",
+      "organization": "CATT",
+      "position": "Vice Chair",
+      "remarks": "re-elected at R5#92-e 4th term"
+    },
+    {
+      "elected": "2023-08-25",
+      "ended": "2025-08-29",
+      "name": "CHEN, Xiaozhong",
+      "op": "CCSA",
+      "organization": "CATT",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN5#100 (5th term)"
+    },
+    {
+      "elected": "2023-11-13",
+      "ended": "2025-11-21",
+      "name": "GOWDA, Pradeep",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at RAN5#101 (6th term)"
+    },
+    {
+      "elected": "2025-08-30",
+      "ended": "(current)",
+      "name": "CHEN, Xiaozhong",
+      "op": "ETSI",
+      "organization": "CATT",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at RAN5#108 (6th term)"
+    },
+    {
+      "elected": "2025-11-21",
+      "ended": "2026-08-24",
+      "name": "GOWDA, Pradeep",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at RAN5#109 (7th term). Elected Chair on 24 August 2026"
+    },
+    {
+      "elected": "2026-08-25",
+      "ended": "(current)",
+      "name": "GAO, Lei",
+      "op": "CCSA",
+      "organization": "China Telecom Corporation Ltd.",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN5#112"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2008-03-14",
+      "name": "BAEV, Stoyan",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2008-03-15",
+      "ended": "2008-04-29",
+      "name": "MEREDITH, John M",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "interim"
+    },
+    {
+      "elected": "2008-04-29",
+      "ended": "2026-05-27",
+      "name": "SIGOVICH, Ingbert",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "Now supporting SA5"
+    },
+    {
+      "elected": "2026-05-18",
+      "ended": "(current)",
+      "name": "GORIA, Paolo",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--R5--officialsHistory.htm"
+}

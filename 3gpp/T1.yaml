@@ -1,0 +1,114 @@
+---
+id: https://relaton.org/units/3gpp/T1
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: T1
+- scheme: 3gpp-url-code
+  notation: TSG-WG--T1
+names:
+- language: en
+  text: Mobile Terminal Conformance Testing (Mobile Station Testing)
+abbreviations:
+- language: en
+  text: T1
+status:
+- status: concluded
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/closed-groups
+    at: '2026-12-06T06:17:19Z'
+    sha256: 14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/T
+posts:
+- role: convener
+  holder:
+    name: THOMAS, Rémi
+  term:
+    from: '1998-12-07'
+    to: '1999-03-01'
+- role: chair
+  holder:
+    name: NIELSEN, Bjarke
+  term:
+    from: '2001-02-08'
+    to: '2003-02-14'
+- role: chair
+  holder:
+    name: BROWN, Phillip
+  term:
+    from: '2003-02-14'
+    to: '2005-03-11'
+- role: vice-chair
+  holder:
+    name: GEORGE, Peter R.
+  term:
+    from: '1999-03-01'
+    to: '2001-02-08'
+- role: vice-chair
+  holder:
+    name: GEORGE, Peter R.
+  term:
+    from: '2001-02-08'
+    to: '2003-02-14'
+- role: vice-chair
+  holder:
+    name: NAKAGOMI, Hisashi
+  term:
+    from: '2001-02-08'
+    to: '2003-02-14'
+- role: vice-chair
+  holder:
+    name: NAKAGOMI, Hisashi
+  term:
+    from: '2003-02-14'
+    to: '2005-03-11'
+- role: vice-chair
+  holder:
+    name: FOX, Daniel
+  term:
+    from: '2003-02-14'
+    to: '2005-03-11'
+- role: secretary
+  holder:
+    name: ZOICAS, Adrian
+  term:
+    from: '1998-12-07'
+    to: '1999-03-01'
+- role: secretary
+  holder:
+    name: SALMERON, Lidia
+  term:
+    from: '1999-03-01'
+    to: '2003-06-30'
+- role: secretary
+  holder:
+    name: SULTAN, Alain
+  term:
+    from: '2003-07-01'
+    to: '2005-02-14'
+- role: secretary
+  holder:
+    name: BAEV, Stoyan
+  term:
+    from: '2005-02-14'
+    to: '2005-03-11'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/closed-groups
+  at: '2026-12-06T06:17:19Z'
+  sha256: 14d915f7318064091d03ca1e4b00335aa924dd2da041e38691c75fc67e5fd0ab
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--T1--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: 415aa01b4416d65d16d59be5f0324bb3c9bf5c510180b603861af801731b7e34

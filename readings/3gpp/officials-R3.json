@@ -1,0 +1,520 @@
+{
+  "code": "R3",
+  "group": "3GPP RAN 3",
+  "officials": [
+    {
+      "elected": "1999-02-02",
+      "ended": "1999-03-19",
+      "name": "WILLARS, Per",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Convenor",
+      "remarks": "Appointed by RAN#1"
+    },
+    {
+      "elected": "2000-10-20",
+      "ended": "2001-02-26",
+      "name": "CALMEL, Jean-Marie",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Convenor",
+      "remarks": "Appointed by RAN3#16"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2005-09-02",
+      "name": "VESELY, Alexander",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-19",
+      "ended": "2000-10-20",
+      "name": "WILLARS, Per",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "Elected at RAN3#2"
+    },
+    {
+      "elected": "2001-02-26",
+      "ended": "2003-02-19",
+      "name": "ISRAELSSON, Martin",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "elected at RAN3 #19"
+    },
+    {
+      "elected": "2003-02-19",
+      "ended": "2005-03-11",
+      "name": "VESELY, Alexander",
+      "op": "ETSI",
+      "organization": "Siemens AG",
+      "position": "Chair",
+      "remarks": "Elected at RAN3#34"
+    },
+    {
+      "elected": "2005-09-02",
+      "ended": "2007-08-20",
+      "name": "VESELY, Alexander",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "re-elected at RAN3#48"
+    },
+    {
+      "elected": "2007-08-20",
+      "ended": "2009-08-28",
+      "name": "VESELY, Alexander",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "re-elected at RAN3#57"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-26",
+      "name": "FLORE, Dino",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Chair",
+      "remarks": "elected at RAN3#65"
+    },
+    {
+      "elected": "2011-08-27",
+      "ended": "2013-05-20",
+      "name": "FLORE, Dino",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Chair",
+      "remarks": "Re-elected at RAN3#73"
+    },
+    {
+      "elected": "2013-05-21",
+      "ended": "2015-05-29",
+      "name": "REININGER, Philippe",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "elected at RAN3#80"
+    },
+    {
+      "elected": "2015-05-30",
+      "ended": "2017-05-19",
+      "name": "REININGER, Philippe",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "re-elected at RAN3#88"
+    },
+    {
+      "elected": "2017-05-20",
+      "ended": "2019-05-17",
+      "name": "MASINI, Gino",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "Elected at RAN3#96"
+    },
+    {
+      "elected": "2019-05-18",
+      "ended": "2021-05-27",
+      "name": "MASINI, Gino",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected at RAN3#104"
+    },
+    {
+      "elected": "2021-05-28",
+      "ended": "2023-05-26",
+      "name": "GAO, Yin",
+      "op": "CCSA",
+      "organization": "ZTE Corporation",
+      "position": "Chair",
+      "remarks": "Elected at RAN3#112-e"
+    },
+    {
+      "elected": "2023-05-26",
+      "ended": "2025-05-23",
+      "name": "GAO, Yin",
+      "op": "CCSA",
+      "organization": "ZTE Corporation",
+      "position": "Chair",
+      "remarks": "Re-elected at RAN3#120 - 2nd term"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "(current)",
+      "name": "KELLEY, Sean",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "elected at RAN3#128"
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2001-02-26",
+      "name": "CALMEL, Jean-Marie",
+      "op": "ARIB",
+      "organization": "Nortel Networks",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN3 #2"
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "1999-11-15",
+      "name": "TOWNEND, Richard",
+      "op": "ETSI",
+      "organization": "BT Group Plc",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN3 #2"
+    },
+    {
+      "elected": "2001-02-26",
+      "ended": "2003-02-19",
+      "name": "NG, Cheng Hock",
+      "op": "TTC",
+      "organization": "NEC Corporation.",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN3 #19"
+    },
+    {
+      "elected": "2001-02-26",
+      "ended": "2003-02-19",
+      "name": "MILLER, James",
+      "op": "ETSI",
+      "organization": "InterDigital Communications.",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN3 #19"
+    },
+    {
+      "elected": "2003-02-19",
+      "ended": "2005-03-11",
+      "name": "MILLER, James",
+      "op": "ETSI",
+      "organization": "InterDigital Communications.",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at RAN3#34"
+    },
+    {
+      "elected": "2003-02-19",
+      "ended": "2005-03-11",
+      "name": "NG, Cheng Hock",
+      "op": "TTC",
+      "organization": "NEC Corporation.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN3#34"
+    },
+    {
+      "elected": "2005-09-02",
+      "ended": "2007-08-20",
+      "name": "NG, Cheng Hock",
+      "op": "TTC",
+      "organization": "NEC Corporation.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN3#48"
+    },
+    {
+      "elected": "2005-09-02",
+      "ended": "2007-08-20",
+      "name": "MILLER, James",
+      "op": "ETSI",
+      "organization": "InterDigital Communications.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN3#48"
+    },
+    {
+      "elected": "2007-08-20",
+      "ended": "2009-08-28",
+      "name": "MILLER, James",
+      "op": "ETSI",
+      "organization": "InterDigital Communications.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN3#57"
+    },
+    {
+      "elected": "2007-08-20",
+      "ended": "2009-08-28",
+      "name": "NG, Cheng Hock",
+      "op": "TTC",
+      "organization": "NEC Corporation.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN3#57"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "ISRAELSSON, Martin",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN3#65"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "REININGER, Philippe",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN3#65"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2013-05-24",
+      "name": "REININGER, Philippe",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN3#73"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2013-08-23",
+      "name": "ISRAELSSON, Martin",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN3#73"
+    },
+    {
+      "elected": "2013-05-27",
+      "ended": "2015-05-29",
+      "name": "GODIN, Philippe",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN3#80"
+    },
+    {
+      "elected": "2013-08-24",
+      "ended": "2015-08-28",
+      "name": "ISRAELSSON, Martin",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN3#81"
+    },
+    {
+      "elected": "2015-05-30",
+      "ended": "2016-01-04",
+      "name": "GODIN, Philippe",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN3#88"
+    },
+    {
+      "elected": "2015-08-28",
+      "ended": "2017-08-21",
+      "name": "ISRAELSSON, Martin",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN3#89"
+    },
+    {
+      "elected": "2016-01-04",
+      "ended": "2016-03-30",
+      "name": "GODIN, Philippe",
+      "op": "ETSI",
+      "organization": "Nokia France",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN3#88"
+    },
+    {
+      "elected": "2016-03-30",
+      "ended": "2017-05-19",
+      "name": "GODIN, Philippe",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "Acquisition of ALU by Nokia - End of term May 2017"
+    },
+    {
+      "elected": "2017-05-20",
+      "ended": "2019-05-17",
+      "name": "SIROTKIN, Sasha",
+      "op": "ATIS",
+      "organization": "Intel",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN3#96"
+    },
+    {
+      "elected": "2017-08-21",
+      "ended": "2019-08-30",
+      "name": "GAO, Yin",
+      "op": "ETSI",
+      "organization": "ZTE Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN3#97"
+    },
+    {
+      "elected": "2019-05-18",
+      "ended": "2021-05-20",
+      "name": "SIROTKIN, Sasha",
+      "op": "ATIS",
+      "organization": "Intel",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN3#104"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-05-27",
+      "name": "GAO, Yin",
+      "op": "CCSA",
+      "organization": "ZTE Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN3#105"
+    },
+    {
+      "elected": "2021-05-28",
+      "ended": "2023-05-26",
+      "name": "CENTONZA, Angelo",
+      "op": "ETSI",
+      "organization": "Ericsson Limited",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN3#112-e"
+    },
+    {
+      "elected": "2021-08-18",
+      "ended": "2023-08-25",
+      "name": "CAO, Gen",
+      "op": "CCSA",
+      "organization": "China Unicom",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN3#113-e"
+    },
+    {
+      "elected": "2023-05-26",
+      "ended": "2025-05-23",
+      "name": "CENTONZA, Angelo",
+      "op": "ETSI",
+      "organization": "Ericsson España S.A.",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at RAN3#120 - 2nd term"
+    },
+    {
+      "elected": "2023-08-25",
+      "ended": "2025-08-29",
+      "name": "CAO, Gen",
+      "op": "CCSA",
+      "organization": "China Unicom",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at R3#121 (2nd term)"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "(current)",
+      "name": "XU, Lixiang",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN3#128"
+    },
+    {
+      "elected": "2025-08-30",
+      "ended": "(current)",
+      "name": "YANG, Xudong",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN3#129"
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-08",
+      "name": "SHARPE, Michael",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-11-15",
+      "ended": "2002-06-10",
+      "name": "TAYLOR, Carolyn",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2002-06-10",
+      "ended": "2004-01-22",
+      "name": "KRAUSE, Joern",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-01-23",
+      "ended": "2005-03-11",
+      "name": "CALDENHOVEN, Juergen",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2008-12-31",
+      "name": "CALDENHOVEN, Juergen",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2009-01-01",
+      "ended": "2009-06-15",
+      "name": "THOMASEN, Gert",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2009-06-15",
+      "ended": "2016-09-28",
+      "name": "KORHONEN, Juha",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2020-06-01",
+      "ended": "2022-12-31",
+      "name": "JO, Young Ik",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2023-01-02",
+      "ended": "2026-08-21",
+      "name": "SHIM, Seonggu",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2026-08-31",
+      "ended": "(current)",
+      "name": "KORHONEN, Juha",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--R3--officialsHistory.htm"
+}

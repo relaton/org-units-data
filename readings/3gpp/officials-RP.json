@@ -1,0 +1,592 @@
+{
+  "code": "RP",
+  "group": "3GPP RAN",
+  "officials": [
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "SASAKI, Akio",
+      "op": "ARIB",
+      "organization": "ARIB",
+      "position": "Convenor",
+      "remarks": "Appointed at RAN#1 as convenor"
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2001-03-14",
+      "name": "FURUYA, Yukitsuna",
+      "op": "ETSI",
+      "organization": "NEC Corporation",
+      "position": "Chair",
+      "remarks": "elected at RAN#2"
+    },
+    {
+      "elected": "2001-03-14",
+      "ended": "2003-03-11",
+      "name": "COURAU, François",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Chair",
+      "remarks": "elected at RAN #11"
+    },
+    {
+      "elected": "2003-03-11",
+      "ended": "2005-03-11",
+      "name": "COURAU, François",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Chair",
+      "remarks": "re-elected at RAN#19"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2007-03-07",
+      "name": "COURAU, François",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Chair",
+      "remarks": "Elected for RAN-new at RAN#27"
+    },
+    {
+      "elected": "2007-03-07",
+      "ended": "2009-06-03",
+      "name": "COURAU, François",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Chair",
+      "remarks": "re-elected at RAN#35"
+    },
+    {
+      "elected": "2009-03-06",
+      "ended": "2011-03-18",
+      "name": "NAKAMURA, Takehiro",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Chair",
+      "remarks": "Elected at TSG#43"
+    },
+    {
+      "elected": "2011-03-18",
+      "ended": "2013-04-03",
+      "name": "NAKAMURA, Takehiro",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Chair",
+      "remarks": "elected at RAN#51"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-28",
+      "name": "FLORE, Dino",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Chair",
+      "remarks": "Elected at RAN#59 (1st election)"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2017-03-10",
+      "name": "FLORE, Dino",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Chair",
+      "remarks": "re-elected at RAN#67"
+    },
+    {
+      "elected": "2017-03-10",
+      "ended": "2019-03-21",
+      "name": "BERTENYI, Balazs",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "elected at RAN#75"
+    },
+    {
+      "elected": "2019-03-21",
+      "ended": "2021-04-27",
+      "name": "BERTENYI, Balazs",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "re-elected at RAN#83"
+    },
+    {
+      "elected": "2021-04-28",
+      "ended": "2023-04-27",
+      "name": "CHEN, Wanshi",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Chair",
+      "remarks": "elected at RAN#91-e"
+    },
+    {
+      "elected": "2023-04-28",
+      "ended": "2025-01-14",
+      "name": "CHEN, Wanshi",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Chair",
+      "remarks": "Re-elected at RAN#99; Stepped down as RAN chair on 14.01.25 after company change: Qualcomm Incorporated to Apple Inc."
+    },
+    {
+      "elected": "2025-03-15",
+      "ended": "(current)",
+      "name": "KIM, Younsun",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Chair",
+      "remarks": "Elected at RAN#107"
+    },
+    {
+      "elected": "1999-03-04",
+      "ended": "2001-03-11",
+      "name": "ZELMER, Donald E.",
+      "op": "ETSI",
+      "organization": "AT&T GNS Belgium SPRL",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN#2"
+    },
+    {
+      "elected": "1999-03-04",
+      "ended": "2001-03-31",
+      "name": "SASAKI, Akio",
+      "op": "ARIB",
+      "organization": "ARIB",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN#2"
+    },
+    {
+      "elected": "2001-03-14",
+      "ended": "2003-03-11",
+      "name": "ZELMER, Donald E.",
+      "op": "ETSI",
+      "organization": "AT&T GNS Belgium SPRL",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN #11"
+    },
+    {
+      "elected": "2001-03-14",
+      "ended": "2003-03-11",
+      "name": "FUKUDA, Eisuke",
+      "op": "ETSI",
+      "organization": "FUJITSU Laboratories of Europe",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN #11"
+    },
+    {
+      "elected": "2003-03-11",
+      "ended": "2005-03-11",
+      "name": "FUKUDA, Eisuke",
+      "op": "ARIB",
+      "organization": "1FINITY Inc.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#19"
+    },
+    {
+      "elected": "2003-03-11",
+      "ended": "2005-03-11",
+      "name": "ZELMER, Donald E.",
+      "op": "ETSI",
+      "organization": "AT&T GNS Belgium SPRL",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#19"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2007-03-07",
+      "name": "ZELMER, Donald E.",
+      "op": "ETSI",
+      "organization": "AT&T GNS Belgium SPRL",
+      "position": "Vice Chair",
+      "remarks": "elected for RAN new at RAN#27"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2007-03-07",
+      "name": "NAKAMURA, Takehiro",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "elected for RAN new at RAN#27"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2007-03-07",
+      "name": "LEE, Hyeon Woo",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected for RAN new at RAN#27"
+    },
+    {
+      "elected": "2007-03-07",
+      "ended": "2009-03-06",
+      "name": "LEE, Hyeon Woo",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#35"
+    },
+    {
+      "elected": "2007-03-07",
+      "ended": "2009-03-06",
+      "name": "NAKAMURA, Takehiro",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#35"
+    },
+    {
+      "elected": "2007-03-07",
+      "ended": "2009-03-06",
+      "name": "ZELMER, Donald E.",
+      "op": "ETSI",
+      "organization": "AT&T GNS Belgium SPRL",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#35"
+    },
+    {
+      "elected": "2009-03-06",
+      "ended": "2011-03-18",
+      "name": "GRANT, Marc",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "Elected at TSG#43"
+    },
+    {
+      "elected": "2009-03-06",
+      "ended": "2011-03-18",
+      "name": "VAN BUSSEL, Han",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "Elected at TSG#43"
+    },
+    {
+      "elected": "2009-03-06",
+      "ended": "2011-03-18",
+      "name": "TANG, Hai",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "Elected at TSG#43"
+    },
+    {
+      "elected": "2011-03-18",
+      "ended": "2013-04-03",
+      "name": "TANG, Hai",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#51"
+    },
+    {
+      "elected": "2011-03-18",
+      "ended": "2013-04-03",
+      "name": "VAN BUSSEL, Han",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#51"
+    },
+    {
+      "elected": "2011-03-18",
+      "ended": "2013-04-03",
+      "name": "GRANT, Marc",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#51"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-28",
+      "name": "NAKAMURA, Takaharu",
+      "op": "ARIB",
+      "organization": "1FINITY Inc.",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN#59 (1st election)"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-28",
+      "name": "ROMANO, Giovanni",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN#59"
+    },
+    {
+      "elected": "2013-04-03",
+      "ended": "2015-04-28",
+      "name": "CHANDER, Sharat",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN#59"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2017-03-10",
+      "name": "CHANDER, Sharat",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#67"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2017-03-10",
+      "name": "ROMANO, Giovanni",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#67"
+    },
+    {
+      "elected": "2015-04-28",
+      "ended": "2017-03-10",
+      "name": "NAKAMURA, Takaharu",
+      "op": "ARIB",
+      "organization": "1FINITY Inc.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#67(2nd election)"
+    },
+    {
+      "elected": "2017-03-10",
+      "ended": "2018-06-11",
+      "name": "SPATAFORA, Vince",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN#75"
+    },
+    {
+      "elected": "2017-03-10",
+      "ended": "2019-03-21",
+      "name": "XU, Xiaodong",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN#75"
+    },
+    {
+      "elected": "2017-03-10",
+      "ended": "2019-03-21",
+      "name": "NAGATA, Satoshi",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN#75"
+    },
+    {
+      "elected": "2018-06-11",
+      "ended": "2019-03-21",
+      "name": "HAYES, Stephen",
+      "op": "ATIS",
+      "organization": "Ericsson Inc.",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN#80 (special election)"
+    },
+    {
+      "elected": "2019-03-21",
+      "ended": "2021-04-27",
+      "name": "HAYES, Stephen",
+      "op": "ATIS",
+      "organization": "Ericsson Inc.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#83 (for 1st term)"
+    },
+    {
+      "elected": "2019-03-21",
+      "ended": "2021-04-27",
+      "name": "NAGATA, Satoshi",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#83"
+    },
+    {
+      "elected": "2019-03-21",
+      "ended": "2021-04-27",
+      "name": "XU, Xiaodong",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#83"
+    },
+    {
+      "elected": "2021-04-28",
+      "ended": "2023-04-27",
+      "name": "BORSATO, Ronald",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN#91-e"
+    },
+    {
+      "elected": "2021-04-28",
+      "ended": "2023-04-27",
+      "name": "HU, Nan",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN#91-e"
+    },
+    {
+      "elected": "2021-04-28",
+      "ended": "2023-04-27",
+      "name": "KLATT, Axel",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "elected at RAN#91-e"
+    },
+    {
+      "elected": "2023-04-28",
+      "ended": "2025-03-14",
+      "name": "KLATT, Axel",
+      "op": "ETSI",
+      "organization": "Deutsche Telekom AG",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#99 2nd term"
+    },
+    {
+      "elected": "2023-04-28",
+      "ended": "2025-03-14",
+      "name": "HU, Nan",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#99 2nd term"
+    },
+    {
+      "elected": "2023-04-28",
+      "ended": "2024-02-09",
+      "name": "BORSATO, Ronald",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#99 2nd term"
+    },
+    {
+      "elected": "2023-04-28",
+      "ended": "2025-03-14",
+      "name": "BORSATO, Ronald",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "re-elected at RAN#99 2nd term; change of hiring company within AT&T on 09.02.2024"
+    },
+    {
+      "elected": "2025-03-15",
+      "ended": "(current)",
+      "name": "ZHOU, Xutao",
+      "op": "CCSA",
+      "organization": "vivo Mobile Communication Co.,",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN#107"
+    },
+    {
+      "elected": "2025-03-15",
+      "ended": "2025-10-06",
+      "name": "VOGEDES, Jerome",
+      "op": "ATIS",
+      "organization": "AT&T",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN#107; change of affiliation on 06.10.2025"
+    },
+    {
+      "elected": "2025-03-15",
+      "ended": "(current)",
+      "name": "BURACCHINI, Enrico",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN#107"
+    },
+    {
+      "elected": "2025-10-30",
+      "ended": "(current)",
+      "name": "VOGEDES, Jerome",
+      "op": "ATIS",
+      "organization": "T-Mobile USA Inc.",
+      "position": "Vice Chair",
+      "remarks": "Elected at RAN#107 in March 25; reconfirmed on 30.10.2025 via RAN email reflector after change of affiliation"
+    },
+    {
+      "elected": "1998-12-01",
+      "ended": "1999-03-01",
+      "name": "SHARPE, Michael",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "1999-10-31",
+      "name": "WILLIAMS, David Hugh",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-10-01",
+      "ended": "2002-06-18",
+      "name": "VAN DER VEEN, Hans",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2002-06-30",
+      "ended": "2006-09-27",
+      "name": "GUTIERREZ MIGUELEZ, Cesar",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2006-09-27",
+      "ended": "2008-02-01",
+      "name": "ARZELIER, Claude",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2008-02-01",
+      "ended": "2008-12-31",
+      "name": "CALDENHOVEN, Juergen",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2009-01-01",
+      "ended": "2009-11-01",
+      "name": "SESIA, Stefania",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2009-11-01",
+      "ended": "(current)",
+      "name": "KRAUSE, Joern",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--RP--officialsHistory.htm"
+}

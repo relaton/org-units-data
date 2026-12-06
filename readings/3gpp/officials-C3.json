@@ -1,0 +1,457 @@
+{
+  "code": "C3",
+  "group": "3GPP CT 3",
+  "officials": [
+    {
+      "elected": "2005-03-11",
+      "ended": "2005-09-02",
+      "name": "HUSLENDE, Ragnar",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-09-02",
+      "ended": "2007-08-21",
+      "name": "HUSLENDE, Ragnar",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-08-21",
+      "ended": "2009-08-28",
+      "name": "HUSLENDE, Ragnar",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected at CT3#45"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "HUSLENDE, Ragnar",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected at CT3#54"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2013-08-09",
+      "name": "HUSLENDE, Ragnar",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected CT3#65"
+    },
+    {
+      "elected": "2013-08-12",
+      "ended": "2015-08-21",
+      "name": "QIAO, Weihua",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Chair",
+      "remarks": "elected at CT3#74"
+    },
+    {
+      "elected": "2015-08-21",
+      "ended": "2017-06-15",
+      "name": "QIAO, Weihua",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "re-elected at CT3#82"
+    },
+    {
+      "elected": "2017-08-24",
+      "ended": "2019-08-31",
+      "name": "FERNANDEZ, Susana",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "elected at CT3#91"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-08-27",
+      "name": "FERNANDEZ, Susana",
+      "op": "ETSI",
+      "organization": "Ericsson GmbH, Eurolab",
+      "position": "Chair",
+      "remarks": "re-elected at CT3#105 2rd term"
+    },
+    {
+      "elected": "2021-08-27",
+      "ended": "2023-08-25",
+      "name": "YAN, Yali",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "elected at CT3#117-e"
+    },
+    {
+      "elected": "2023-08-25",
+      "ended": "2025-08-29",
+      "name": "YAN, Yali",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "re-elected at C3#129 (2nd term)."
+    },
+    {
+      "elected": "2025-08-30",
+      "ended": "(current)",
+      "name": "FERNANDEZ, Susana",
+      "op": "ETSI",
+      "organization": "Ericsson España S.A.",
+      "position": "Chair",
+      "remarks": "Elected at CT3#142"
+    },
+    {
+      "elected": "2005-09-02",
+      "ended": "2007-08-21",
+      "name": "BELLING, Thomas",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-08-21",
+      "ended": "2009-08-28",
+      "name": "BELLING, Thomas",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT3#45"
+    },
+    {
+      "elected": "2007-08-21",
+      "ended": "2008-06-17",
+      "name": "GONZALEZ GALLEGO, Javier",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT3#45"
+    },
+    {
+      "elected": "2008-08-18",
+      "ended": "2009-08-28",
+      "name": "KARAMPATSIS, Dimitrios",
+      "op": "ETSI",
+      "organization": "GENBAND TELECOMMUNICATIONS",
+      "position": "Vice Chair",
+      "remarks": "elected at CT3#49"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "BELLING, Thomas",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT3#49"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-27",
+      "name": "QIAO, Weihua",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Vice Chair",
+      "remarks": "elected at CT3#49"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2013-08-09",
+      "name": "QIAO, Weihua",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Vice Chair",
+      "remarks": "re-elected CT3#65"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2013-08-09",
+      "name": "BELLING, Thomas",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "re-elected CT3#65"
+    },
+    {
+      "elected": "2013-08-12",
+      "ended": "2015-08-21",
+      "name": "FERNANDEZ, Susana",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "elected at CT3#74"
+    },
+    {
+      "elected": "2013-08-12",
+      "ended": "2015-08-21",
+      "name": "ARAI, Kenjiro",
+      "op": "TTC",
+      "organization": "NTT",
+      "position": "Vice Chair",
+      "remarks": "elected at CT3#74"
+    },
+    {
+      "elected": "2015-08-21",
+      "ended": "2017-08-24",
+      "name": "ARAI, Kenjiro",
+      "op": "TTC",
+      "organization": "NTT",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT3#82"
+    },
+    {
+      "elected": "2015-08-21",
+      "ended": "2017-08-24",
+      "name": "FERNANDEZ, Susana",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT3#82"
+    },
+    {
+      "elected": "2017-08-21",
+      "ended": "2019-08-31",
+      "name": "INOUE, Yoshihiro",
+      "op": "TTC",
+      "organization": "NTT",
+      "position": "Vice Chair",
+      "remarks": "elected at CT3#91"
+    },
+    {
+      "elected": "2017-08-24",
+      "ended": "2019-08-31",
+      "name": "HUANG, Zhenning",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at CT3#91"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-08-27",
+      "name": "HUANG, Zhenning",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at CT3#105 2nd term"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-08-27",
+      "name": "INOUE, Yoshihiro",
+      "op": "TTC",
+      "organization": "NTT",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT3#105 2nd term"
+    },
+    {
+      "elected": "2021-08-27",
+      "ended": "2023-08-25",
+      "name": "FERNANDEZ, Susana",
+      "op": "ETSI",
+      "organization": "Ericsson GmbH, Eurolab",
+      "position": "Vice Chair",
+      "remarks": "elected at CT3#117-e"
+    },
+    {
+      "elected": "2021-08-27",
+      "ended": "2023-08-25",
+      "name": "TANGUDU, Narendranath Durga",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at CT3#117-e"
+    },
+    {
+      "elected": "2023-08-25",
+      "ended": "2025-08-29",
+      "name": "TANGUDU, Narendranath Durga",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at C3#129 (2nd term)"
+    },
+    {
+      "elected": "2023-08-25",
+      "ended": "2025-08-29",
+      "name": "FERNANDEZ, Susana",
+      "op": "ETSI",
+      "organization": "Ericsson GmbH, Eurolab",
+      "position": "Vice Chair",
+      "remarks": "re-elected at C3#129 (2nd term)"
+    },
+    {
+      "elected": "2025-08-30",
+      "ended": "(current)",
+      "name": "SUN, Yue",
+      "op": "ETSI",
+      "organization": "China Telecommunications",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT3#142"
+    },
+    {
+      "elected": "2025-08-30",
+      "ended": "(current)",
+      "name": "PAPAGEORGIOU, Apostolos",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT3#142"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2007-10-15",
+      "name": "HAN, Seung Don",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-10-15",
+      "ended": "2008-01-02",
+      "name": "MEREDITH, John M",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2008-01-02",
+      "ended": "2010-12-31",
+      "name": "CHUN, Gwiho",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2011-01-03",
+      "ended": "2013-12-31",
+      "name": "HAN, Jiwan",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2013-12-16",
+      "ended": "2014-01-31",
+      "name": "MEREDITH, John M",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "For one meeting only"
+    },
+    {
+      "elected": "2013-12-16",
+      "ended": "2014-12-31",
+      "name": "SULTAN, Alain",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "Takes over from Jiwan Han"
+    },
+    {
+      "elected": "2014-10-06",
+      "ended": "2014-10-23",
+      "name": "ZOICAS, Adrian",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "0"
+    },
+    {
+      "elected": "2014-10-24",
+      "ended": "2014-12-31",
+      "name": "MATTSSON, Bernt",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "temporary, post Sultan"
+    },
+    {
+      "elected": "2015-01-01",
+      "ended": "2015-05-07",
+      "name": "AL-BAKRI, Ban",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2015-04-07",
+      "ended": "2015-06-30",
+      "name": "SULTAN, Alain",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2015-07-01",
+      "ended": "2015-08-31",
+      "name": "POPE, Maurice",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2015-09-01",
+      "ended": "2019-09-20",
+      "name": "ARORA, Saurav",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2019-08-12",
+      "ended": "2021-08-04",
+      "name": "JING, Hao",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2021-06-24",
+      "ended": "2022-03-25",
+      "name": "KHSIBA, Achraf",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2022-01-18",
+      "ended": "2026-06-03",
+      "name": "KIM, Dongwook",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "Sweta Singh taking over CT3"
+    },
+    {
+      "elected": "2026-03-30",
+      "ended": "(current)",
+      "name": "SINGH, Sweta",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--C3--officialsHistory.htm"
+}

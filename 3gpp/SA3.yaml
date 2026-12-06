@@ -1,0 +1,343 @@
+---
+id: https://relaton.org/units/3gpp/SA3
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: S3
+- scheme: 3gpp-url-code
+  notation: TSG-WG--S3
+names:
+- language: en
+  text: Security & Privacy
+abbreviations:
+- language: en
+  text: SA3
+status:
+- status: active
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/service-system-aspects-sa
+    at: '2026-12-06T06:17:19Z'
+    sha256: df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/SA
+posts:
+- role: chair
+  holder:
+    name: WALKER, Michael
+  term:
+    from: '2001-05-28'
+    to: '2003-05-08'
+- role: chair
+  holder:
+    name: NIEMI, Valtteri
+  term:
+    from: '2003-05-08'
+    to: '2005-06-30'
+- role: chair
+  holder:
+    name: NIEMI, Valtteri
+  term:
+    from: '2005-06-30'
+    to: '2007-07-13'
+- role: chair
+  holder:
+    name: NIEMI, Valtteri
+  term:
+    from: '2007-07-13'
+    to: '2009-11-20'
+- role: chair
+  holder:
+    name: SAHLIN, Bengt
+  term:
+    from: '2009-11-20'
+    to: '2011-11-11'
+- role: chair
+  holder:
+    name: SAHLIN, Bengt
+  term:
+    from: '2011-11-14'
+    to: '2013-11-15'
+- role: chair
+  holder:
+    name: PRASAD, Anand
+  term:
+    from: '2013-11-15'
+    to: '2015-11-13'
+- role: chair
+  holder:
+    name: PRASAD, Anand
+  term:
+    from: '2015-11-13'
+    to: '2017-12-01'
+- role: chair
+  holder:
+    name: PRASAD, Anand
+  term:
+    from: '2017-12-01'
+    to: '2019-05-10'
+- role: chair
+  holder:
+    name: BEN HENDA, Noamen
+  term:
+    from: '2019-05-11'
+    to: '2021-05-20'
+- role: chair
+  holder:
+    name: NAIR, Suresh
+  term:
+    from: '2021-05-20'
+    to: '2023-05-26'
+- role: chair
+  holder:
+    name: NAIR, Suresh
+  term:
+    from: '2023-05-26'
+    to: '2025-05-23'
+- role: chair
+  holder:
+    name: RAJADURAI, Rajavelsamy
+  term:
+    from: '2025-05-24'
+- role: vice-chair
+  holder:
+    name: PÜTZ, Stefan
+  term:
+    from: '1999-03-01'
+    to: '2001-05-28'
+- role: vice-chair
+  holder:
+    name: BERENZWEIG, Adam
+  term:
+    from: '1999-03-01'
+    to: '1999-10-08'
+- role: vice-chair
+  holder:
+    name: MARCOVICI, Michael
+  term:
+    from: '1999-10-08'
+    to: '2001-05-27'
+- role: vice-chair
+  holder:
+    name: MARCOVICI, Michael
+  term:
+    from: '2001-05-28'
+    to: '2003-05-08'
+- role: vice-chair
+  holder:
+    name: NIEMI, Valtteri
+  term:
+    from: '2001-05-28'
+    to: '2003-05-08'
+- role: vice-chair
+  holder:
+    name: MARCOVICI, Michael
+  term:
+    from: '2003-05-08'
+    to: '2005-02-02'
+- role: vice-chair
+  holder:
+    name: HOWARD, Peter
+  term:
+    from: '2003-05-08'
+    to: '2005-06-30'
+- role: vice-chair
+  holder:
+    name: HOWARD, Peter
+  term:
+    from: '2005-06-30'
+    to: '2007-07-13'
+- role: vice-chair
+  holder:
+    name: PALANIGOUNDER, Anand
+  term:
+    from: '2005-06-30'
+    to: '2007-05-31'
+- role: vice-chair
+  holder:
+    name: RAJADURAI, Rajavelsamy
+  term:
+    from: '2007-07-13'
+    to: '2009-11-20'
+- role: vice-chair
+  holder:
+    name: HOWARD, Peter
+  term:
+    from: '2007-07-13'
+    to: '2009-11-20'
+- role: vice-chair
+  holder:
+    name: HOWARD, Peter
+  term:
+    from: '2009-11-20'
+    to: '2011-11-11'
+- role: vice-chair
+  holder:
+    name: WONG, Marcus
+  term:
+    from: '2009-11-20'
+    to: '2011-11-11'
+- role: vice-chair
+  holder:
+    name: PRASAD, Anand
+  term:
+    from: '2011-11-14'
+    to: '2013-11-15'
+- role: vice-chair
+  holder:
+    name: ALDÉN, Magnus
+  term:
+    from: '2011-11-14'
+    to: '2013-11-15'
+- role: vice-chair
+  holder:
+    name: ZHU, Hongru
+  term:
+    from: '2013-11-15'
+    to: '2014-11-21'
+- role: vice-chair
+  holder:
+    name: ZUGENMAIER, Alf
+  term:
+    from: '2013-11-15'
+    to: '2015-11-15'
+- role: vice-chair
+  holder:
+    name: ZHANG, Dajiang
+  term:
+    from: '2014-11-24'
+    to: '2015-11-13'
+- role: vice-chair
+  holder:
+    name: ESCOTT, Adrian
+  term:
+    from: '2015-11-13'
+    to: '2017-12-01'
+- role: vice-chair
+  holder:
+    name: ZUGENMAIER, Alf
+  term:
+    from: '2015-11-13'
+    to: '2017-12-01'
+- role: vice-chair
+  holder:
+    name: ZUGENMAIER, Alf
+  term:
+    from: '2017-12-01'
+    to: '2019-11-22'
+- role: vice-chair
+  holder:
+    name: ESCOTT, Adrian
+  term:
+    from: '2017-12-01'
+    to: '2019-11-22'
+- role: vice-chair
+  holder:
+    name: RAJADURAI, Rajavelsamy
+  term:
+    from: '2019-11-23'
+    to: '2021-11-19'
+- role: vice-chair
+  holder:
+    name: QI, Minpeng
+  term:
+    from: '2019-11-23'
+    to: '2021-11-19'
+- role: vice-chair
+  holder:
+    name: QI, Minpeng
+  term:
+    from: '2021-11-19'
+    to: '2023-11-10'
+- role: vice-chair
+  holder:
+    name: RAJADURAI, Rajavelsamy
+  term:
+    from: '2021-11-19'
+    to: '2023-11-10'
+- role: vice-chair
+  holder:
+    name: ZUGENMAIER, Alf
+  term:
+    from: '2023-11-13'
+    to: '2025-11-21'
+- role: vice-chair
+  holder:
+    name: WONG, Marcus
+  term:
+    from: '2023-11-13'
+    to: '2025-11-21'
+- role: vice-chair
+  holder:
+    name: WONG, Marcus
+  term:
+    from: '2025-11-21'
+- role: vice-chair
+  holder:
+    name: ZUGENMAIER, Alf
+  term:
+    from: '2025-11-21'
+- role: secretary
+  holder:
+    name: POPE, Maurice
+  term:
+    from: '1998-12-07'
+    to: '1999-03-01'
+- role: secretary
+  holder:
+    name: WILLIAMS, David Hugh
+  term:
+    from: '2000-01-26'
+    to: '2000-05-29'
+- role: secretary
+  holder:
+    name: POPE, Maurice
+  term:
+    from: '2000-05-29'
+    to: '2005-03-11'
+- role: secretary
+  holder:
+    name: CLAYTON, Michael
+  term:
+    from: '2005-03-11'
+    to: '2007-05-02'
+- role: secretary
+  holder:
+    name: POPE, Maurice
+  term:
+    from: '2007-05-09'
+    to: '2007-06-18'
+- role: secretary
+  holder:
+    name: ZUMERLE, Dionisio
+  term:
+    from: '2007-06-18'
+    to: '2012-03-05'
+- role: secretary
+  holder:
+    name: CANO SOVERI, Mirko
+  term:
+    from: '2012-03-05'
+- role: secretary
+  holder:
+    name: RIZZO, Carmine
+  term:
+    from: '2016-07-18'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/service-system-aspects-sa
+  at: '2026-12-06T06:17:19Z'
+  sha256: df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--S3--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: 9e9a95a84318e1032d18fae66a74228ab87c72610039cbcd464809b979213ad7

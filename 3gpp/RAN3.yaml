@@ -1,0 +1,380 @@
+---
+id: https://relaton.org/units/3gpp/RAN3
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: R3
+- scheme: 3gpp-url-code
+  notation: TSG-WG--R3
+names:
+- language: en
+  text: UTRAN/E-UTRAN/NG-RAN Architecture and Related Network Interfaces
+abbreviations:
+- language: en
+  text: RAN3
+status:
+- status: active
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/radio-access-networks-ran
+    at: '2026-12-06T06:17:19Z'
+    sha256: 98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/RAN
+posts:
+- role: convener
+  holder:
+    name: WILLARS, Per
+  term:
+    from: '1999-02-02'
+    to: '1999-03-19'
+- role: convener
+  holder:
+    name: CALMEL, Jean-Marie
+  term:
+    from: '2000-10-20'
+    to: '2001-02-26'
+- role: convener
+  holder:
+    name: VESELY, Alexander
+  term:
+    from: '2005-03-11'
+    to: '2005-09-02'
+- role: chair
+  holder:
+    name: WILLARS, Per
+  term:
+    from: '1999-03-19'
+    to: '2000-10-20'
+- role: chair
+  holder:
+    name: ISRAELSSON, Martin
+  term:
+    from: '2001-02-26'
+    to: '2003-02-19'
+- role: chair
+  holder:
+    name: VESELY, Alexander
+  term:
+    from: '2003-02-19'
+    to: '2005-03-11'
+- role: chair
+  holder:
+    name: VESELY, Alexander
+  term:
+    from: '2005-09-02'
+    to: '2007-08-20'
+- role: chair
+  holder:
+    name: VESELY, Alexander
+  term:
+    from: '2007-08-20'
+    to: '2009-08-28'
+- role: chair
+  holder:
+    name: FLORE, Dino
+  term:
+    from: '2009-08-28'
+    to: '2011-08-26'
+- role: chair
+  holder:
+    name: FLORE, Dino
+  term:
+    from: '2011-08-27'
+    to: '2013-05-20'
+- role: chair
+  holder:
+    name: REININGER, Philippe
+  term:
+    from: '2013-05-21'
+    to: '2015-05-29'
+- role: chair
+  holder:
+    name: REININGER, Philippe
+  term:
+    from: '2015-05-30'
+    to: '2017-05-19'
+- role: chair
+  holder:
+    name: MASINI, Gino
+  term:
+    from: '2017-05-20'
+    to: '2019-05-17'
+- role: chair
+  holder:
+    name: MASINI, Gino
+  term:
+    from: '2019-05-18'
+    to: '2021-05-27'
+- role: chair
+  holder:
+    name: GAO, Yin
+  term:
+    from: '2021-05-28'
+    to: '2023-05-26'
+- role: chair
+  holder:
+    name: GAO, Yin
+  term:
+    from: '2023-05-26'
+    to: '2025-05-23'
+- role: chair
+  holder:
+    name: KELLEY, Sean
+  term:
+    from: '2025-05-24'
+- role: vice-chair
+  holder:
+    name: CALMEL, Jean-Marie
+  term:
+    from: '1999-03-01'
+    to: '2001-02-26'
+- role: vice-chair
+  holder:
+    name: TOWNEND, Richard
+  term:
+    from: '1999-03-01'
+    to: '1999-11-15'
+- role: vice-chair
+  holder:
+    name: NG, Cheng Hock
+  term:
+    from: '2001-02-26'
+    to: '2003-02-19'
+- role: vice-chair
+  holder:
+    name: MILLER, James
+  term:
+    from: '2001-02-26'
+    to: '2003-02-19'
+- role: vice-chair
+  holder:
+    name: MILLER, James
+  term:
+    from: '2003-02-19'
+    to: '2005-03-11'
+- role: vice-chair
+  holder:
+    name: NG, Cheng Hock
+  term:
+    from: '2003-02-19'
+    to: '2005-03-11'
+- role: vice-chair
+  holder:
+    name: NG, Cheng Hock
+  term:
+    from: '2005-09-02'
+    to: '2007-08-20'
+- role: vice-chair
+  holder:
+    name: MILLER, James
+  term:
+    from: '2005-09-02'
+    to: '2007-08-20'
+- role: vice-chair
+  holder:
+    name: MILLER, James
+  term:
+    from: '2007-08-20'
+    to: '2009-08-28'
+- role: vice-chair
+  holder:
+    name: NG, Cheng Hock
+  term:
+    from: '2007-08-20'
+    to: '2009-08-28'
+- role: vice-chair
+  holder:
+    name: ISRAELSSON, Martin
+  term:
+    from: '2009-08-28'
+    to: '2011-08-27'
+- role: vice-chair
+  holder:
+    name: REININGER, Philippe
+  term:
+    from: '2009-08-28'
+    to: '2011-08-27'
+- role: vice-chair
+  holder:
+    name: REININGER, Philippe
+  term:
+    from: '2011-08-28'
+    to: '2013-05-24'
+- role: vice-chair
+  holder:
+    name: ISRAELSSON, Martin
+  term:
+    from: '2011-08-28'
+    to: '2013-08-23'
+- role: vice-chair
+  holder:
+    name: GODIN, Philippe
+  term:
+    from: '2013-05-27'
+    to: '2015-05-29'
+- role: vice-chair
+  holder:
+    name: ISRAELSSON, Martin
+  term:
+    from: '2013-08-24'
+    to: '2015-08-28'
+- role: vice-chair
+  holder:
+    name: GODIN, Philippe
+  term:
+    from: '2015-05-30'
+    to: '2016-01-04'
+- role: vice-chair
+  holder:
+    name: ISRAELSSON, Martin
+  term:
+    from: '2015-08-28'
+    to: '2017-08-21'
+- role: vice-chair
+  holder:
+    name: GODIN, Philippe
+  term:
+    from: '2016-01-04'
+    to: '2016-03-30'
+- role: vice-chair
+  holder:
+    name: GODIN, Philippe
+  term:
+    from: '2016-03-30'
+    to: '2017-05-19'
+- role: vice-chair
+  holder:
+    name: SIROTKIN, Sasha
+  term:
+    from: '2017-05-20'
+    to: '2019-05-17'
+- role: vice-chair
+  holder:
+    name: GAO, Yin
+  term:
+    from: '2017-08-21'
+    to: '2019-08-30'
+- role: vice-chair
+  holder:
+    name: SIROTKIN, Sasha
+  term:
+    from: '2019-05-18'
+    to: '2021-05-20'
+- role: vice-chair
+  holder:
+    name: GAO, Yin
+  term:
+    from: '2019-08-31'
+    to: '2021-05-27'
+- role: vice-chair
+  holder:
+    name: CENTONZA, Angelo
+  term:
+    from: '2021-05-28'
+    to: '2023-05-26'
+- role: vice-chair
+  holder:
+    name: CAO, Gen
+  term:
+    from: '2021-08-18'
+    to: '2023-08-25'
+- role: vice-chair
+  holder:
+    name: CENTONZA, Angelo
+  term:
+    from: '2023-05-26'
+    to: '2025-05-23'
+- role: vice-chair
+  holder:
+    name: CAO, Gen
+  term:
+    from: '2023-08-25'
+    to: '2025-08-29'
+- role: vice-chair
+  holder:
+    name: XU, Lixiang
+  term:
+    from: '2025-05-24'
+- role: vice-chair
+  holder:
+    name: YANG, Xudong
+  term:
+    from: '2025-08-30'
+- role: secretary
+  holder:
+    name: SHARPE, Michael
+  term:
+    from: '1998-12-07'
+    to: '1999-03-08'
+- role: secretary
+  holder:
+    name: TAYLOR, Carolyn
+  term:
+    from: '1999-11-15'
+    to: '2002-06-10'
+- role: secretary
+  holder:
+    name: KRAUSE, Joern
+  term:
+    from: '2002-06-10'
+    to: '2004-01-22'
+- role: secretary
+  holder:
+    name: CALDENHOVEN, Juergen
+  term:
+    from: '2004-01-23'
+    to: '2005-03-11'
+- role: secretary
+  holder:
+    name: CALDENHOVEN, Juergen
+  term:
+    from: '2005-03-11'
+    to: '2008-12-31'
+- role: secretary
+  holder:
+    name: THOMASEN, Gert
+  term:
+    from: '2009-01-01'
+    to: '2009-06-15'
+- role: secretary
+  holder:
+    name: KORHONEN, Juha
+  term:
+    from: '2009-06-15'
+    to: '2016-09-28'
+- role: secretary
+  holder:
+    name: JO, Young Ik
+  term:
+    from: '2020-06-01'
+    to: '2022-12-31'
+- role: secretary
+  holder:
+    name: SHIM, Seonggu
+  term:
+    from: '2023-01-02'
+    to: '2026-08-21'
+- role: secretary
+  holder:
+    name: KORHONEN, Juha
+  term:
+    from: '2026-08-31'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/radio-access-networks-ran
+  at: '2026-12-06T06:17:19Z'
+  sha256: 98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--R3--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: 6024e0f1774ef1f3dd3263a7e37cac92b4b0eb3756cbbdafec5c26e408efa5a8

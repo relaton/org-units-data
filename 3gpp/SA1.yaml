@@ -1,0 +1,356 @@
+---
+id: https://relaton.org/units/3gpp/SA1
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: S1
+- scheme: 3gpp-url-code
+  notation: TSG-WG--S1
+names:
+- language: en
+  text: Service and System Requirements
+abbreviations:
+- language: en
+  text: SA1
+status:
+- status: active
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/service-system-aspects-sa
+    at: '2026-12-06T06:17:19Z'
+    sha256: df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/SA
+posts:
+- role: convener
+  holder:
+    name: SCARRONE, Enrico
+  term:
+    from: '2007-08-03'
+    to: '2008-01-29'
+- role: convener
+  holder:
+    name: KNIGHT, Dick
+  term:
+    from: '2007-08-03'
+    to: '2008-01-29'
+- role: chair
+  holder:
+    name: COX, Alan
+  term:
+    from: '1998-12-07'
+    to: '1999-08-31'
+- role: chair
+  holder:
+    name: COX, Alan
+  term:
+    from: '1999-03-01'
+    to: '2001-02-09'
+- role: chair
+  holder:
+    name: HOLLEY, Kevin
+  term:
+    from: '2001-02-10'
+    to: '2003-01-20'
+- role: chair
+  holder:
+    name: ZARRI, Michele
+  term:
+    from: '2003-01-20'
+    to: '2005-01-20'
+- role: chair
+  holder:
+    name: ZARRI, Michele
+  term:
+    from: '2005-01-20'
+    to: '2007-01-30'
+- role: chair
+  holder:
+    name: SCARRONE, Enrico
+  term:
+    from: '2007-01-30'
+    to: '2007-08-03'
+- role: chair
+  holder:
+    name: SCARRONE, Enrico
+  term:
+    from: '2008-01-29'
+    to: '2010-02-26'
+- role: chair
+  holder:
+    name: SCARRONE, Enrico
+  term:
+    from: '2010-02-26'
+    to: '2011-11-20'
+- role: chair
+  holder:
+    name: MUSTAPHA, Mona
+  term:
+    from: '2011-11-20'
+    to: '2013-11-15'
+- role: chair
+  holder:
+    name: MUSTAPHA, Mona
+  term:
+    from: '2013-11-15'
+    to: '2015-04-17'
+- role: chair
+  holder:
+    name: NORP, Toon
+  term:
+    from: '2015-04-17'
+    to: '2017-05-12'
+- role: chair
+  holder:
+    name: NORP, Toon
+  term:
+    from: '2017-05-12'
+    to: '2019-05-10'
+- role: chair
+  holder:
+    name: ALMODOVAR CHICO, Jose Luis
+  term:
+    from: '2019-05-11'
+    to: '2021-05-20'
+- role: chair
+  holder:
+    name: ALMODOVAR CHICO, Jose Luis
+  term:
+    from: '2021-05-21'
+    to: '2023-05-26'
+- role: chair
+  holder:
+    name: ALMODOVAR CHICO, Jose Luis
+  term:
+    from: '2023-05-26'
+    to: '2025-05-23'
+- role: chair
+  holder:
+    name: ALEKSIEV, Vasil
+  term:
+    from: '2025-05-24'
+- role: vice-chair
+  holder:
+    name: COOPER, David
+  term:
+    from: '1999-03-01'
+    to: '1999-05-31'
+- role: vice-chair
+  holder:
+    name: WOHLERT, Randolph
+  term:
+    from: '2001-02-10'
+    to: '2004-01-14'
+- role: vice-chair
+  holder:
+    name: KOKKOLA, Tommi
+  term:
+    from: '2001-02-10'
+    to: '2003-04-09'
+- role: vice-chair
+  holder:
+    name: CARPENTER, Paul
+  term:
+    from: '2003-04-09'
+    to: '2005-04-06'
+- role: vice-chair
+  holder:
+    name: SACHNO, Chris
+  term:
+    from: '2004-01-15'
+    to: '2006-02-17'
+- role: vice-chair
+  holder:
+    name: CARPENTER, Paul
+  term:
+    from: '2005-04-06'
+    to: '2007-04-27'
+- role: vice-chair
+  holder:
+    name: SWETINA, Joerg
+  term:
+    from: '2006-02-17'
+    to: '2007-08-03'
+- role: vice-chair
+  holder:
+    name: LIM, Hanna
+  term:
+    from: '2007-05-02'
+    to: '2007-08-03'
+- role: vice-chair
+  holder:
+    name: SWETINA, Joerg
+  term:
+    from: '2008-01-29'
+    to: '2010-02-26'
+- role: vice-chair
+  holder:
+    name: KNIGHT, Dick
+  term:
+    from: '2008-01-29'
+    to: '2010-02-26'
+- role: vice-chair
+  holder:
+    name: SWETINA, Joerg
+  term:
+    from: '2010-02-26'
+    to: '2011-11-20'
+- role: vice-chair
+  holder:
+    name: MUSTAPHA, Mona
+  term:
+    from: '2010-02-26'
+    to: '2011-11-20'
+- role: vice-chair
+  holder:
+    name: YOUNGE, Mark
+  term:
+    from: '2011-11-20'
+    to: '2013-11-15'
+- role: vice-chair
+  holder:
+    name: NAPOLITANO, Antonella
+  term:
+    from: '2011-11-20'
+    to: '2013-11-15'
+- role: vice-chair
+  holder:
+    name: NAPOLITANO, Antonella
+  term:
+    from: '2013-11-15'
+    to: '2015-11-20'
+- role: vice-chair
+  holder:
+    name: YOUNGE, Mark
+  term:
+    from: '2013-11-15'
+    to: '2015-11-20'
+- role: vice-chair
+  holder:
+    name: YOUNGE, Mark
+  term:
+    from: '2015-11-20'
+    to: '2017-11-28'
+- role: vice-chair
+  holder:
+    name: LEE, Ki-Dong
+  term:
+    from: '2015-11-20'
+    to: '2017-11-28'
+- role: vice-chair
+  holder:
+    name: LEE, Ki-Dong
+  term:
+    from: '2017-11-29'
+    to: '2019-11-22'
+- role: vice-chair
+  holder:
+    name: SCHUMACHER, Greg
+  term:
+    from: '2017-11-29'
+    to: '2019-11-22'
+- role: vice-chair
+  holder:
+    name: SCHUMACHER, Greg
+  term:
+    from: '2019-11-23'
+    to: '2020-04-01'
+- role: vice-chair
+  holder:
+    name: XIA, XU
+  term:
+    from: '2019-11-23'
+    to: '2021-11-18'
+- role: vice-chair
+  holder:
+    name: SCHUMACHER, Greg
+  term:
+    from: '2020-04-01'
+    to: '2021-11-18'
+- role: vice-chair
+  holder:
+    name: XIA, XU
+  term:
+    from: '2021-11-18'
+    to: '2023-11-17'
+- role: vice-chair
+  holder:
+    name: NAKANO, Yusuke
+  term:
+    from: '2021-11-18'
+    to: '2023-11-17'
+- role: vice-chair
+  holder:
+    name: NAKANO, Yusuke
+  term:
+    from: '2023-11-18'
+    to: '2025-11-21'
+- role: vice-chair
+  holder:
+    name: WEI, QUN
+  term:
+    from: '2023-11-18'
+    to: '2025-11-21'
+- role: vice-chair
+  holder:
+    name: WEI, QUN
+  term:
+    from: '2025-11-21'
+- role: vice-chair
+  holder:
+    name: LOU, Feifei
+  term:
+    from: '2025-11-21'
+- role: secretary
+  holder:
+    name: POPE, Maurice
+  term:
+    from: '1998-12-01'
+    to: '1999-03-01'
+- role: secretary
+  holder:
+    name: TARAZI, Roger
+  term:
+    from: '1999-03-01'
+    to: '1999-08-27'
+- role: secretary
+  holder:
+    name: CLAYTON, Michael
+  term:
+    from: '1999-09-09'
+    to: '2007-05-02'
+- role: secretary
+  holder:
+    name: HAN, Seung Don
+  term:
+    from: '2007-05-02'
+    to: '2007-06-30'
+- role: secretary
+  holder:
+    name: SULTAN, Alain
+  term:
+    from: '2007-06-19'
+    to: '2007-08-03'
+- role: secretary
+  holder:
+    name: SULTAN, Alain
+  term:
+    from: '2007-08-03'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/service-system-aspects-sa
+  at: '2026-12-06T06:17:19Z'
+  sha256: df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--S1--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: 702b602fff7208d456f8d2a8b690907e3bd975a1905a1ff7f3190d25ec4c7047

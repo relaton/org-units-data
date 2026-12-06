@@ -1,0 +1,331 @@
+{
+  "code": "C6",
+  "group": "3GPP CT 6",
+  "officials": [
+    {
+      "elected": "2005-03-11",
+      "ended": "2005-08-09",
+      "name": "BARNES, Nigel",
+      "op": "ETSI",
+      "organization": "BlackBerry UK Limited",
+      "position": "Convenor",
+      "remarks": "elected as chairman"
+    },
+    {
+      "elected": "2005-08-09",
+      "ended": "2007-08-21",
+      "name": "BARNES, Nigel",
+      "op": "ETSI",
+      "organization": "BlackBerry UK Limited",
+      "position": "Chair",
+      "remarks": "elected CT6#36"
+    },
+    {
+      "elected": "2007-08-21",
+      "ended": "2009-03-11",
+      "name": "BARNES, Nigel",
+      "op": "ETSI",
+      "organization": "BlackBerry UK Limited",
+      "position": "Chair",
+      "remarks": "re-elected CT6#44 - RIP"
+    },
+    {
+      "elected": "2009-09-04",
+      "ended": "2011-11-20",
+      "name": "KRUSE, Heiko",
+      "op": "ETSI",
+      "organization": "Morpho Cards GmbH",
+      "position": "Chair",
+      "remarks": "elected CT6#52"
+    },
+    {
+      "elected": "2011-11-20",
+      "ended": "2013-11-15",
+      "name": "KRUSE, Heiko",
+      "op": "ETSI",
+      "organization": "Morpho Cards GmbH",
+      "position": "Chair",
+      "remarks": "re-elected at CT6#62"
+    },
+    {
+      "elected": "2013-11-15",
+      "ended": "2015-11-20",
+      "name": "JOLIVET, Paul",
+      "op": "TTA",
+      "organization": "LG Electronics Inc.",
+      "position": "Chair",
+      "remarks": "elected at CT6#70"
+    },
+    {
+      "elected": "2015-11-20",
+      "ended": "2017-08-22",
+      "name": "JOLIVET, Paul",
+      "op": "TTA",
+      "organization": "LG Electronics Inc.",
+      "position": "Chair",
+      "remarks": "re-elected at CT6#78"
+    },
+    {
+      "elected": "2017-08-22",
+      "ended": "2018-01-01",
+      "name": "KRUSE, Heiko",
+      "op": "ETSI",
+      "organization": "Morpho Cards GmbH",
+      "position": "Chair",
+      "remarks": "elected CT6#85"
+    },
+    {
+      "elected": "2018-01-10",
+      "ended": "2021-05-24",
+      "name": "KRUSE, Heiko",
+      "op": "ETSI",
+      "organization": "IDEMIA",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2021-05-25",
+      "ended": "2023-05-26",
+      "name": "KRUSE, Heiko",
+      "op": "ETSI",
+      "organization": "IDEMIA",
+      "position": "Chair",
+      "remarks": "elected at C6#106-e"
+    },
+    {
+      "elected": "2023-05-26",
+      "ended": "2025-05-23",
+      "name": "KRUSE, Heiko",
+      "op": "ETSI",
+      "organization": "IDEMIA",
+      "position": "Chair",
+      "remarks": "Re-elected at CT6#115 - 3rd term"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "(current)",
+      "name": "KRUSE, Heiko",
+      "op": "ETSI",
+      "organization": "IDEMIA",
+      "position": "Chair",
+      "remarks": "Re-elected at CT6#122 - 4th term"
+    },
+    {
+      "elected": "2005-08-09",
+      "ended": "2007-08-21",
+      "name": "JOLIVET, Paul",
+      "op": "ETSI",
+      "organization": "LG Electronics France",
+      "position": "Vice Chair",
+      "remarks": "elected CT6#36"
+    },
+    {
+      "elected": "2005-08-09",
+      "ended": "2007-08-21",
+      "name": "DIETZE, Claus",
+      "op": "ETSI",
+      "organization": "GIESECKE & DEVRIENT GmbH",
+      "position": "Vice Chair",
+      "remarks": "elected CT6#36"
+    },
+    {
+      "elected": "2007-08-21",
+      "ended": "2008-03-12",
+      "name": "DIETZE, Claus",
+      "op": "ETSI",
+      "organization": "GIESECKE & DEVRIENT GmbH",
+      "position": "Vice Chair",
+      "remarks": "re-elected CT6#44"
+    },
+    {
+      "elected": "2007-08-21",
+      "ended": "2009-09-04",
+      "name": "JOLIVET, Paul",
+      "op": "ETSI",
+      "organization": "LG Electronics France",
+      "position": "Vice Chair",
+      "remarks": "re-elected CT6#44"
+    },
+    {
+      "elected": "2008-08-26",
+      "ended": "2009-09-04",
+      "name": "KRUSE, Heiko",
+      "op": "ETSI",
+      "organization": "Morpho Cards GmbH",
+      "position": "Vice Chair",
+      "remarks": "elected at CT6#48"
+    },
+    {
+      "elected": "2009-09-04",
+      "ended": "2011-11-20",
+      "name": "JOLIVET, Paul",
+      "op": "ETSI",
+      "organization": "LG Electronics France",
+      "position": "Vice Chair",
+      "remarks": "re-elected CT6#52"
+    },
+    {
+      "elected": "2009-09-04",
+      "ended": "2011-11-20",
+      "name": "PRATONE, Davide",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Vice Chair",
+      "remarks": "elected CT6#52"
+    },
+    {
+      "elected": "2011-11-20",
+      "ended": "2013-11-15",
+      "name": "PRATONE, Davide",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT6#62"
+    },
+    {
+      "elected": "2011-11-20",
+      "ended": "2013-11-15",
+      "name": "JOLIVET, Paul",
+      "op": "ETSI",
+      "organization": "LG Electronics France",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT6#62"
+    },
+    {
+      "elected": "2013-11-15",
+      "ended": "2015-11-20",
+      "name": "KRUSE, Heiko",
+      "op": "ETSI",
+      "organization": "Morpho Cards GmbH",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT6#70"
+    },
+    {
+      "elected": "2013-11-15",
+      "ended": "2015-11-20",
+      "name": "BERIONNE, Michele",
+      "op": "ETSI",
+      "organization": "Qualcomm UK Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at CT6#70"
+    },
+    {
+      "elected": "2015-11-20",
+      "ended": "2017-12-01",
+      "name": "BERIONNE, Michele",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT6#78"
+    },
+    {
+      "elected": "2015-11-20",
+      "ended": "2017-08-22",
+      "name": "KRUSE, Heiko",
+      "op": "ETSI",
+      "organization": "Morpho Cards GmbH",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT6#78"
+    },
+    {
+      "elected": "2017-12-01",
+      "ended": "2019-11-15",
+      "name": "PHAN, Ly Thanh",
+      "op": "ETSI",
+      "organization": "Gemalto N.V.",
+      "position": "Vice Chair",
+      "remarks": "elected at CT6#86"
+    },
+    {
+      "elected": "2019-11-16",
+      "ended": "2020-01-28",
+      "name": "PHAN, Ly Thanh",
+      "op": "ETSI",
+      "organization": "Gemalto N.V.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT6#97 (2nd term)"
+    },
+    {
+      "elected": "2020-01-29",
+      "ended": "2021-11-19",
+      "name": "PHAN, Ly-Thanh",
+      "op": "ETSI",
+      "organization": "THALES",
+      "position": "Vice Chair",
+      "remarks": "Change of company name Gemalto became Thales - End of term Nov 2021"
+    },
+    {
+      "elected": "2023-11-14",
+      "ended": "2025-11-21",
+      "name": "PHAN, Ly-Thanh",
+      "op": "ETSI",
+      "organization": "THALES",
+      "position": "Vice Chair",
+      "remarks": "re-elected at C6#117 - 4th term"
+    },
+    {
+      "elected": "2025-11-21",
+      "ended": "(current)",
+      "name": "ZHOU, Daiwei",
+      "op": "ETSI",
+      "organization": "MediaTek Inc.",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT6#124"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2005-05-02",
+      "name": "THOMASEN, Gert",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-05-02",
+      "ended": "2007-05-02",
+      "name": "LENHART, Gaby",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-05-09",
+      "ended": "2007-09-17",
+      "name": "POPE, Maurice",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "temporary replacement"
+    },
+    {
+      "elected": "2007-09-17",
+      "ended": "2017-02-06",
+      "name": "PIEDNOIR, Xavier",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2017-02-06",
+      "ended": "2019-02-28",
+      "name": "MKINSI, Hakim",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2020-01-02",
+      "ended": "(current)",
+      "name": "KYMALAINEN, Kimmo",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "continuation as ETSI staff"
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--C6--officialsHistory.htm"
+}

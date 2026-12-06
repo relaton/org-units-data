@@ -1,0 +1,278 @@
+---
+id: https://relaton.org/units/3gpp/RAN5
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: R5
+- scheme: 3gpp-url-code
+  notation: TSG-WG--R5
+names:
+- language: en
+  text: RAN5 – Mobile Terminal Conformance Testing
+abbreviations:
+- language: en
+  text: RAN5
+status:
+- status: active
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/radio-access-networks-ran
+    at: '2026-12-06T06:17:19Z'
+    sha256: 98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/RAN
+posts:
+- role: convener
+  holder:
+    name: BROWN, Phillip
+  term:
+    from: '2005-03-11'
+    to: '2005-08-31'
+- role: chair
+  holder:
+    name: BROWN, Phillip
+  term:
+    from: '2005-08-31'
+    to: '2007-08-20'
+- role: chair
+  holder:
+    name: BROWN, Phillip
+  term:
+    from: '2007-08-20'
+    to: '2009-08-28'
+- role: chair
+  holder:
+    name: BROWN, Phillip
+  term:
+    from: '2009-08-28'
+    to: '2011-08-27'
+- role: chair
+  holder:
+    name: BROWN, Phillip
+  term:
+    from: '2011-08-28'
+    to: '2013-08-09'
+- role: chair
+  holder:
+    name: BAUSTERT, Nick
+  term:
+    from: '2013-08-12'
+    to: '2015-08-28'
+- role: chair
+  holder:
+    name: JOHN, Jacob
+  term:
+    from: '2015-08-28'
+    to: '2017-08-21'
+- role: chair
+  holder:
+    name: JOHN, Jacob
+  term:
+    from: '2017-08-21'
+    to: '2019-08-30'
+- role: chair
+  holder:
+    name: JOHN, Jacob
+  term:
+    from: '2019-08-31'
+    to: '2021-08-27'
+- role: chair
+  holder:
+    name: JOHN, Jacob
+  term:
+    from: '2021-08-27'
+    to: '2023-08-25'
+- role: chair
+  holder:
+    name: JOHN, Jacob
+  term:
+    from: '2023-08-25'
+    to: '2025-08-29'
+- role: chair
+  holder:
+    name: JOHN, Jacob
+  term:
+    from: '2025-08-30'
+    to: '2026-08-24'
+- role: chair
+  holder:
+    name: GOWDA, Pradeep
+  term:
+    from: '2026-08-25'
+- role: vice-chair
+  holder:
+    name: CHOI, Bosco
+  term:
+    from: '2005-08-31'
+    to: '2007-08-20'
+- role: vice-chair
+  holder:
+    name: TAYLOR, Carolyn
+  term:
+    from: '2005-08-31'
+    to: '2007-08-20'
+- role: vice-chair
+  holder:
+    name: TAYLOR, Carolyn
+  term:
+    from: '2007-08-20'
+    to: '2009-08-28'
+- role: vice-chair
+  holder:
+    name: CHOI, Bosco
+  term:
+    from: '2007-08-20'
+    to: '2009-08-28'
+- role: vice-chair
+  holder:
+    name: JOHN, Jacob
+  term:
+    from: '2009-08-28'
+    to: '2011-08-27'
+- role: vice-chair
+  holder:
+    name: TAYLOR, Carolyn
+  term:
+    from: '2009-10-27'
+    to: '2009-11-16'
+- role: vice-chair
+  holder:
+    name: SUNDSTRÖM, Fredrik
+  term:
+    from: '2010-02-26'
+    to: '2012-02-15'
+- role: vice-chair
+  holder:
+    name: JOHN, Jacob
+  term:
+    from: '2011-08-28'
+    to: '2013-08-09'
+- role: vice-chair
+  holder:
+    name: SUNDSTRÖM, Fredrik
+  term:
+    from: '2012-02-15'
+    to: '2013-11-15'
+- role: vice-chair
+  holder:
+    name: JOHN, Jacob
+  term:
+    from: '2013-08-12'
+    to: '2015-08-28'
+- role: vice-chair
+  holder:
+    name: GOWDA, Pradeep
+  term:
+    from: '2013-11-15'
+    to: '2015-11-20'
+- role: vice-chair
+  holder:
+    name: CHEN, Xiaozhong
+  term:
+    from: '2015-08-28'
+    to: '2017-08-21'
+- role: vice-chair
+  holder:
+    name: GOWDA, Pradeep
+  term:
+    from: '2015-11-20'
+    to: '2017-12-01'
+- role: vice-chair
+  holder:
+    name: CHEN, Xiaozhong
+  term:
+    from: '2017-08-21'
+    to: '2019-08-30'
+- role: vice-chair
+  holder:
+    name: GOWDA, Pradeep
+  term:
+    from: '2017-12-01'
+    to: '2019-11-22'
+- role: vice-chair
+  holder:
+    name: CHEN, Xiaozhong
+  term:
+    from: '2019-08-31'
+    to: '2021-08-27'
+- role: vice-chair
+  holder:
+    name: GOWDA, Pradeep
+  term:
+    from: '2019-11-23'
+    to: '2021-11-19'
+- role: vice-chair
+  holder:
+    name: CHEN, Xiaozhong
+  term:
+    from: '2021-08-30'
+    to: '2023-08-25'
+- role: vice-chair
+  holder:
+    name: CHEN, Xiaozhong
+  term:
+    from: '2023-08-25'
+    to: '2025-08-29'
+- role: vice-chair
+  holder:
+    name: GOWDA, Pradeep
+  term:
+    from: '2023-11-13'
+    to: '2025-11-21'
+- role: vice-chair
+  holder:
+    name: CHEN, Xiaozhong
+  term:
+    from: '2025-08-30'
+- role: vice-chair
+  holder:
+    name: GOWDA, Pradeep
+  term:
+    from: '2025-11-21'
+    to: '2026-08-24'
+- role: vice-chair
+  holder:
+    name: GAO, Lei
+  term:
+    from: '2026-08-25'
+- role: secretary
+  holder:
+    name: BAEV, Stoyan
+  term:
+    from: '2005-03-11'
+    to: '2008-03-14'
+- role: secretary
+  holder:
+    name: MEREDITH, John M
+  term:
+    from: '2008-03-15'
+    to: '2008-04-29'
+- role: secretary
+  holder:
+    name: SIGOVICH, Ingbert
+  term:
+    from: '2008-04-29'
+    to: '2026-05-27'
+- role: secretary
+  holder:
+    name: GORIA, Paolo
+  term:
+    from: '2026-05-18'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/radio-access-networks-ran
+  at: '2026-12-06T06:17:19Z'
+  sha256: 98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--R5--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: c40abef47da25b320191588c67f5d3d22132fcac1e53faeac12e13819b12682a

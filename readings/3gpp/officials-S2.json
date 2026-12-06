@@ -1,0 +1,493 @@
+{
+  "code": "S2",
+  "group": "3GPP SA 2",
+  "officials": [
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "HIRAMATSU, Yukio",
+      "op": "TTC",
+      "organization": "NTT DOCOMO INC.",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2001-02-26",
+      "name": "JARVELA, Teuvo",
+      "op": "ETSI",
+      "organization": "NOKIA UK R&D Ltd",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-02-26",
+      "ended": "2003-02-27",
+      "name": "PUUSKARI, Mikko",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-02-27",
+      "ended": "2005-01-31",
+      "name": "OLSSON, Magnus",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "elected at S2#30"
+    },
+    {
+      "elected": "2005-01-31",
+      "ended": "2007-01-16",
+      "name": "OLSSON, Magnus",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "reelected at S2#44"
+    },
+    {
+      "elected": "2007-01-16",
+      "ended": "2009-03-30",
+      "name": "BERTENYI, Balazs",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "elected at S2#56"
+    },
+    {
+      "elected": "2009-03-30",
+      "ended": "2011-04-15",
+      "name": "BERTENYI, Balazs",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "elected at SA#72"
+    },
+    {
+      "elected": "2011-04-15",
+      "ended": "2013-04-15",
+      "name": "GUTTMAN, Erik",
+      "op": "ETSI",
+      "organization": "Samsung R&D Institute UK",
+      "position": "Chair",
+      "remarks": "elected at SA2#84"
+    },
+    {
+      "elected": "2013-04-13",
+      "ended": "2015-04-17",
+      "name": "GUTTMAN, Erik",
+      "op": "ETSI",
+      "organization": "Samsung R&D Institute UK",
+      "position": "Chair",
+      "remarks": "re-elected at SA2#96"
+    },
+    {
+      "elected": "2015-04-17",
+      "ended": "2017-05-19",
+      "name": "MADEMANN, Frank",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "elected at SA2#108"
+    },
+    {
+      "elected": "2017-05-20",
+      "ended": "2019-05-17",
+      "name": "MADEMANN, Frank",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "re-elected at S2#121"
+    },
+    {
+      "elected": "2019-05-18",
+      "ended": "2021-05-17",
+      "name": "JAIN, Puneet",
+      "op": "ATIS",
+      "organization": "Intel",
+      "position": "Chair",
+      "remarks": "Elected at S2#133"
+    },
+    {
+      "elected": "2021-05-17",
+      "ended": "2022-02-21",
+      "name": "JAIN, Puneet",
+      "op": "ATIS",
+      "organization": "Intel",
+      "position": "Chair",
+      "remarks": "Elected at S2#145-e"
+    },
+    {
+      "elected": "2021-05-17",
+      "ended": "2023-05-26",
+      "name": "JAIN, Puneet",
+      "op": "ATIS",
+      "organization": "Intel",
+      "position": "Chair",
+      "remarks": "Elected at S2#145-e 2nd term"
+    },
+    {
+      "elected": "2023-05-26",
+      "ended": "2025-05-23",
+      "name": "BENNETT, Andy",
+      "op": "ETSI",
+      "organization": "Samsung R&D Institute UK",
+      "position": "Chair",
+      "remarks": "Elected at SA2#157"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "(current)",
+      "name": "BENNETT, Andy",
+      "op": "ETSI",
+      "organization": "Samsung R&D Institute UK",
+      "position": "Chair",
+      "remarks": "re-elected at SA2#169 (second term)"
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2001-02-26",
+      "name": "HIRAMATSU, Yukio",
+      "op": "TTC",
+      "organization": "NTT",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-02-26",
+      "ended": "2003-02-27",
+      "name": "NODA, Aki",
+      "op": "TTC",
+      "organization": "1Finity",
+      "position": "Vice Chair",
+      "remarks": "reelected at S2#30"
+    },
+    {
+      "elected": "2001-02-26",
+      "ended": "2003-02-27",
+      "name": "CHEN, Bonnie",
+      "op": "ETSI",
+      "organization": "Motorola Solutions UK Ltd.",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-02-27",
+      "ended": "2005-01-31",
+      "name": "NODA, Aki",
+      "op": "TTC",
+      "organization": "1Finity",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-02-27",
+      "ended": "2005-01-31",
+      "name": "MILINSKI, Alexander",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "elected at S2#30"
+    },
+    {
+      "elected": "2003-11-20",
+      "ended": "2003-03-27",
+      "name": "NODA, Aki",
+      "op": "TTC",
+      "organization": "1Finity",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-01-31",
+      "ended": "2007-01-17",
+      "name": "ZHANG, Wenlin",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Vice Chair",
+      "remarks": "elected at S2#44"
+    },
+    {
+      "elected": "2005-01-31",
+      "ended": "2007-01-17",
+      "name": "MADEMANN, Frank",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "elected at S2#44"
+    },
+    {
+      "elected": "2007-01-17",
+      "ended": "2009-03-30",
+      "name": "BENNETT, Andy",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent Telecom Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at S2#56"
+    },
+    {
+      "elected": "2007-01-17",
+      "ended": "2007-04-12",
+      "name": "SONG, Osok",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at S2#56 - resigned on change of company"
+    },
+    {
+      "elected": "2007-06-29",
+      "ended": "2009-03-30",
+      "name": "LIU, Hong",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at S2#58"
+    },
+    {
+      "elected": "2009-03-30",
+      "ended": "2011-04-15",
+      "name": "LIU, Hong",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at S2#72"
+    },
+    {
+      "elected": "2009-03-30",
+      "ended": "2011-04-15",
+      "name": "BENNETT, Andy",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent Telecom Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at S2#72"
+    },
+    {
+      "elected": "2011-04-15",
+      "ended": "2012-04-20",
+      "name": "ALI, Irfan",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "elected at SA2#84; 2011-08 Represented org changed"
+    },
+    {
+      "elected": "2011-04-15",
+      "ended": "2013-04-12",
+      "name": "GUARDINI, Ivano",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Vice Chair",
+      "remarks": "elected at SA2#84"
+    },
+    {
+      "elected": "2012-07-13",
+      "ended": "2014-07-11",
+      "name": "MADEMANN, Frank",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at SA2#92"
+    },
+    {
+      "elected": "2013-04-13",
+      "ended": "2015-05-29",
+      "name": "GUARDINI, Ivano",
+      "op": "ETSI",
+      "organization": "TELECOM ITALIA S.p.A.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA2#96"
+    },
+    {
+      "elected": "2014-07-11",
+      "ended": "2015-04-14",
+      "name": "MADEMANN, Frank",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S2#104"
+    },
+    {
+      "elected": "2015-04-17",
+      "ended": "2017-05-19",
+      "name": "KISS, Krisztian",
+      "op": "ETSI",
+      "organization": "Apple (UK) Limited",
+      "position": "Vice Chair",
+      "remarks": "elected at S2#108"
+    },
+    {
+      "elected": "2015-05-30",
+      "ended": "2017-05-19",
+      "name": "JAIN, Puneet",
+      "op": "ATIS",
+      "organization": "Intel",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2017-05-20",
+      "ended": "2019-05-17",
+      "name": "JAIN, Puneet",
+      "op": "ATIS",
+      "organization": "Intel",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S2#121"
+    },
+    {
+      "elected": "2017-05-20",
+      "ended": "2019-05-17",
+      "name": "KISS, Krisztian",
+      "op": "ETSI",
+      "organization": "Apple (UK) Limited",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2019-05-18",
+      "ended": "2021-05-17",
+      "name": "BENNETT, Andy",
+      "op": "ETSI",
+      "organization": "Samsung R&D Institute UK",
+      "position": "Vice Chair",
+      "remarks": "Elected at S2#133"
+    },
+    {
+      "elected": "2019-05-18",
+      "ended": "2021-05-17",
+      "name": "SUN, Tao",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "Elected at S2#133"
+    },
+    {
+      "elected": "2021-05-17",
+      "ended": "2023-05-26",
+      "name": "SUN, Tao",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "Elected at S2#145-e 2nd term"
+    },
+    {
+      "elected": "2021-05-17",
+      "ended": "2023-05-26",
+      "name": "BENNETT, Andy",
+      "op": "ETSI",
+      "organization": "Samsung R&D Institute UK",
+      "position": "Vice Chair",
+      "remarks": "Elected at S2#145-e 2nd term"
+    },
+    {
+      "elected": "2023-05-26",
+      "ended": "2025-05-23",
+      "name": "TONESI, Dario Serafino",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA2#157"
+    },
+    {
+      "elected": "2023-05-26",
+      "ended": "2025-05-23",
+      "name": "ZHANG, Wanqiang",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "Elected at SA2#157"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "(current)",
+      "name": "ZHANG, Wanqiang",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA2#169 (second term)"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "2026-03-09",
+      "name": "TONESI, Dario Serafino",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "Re-elected ar SA2#169 (second term). Stepped down on 9 March 2026 due to change of affiliation"
+    },
+    {
+      "elected": "2026-04-14",
+      "ended": "(current)",
+      "name": "STARSINIC, Michael",
+      "op": "ATIS",
+      "organization": "InterDigital Communications",
+      "position": "Vice Chair",
+      "remarks": "elected at SA2#174"
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-01-02",
+      "name": "SAMUKIC, Antun",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-01-02",
+      "ended": "1999-09-01",
+      "name": "SAMUKIC, Antun",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "Secretary with Alain Sultan"
+    },
+    {
+      "elected": "1999-01-02",
+      "ended": "1999-09-01",
+      "name": "SULTAN, Alain",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "Secretary with Antun Samukic"
+    },
+    {
+      "elected": "1999-09-01",
+      "ended": "2003-01-20",
+      "name": "SULTAN, Alain",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-01-20",
+      "ended": "2004-10-11",
+      "name": "YOON, Sang-Ui",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-10-11",
+      "ended": "2005-03-11",
+      "name": "BOSWARTHICK, David",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "(current)",
+      "name": "POPE, Maurice",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--S2--officialsHistory.htm"
+}

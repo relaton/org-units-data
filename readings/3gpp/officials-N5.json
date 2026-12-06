@@ -1,0 +1,79 @@
+{
+  "code": "N5",
+  "group": "3GPP CN 5",
+  "officials": [
+    {
+      "elected": "1999-11-04",
+      "ended": "2000-03-17",
+      "name": "HU, Yun-Chao",
+      "op": "TTC",
+      "organization": "Nippon Ericsson K.K.",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-07-16",
+      "ended": "2003-01-28",
+      "name": "MOERDIJK, Ard-Jan",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-01-28",
+      "ended": "2005-03-11",
+      "name": "ABARCA, Chelo",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2000-05-26",
+      "ended": "2001-09-14",
+      "name": "ABARCA, Chelo",
+      "op": "ETSI",
+      "organization": "ALCATEL France",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-10-16",
+      "ended": "2003-10-30",
+      "name": "UNMEHOPA, Musa",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent Telecom Ltd",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2000-03-17",
+      "ended": "2000-10-30",
+      "name": "HELLMAN, Monica",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2000-11-01",
+      "ended": "2001-01-08",
+      "name": "JORGENSEN, Per Johan",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-01-09",
+      "ended": "2005-03-11",
+      "name": "ZOICAS, Adrian",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--N5--officialsHistory.htm"
+}

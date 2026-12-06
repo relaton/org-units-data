@@ -1,0 +1,430 @@
+---
+id: https://relaton.org/units/3gpp/RAN
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Technical Specification Group
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: 3gpp-tsg
+  notation: RAN
+- scheme: 3gpp-wg-code
+  notation: RP
+- scheme: 3gpp-url-code
+  notation: TSG-WG--RP
+names:
+- language: en
+  text: Radio Access Network
+abbreviations:
+- language: en
+  text: RAN
+status:
+- status: active
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/radio-access-networks-ran
+    at: '2026-12-06T06:17:19Z'
+    sha256: 98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/3gpp
+    abbreviation: 3GPP
+posts:
+- role: convener
+  holder:
+    name: SASAKI, Akio
+  term:
+    from: '1998-12-07'
+    to: '1999-03-01'
+- role: chair
+  holder:
+    name: FURUYA, Yukitsuna
+  term:
+    from: '1999-03-01'
+    to: '2001-03-14'
+- role: chair
+  holder:
+    name: COURAU, François
+  term:
+    from: '2001-03-14'
+    to: '2003-03-11'
+- role: chair
+  holder:
+    name: COURAU, François
+  term:
+    from: '2003-03-11'
+    to: '2005-03-11'
+- role: chair
+  holder:
+    name: COURAU, François
+  term:
+    from: '2005-03-11'
+    to: '2007-03-07'
+- role: chair
+  holder:
+    name: COURAU, François
+  term:
+    from: '2007-03-07'
+    to: '2009-06-03'
+- role: chair
+  holder:
+    name: NAKAMURA, Takehiro
+  term:
+    from: '2009-03-06'
+    to: '2011-03-18'
+- role: chair
+  holder:
+    name: NAKAMURA, Takehiro
+  term:
+    from: '2011-03-18'
+    to: '2013-04-03'
+- role: chair
+  holder:
+    name: FLORE, Dino
+  term:
+    from: '2013-04-03'
+    to: '2015-04-28'
+- role: chair
+  holder:
+    name: FLORE, Dino
+  term:
+    from: '2015-04-28'
+    to: '2017-03-10'
+- role: chair
+  holder:
+    name: BERTENYI, Balazs
+  term:
+    from: '2017-03-10'
+    to: '2019-03-21'
+- role: chair
+  holder:
+    name: BERTENYI, Balazs
+  term:
+    from: '2019-03-21'
+    to: '2021-04-27'
+- role: chair
+  holder:
+    name: CHEN, Wanshi
+  term:
+    from: '2021-04-28'
+    to: '2023-04-27'
+- role: chair
+  holder:
+    name: CHEN, Wanshi
+  term:
+    from: '2023-04-28'
+    to: '2025-01-14'
+- role: chair
+  holder:
+    name: KIM, Younsun
+  term:
+    from: '2025-03-15'
+- role: vice-chair
+  holder:
+    name: ZELMER, Donald E.
+  term:
+    from: '1999-03-04'
+    to: '2001-03-11'
+- role: vice-chair
+  holder:
+    name: SASAKI, Akio
+  term:
+    from: '1999-03-04'
+    to: '2001-03-31'
+- role: vice-chair
+  holder:
+    name: ZELMER, Donald E.
+  term:
+    from: '2001-03-14'
+    to: '2003-03-11'
+- role: vice-chair
+  holder:
+    name: FUKUDA, Eisuke
+  term:
+    from: '2001-03-14'
+    to: '2003-03-11'
+- role: vice-chair
+  holder:
+    name: FUKUDA, Eisuke
+  term:
+    from: '2003-03-11'
+    to: '2005-03-11'
+- role: vice-chair
+  holder:
+    name: ZELMER, Donald E.
+  term:
+    from: '2003-03-11'
+    to: '2005-03-11'
+- role: vice-chair
+  holder:
+    name: ZELMER, Donald E.
+  term:
+    from: '2005-03-11'
+    to: '2007-03-07'
+- role: vice-chair
+  holder:
+    name: NAKAMURA, Takehiro
+  term:
+    from: '2005-03-11'
+    to: '2007-03-07'
+- role: vice-chair
+  holder:
+    name: LEE, Hyeon Woo
+  term:
+    from: '2005-03-11'
+    to: '2007-03-07'
+- role: vice-chair
+  holder:
+    name: LEE, Hyeon Woo
+  term:
+    from: '2007-03-07'
+    to: '2009-03-06'
+- role: vice-chair
+  holder:
+    name: NAKAMURA, Takehiro
+  term:
+    from: '2007-03-07'
+    to: '2009-03-06'
+- role: vice-chair
+  holder:
+    name: ZELMER, Donald E.
+  term:
+    from: '2007-03-07'
+    to: '2009-03-06'
+- role: vice-chair
+  holder:
+    name: GRANT, Marc
+  term:
+    from: '2009-03-06'
+    to: '2011-03-18'
+- role: vice-chair
+  holder:
+    name: VAN BUSSEL, Han
+  term:
+    from: '2009-03-06'
+    to: '2011-03-18'
+- role: vice-chair
+  holder:
+    name: TANG, Hai
+  term:
+    from: '2009-03-06'
+    to: '2011-03-18'
+- role: vice-chair
+  holder:
+    name: TANG, Hai
+  term:
+    from: '2011-03-18'
+    to: '2013-04-03'
+- role: vice-chair
+  holder:
+    name: VAN BUSSEL, Han
+  term:
+    from: '2011-03-18'
+    to: '2013-04-03'
+- role: vice-chair
+  holder:
+    name: GRANT, Marc
+  term:
+    from: '2011-03-18'
+    to: '2013-04-03'
+- role: vice-chair
+  holder:
+    name: NAKAMURA, Takaharu
+  term:
+    from: '2013-04-03'
+    to: '2015-04-28'
+- role: vice-chair
+  holder:
+    name: ROMANO, Giovanni
+  term:
+    from: '2013-04-03'
+    to: '2015-04-28'
+- role: vice-chair
+  holder:
+    name: CHANDER, Sharat
+  term:
+    from: '2013-04-03'
+    to: '2015-04-28'
+- role: vice-chair
+  holder:
+    name: CHANDER, Sharat
+  term:
+    from: '2015-04-28'
+    to: '2017-03-10'
+- role: vice-chair
+  holder:
+    name: ROMANO, Giovanni
+  term:
+    from: '2015-04-28'
+    to: '2017-03-10'
+- role: vice-chair
+  holder:
+    name: NAKAMURA, Takaharu
+  term:
+    from: '2015-04-28'
+    to: '2017-03-10'
+- role: vice-chair
+  holder:
+    name: SPATAFORA, Vince
+  term:
+    from: '2017-03-10'
+    to: '2018-06-11'
+- role: vice-chair
+  holder:
+    name: XU, Xiaodong
+  term:
+    from: '2017-03-10'
+    to: '2019-03-21'
+- role: vice-chair
+  holder:
+    name: NAGATA, Satoshi
+  term:
+    from: '2017-03-10'
+    to: '2019-03-21'
+- role: vice-chair
+  holder:
+    name: HAYES, Stephen
+  term:
+    from: '2018-06-11'
+    to: '2019-03-21'
+- role: vice-chair
+  holder:
+    name: HAYES, Stephen
+  term:
+    from: '2019-03-21'
+    to: '2021-04-27'
+- role: vice-chair
+  holder:
+    name: NAGATA, Satoshi
+  term:
+    from: '2019-03-21'
+    to: '2021-04-27'
+- role: vice-chair
+  holder:
+    name: XU, Xiaodong
+  term:
+    from: '2019-03-21'
+    to: '2021-04-27'
+- role: vice-chair
+  holder:
+    name: BORSATO, Ronald
+  term:
+    from: '2021-04-28'
+    to: '2023-04-27'
+- role: vice-chair
+  holder:
+    name: HU, Nan
+  term:
+    from: '2021-04-28'
+    to: '2023-04-27'
+- role: vice-chair
+  holder:
+    name: KLATT, Axel
+  term:
+    from: '2021-04-28'
+    to: '2023-04-27'
+- role: vice-chair
+  holder:
+    name: KLATT, Axel
+  term:
+    from: '2023-04-28'
+    to: '2025-03-14'
+- role: vice-chair
+  holder:
+    name: HU, Nan
+  term:
+    from: '2023-04-28'
+    to: '2025-03-14'
+- role: vice-chair
+  holder:
+    name: BORSATO, Ronald
+  term:
+    from: '2023-04-28'
+    to: '2024-02-09'
+- role: vice-chair
+  holder:
+    name: BORSATO, Ronald
+  term:
+    from: '2023-04-28'
+    to: '2025-03-14'
+- role: vice-chair
+  holder:
+    name: ZHOU, Xutao
+  term:
+    from: '2025-03-15'
+- role: vice-chair
+  holder:
+    name: VOGEDES, Jerome
+  term:
+    from: '2025-03-15'
+    to: '2025-10-06'
+- role: vice-chair
+  holder:
+    name: BURACCHINI, Enrico
+  term:
+    from: '2025-03-15'
+- role: vice-chair
+  holder:
+    name: VOGEDES, Jerome
+  term:
+    from: '2025-10-30'
+- role: secretary
+  holder:
+    name: SHARPE, Michael
+  term:
+    from: '1998-12-01'
+    to: '1999-03-01'
+- role: secretary
+  holder:
+    name: WILLIAMS, David Hugh
+  term:
+    from: '1999-03-01'
+    to: '1999-10-31'
+- role: secretary
+  holder:
+    name: VAN DER VEEN, Hans
+  term:
+    from: '1999-10-01'
+    to: '2002-06-18'
+- role: secretary
+  holder:
+    name: GUTIERREZ MIGUELEZ, Cesar
+  term:
+    from: '2002-06-30'
+    to: '2006-09-27'
+- role: secretary
+  holder:
+    name: ARZELIER, Claude
+  term:
+    from: '2006-09-27'
+    to: '2008-02-01'
+- role: secretary
+  holder:
+    name: CALDENHOVEN, Juergen
+  term:
+    from: '2008-02-01'
+    to: '2008-12-31'
+- role: secretary
+  holder:
+    name: SESIA, Stefania
+  term:
+    from: '2009-01-01'
+    to: '2009-11-01'
+- role: secretary
+  holder:
+    name: KRAUSE, Joern
+  term:
+    from: '2009-11-01'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/radio-access-networks-ran
+  at: '2026-12-06T06:17:19Z'
+  sha256: 98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--RP--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: 8a382a343a4117a70aad2eec666022fd1b4240c6063dc77058faee20d1589d9d

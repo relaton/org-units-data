@@ -1,0 +1,373 @@
+---
+id: https://relaton.org/units/3gpp/RAN4
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: R4
+- scheme: 3gpp-url-code
+  notation: TSG-WG--R4
+names:
+- language: en
+  text: Radio Performance and Protocol Aspects
+abbreviations:
+- language: en
+  text: RAN4
+status:
+- status: active
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/radio-access-networks-ran
+    at: '2026-12-06T06:17:19Z'
+    sha256: 98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/RAN
+posts:
+- role: convener
+  holder:
+    name: BENN, Howard
+  term:
+    from: '1998-12-07'
+    to: '1999-02-15'
+- role: convener
+  holder:
+    name: BENN, Howard
+  term:
+    from: '2005-03-11'
+    to: '2005-09-02'
+- role: chair
+  holder:
+    name: BENN, Howard
+  term:
+    from: '2001-02-19'
+    to: '2005-03-11'
+- role: chair
+  holder:
+    name: BENN, Howard
+  term:
+    from: '2005-08-22'
+    to: '2007-08-22'
+- role: chair
+  holder:
+    name: NAKAMURA, Takaharu
+  term:
+    from: '2007-08-21'
+    to: '2009-08-28'
+- role: chair
+  holder:
+    name: NAKAMURA, Takaharu
+  term:
+    from: '2009-08-28'
+    to: '2011-08-27'
+- role: chair
+  holder:
+    name: ZHANG, Dawei
+  term:
+    from: '2011-08-28'
+    to: '2011-11-20'
+- role: chair
+  holder:
+    name: SÄYNÄJÄKANGAS, Tuomo
+  term:
+    from: '2011-11-20'
+    to: '2013-11-15'
+- role: chair
+  holder:
+    name: SÄYNÄJÄKANGAS, Tuomo
+  term:
+    from: '2013-11-05'
+    to: '2015-11-20'
+- role: chair
+  holder:
+    name: ZHOU, Xutao
+  term:
+    from: '2015-11-20'
+    to: '2017-12-01'
+- role: chair
+  holder:
+    name: ZHOU, Xutao
+  term:
+    from: '2017-12-01'
+    to: '2019-11-22'
+- role: chair
+  holder:
+    name: CHEN, Xiang (Steven)
+  term:
+    from: '2019-11-23'
+    to: '2020-10-02'
+- role: chair
+  holder:
+    name: CHEN, Xiang (Steven)
+  term:
+    from: '2020-10-02'
+    to: '2021-04-21'
+- role: chair
+  holder:
+    name: DAI, Xizeng
+  term:
+    from: '2021-04-22'
+    to: '2023-04-21'
+- role: chair
+  holder:
+    name: DAI, Xizeng
+  term:
+    from: '2023-04-21'
+    to: '2025-04-11'
+- role: chair
+  holder:
+    name: TANG, Yang
+  term:
+    from: '2025-04-12'
+- role: vice-chair
+  holder:
+    name: FUKUDA, Eisuke
+  term:
+    from: '1999-02-15'
+    to: '2001-02-19'
+- role: vice-chair
+  holder:
+    name: NAKAMURA, Takaharu
+  term:
+    from: '2001-02-19'
+    to: '2007-08-21'
+- role: vice-chair
+  holder:
+    name: NAKAMURA, Takaharu
+  term:
+    from: '2005-08-22'
+    to: '2007-08-22'
+- role: vice-chair
+  holder:
+    name: NG, Man Hung
+  term:
+    from: '2005-09-02'
+    to: '2007-08-22'
+- role: vice-chair
+  holder:
+    name: FERNANDES, Edgar
+  term:
+    from: '2007-08-22'
+    to: '2009-08-28'
+- role: vice-chair
+  holder:
+    name: GRANT, Marc
+  term:
+    from: '2007-08-23'
+    to: '2009-08-28'
+- role: vice-chair
+  holder:
+    name: FERNANDES, Edgar
+  term:
+    from: '2009-08-28'
+    to: '2011-08-27'
+- role: vice-chair
+  holder:
+    name: BERGLJUNG, Christian
+  term:
+    from: '2009-08-28'
+    to: '2010-06-23'
+- role: vice-chair
+  holder:
+    name: BERGLJUNG, Christian
+  term:
+    from: '2010-06-23'
+    to: '2010-08-27'
+- role: vice-chair
+  holder:
+    name: ZHANG, Dawei
+  term:
+    from: '2010-08-27'
+    to: '2011-08-27'
+- role: vice-chair
+  holder:
+    name: JI, Tingfang
+  term:
+    from: '2011-08-28'
+    to: '2013-08-23'
+- role: vice-chair
+  holder:
+    name: CHEN, Xiang (Steven)
+  term:
+    from: '2011-10-14'
+    to: '2013-10-11'
+- role: vice-chair
+  holder:
+    name: JI, Tingfang
+  term:
+    from: '2013-08-24'
+    to: '2015-08-28'
+- role: vice-chair
+  holder:
+    name: CHEN, Xiang (Steven)
+  term:
+    from: '2013-10-11'
+    to: '2015-08-28'
+- role: vice-chair
+  holder:
+    name: DAI, Xizeng
+  term:
+    from: '2015-08-28'
+    to: '2017-08-21'
+- role: vice-chair
+  holder:
+    name: UMEDA, Hiromasa
+  term:
+    from: '2015-08-28'
+    to: '2017-08-21'
+- role: vice-chair
+  holder:
+    name: UMEDA, Hiromasa
+  term:
+    from: '2017-08-21'
+    to: '2019-08-30'
+- role: vice-chair
+  holder:
+    name: DAI, Xizeng
+  term:
+    from: '2017-08-21'
+    to: '2019-08-30'
+- role: vice-chair
+  holder:
+    name: CHERVYAKOV, Andrey
+  term:
+    from: '2019-08-31'
+    to: '2021-08-27'
+- role: vice-chair
+  holder:
+    name: QUI, Haijie
+  term:
+    from: '2019-08-31'
+    to: '2021-08-27'
+- role: vice-chair
+  holder:
+    name: QUI, Haijie
+  term:
+    from: '2021-08-27'
+    to: '2023-08-25'
+- role: vice-chair
+  holder:
+    name: CHERVYAKOV, Andrey
+  term:
+    from: '2021-08-27'
+    to: '2023-08-25'
+- role: vice-chair
+  holder:
+    name: FONG, Gene
+  term:
+    from: '2023-08-25'
+    to: '2025-08-29'
+- role: vice-chair
+  holder:
+    name: YANG, Shan
+  term:
+    from: '2023-08-25'
+    to: '2025-08-29'
+- role: vice-chair
+  holder:
+    name: YANG, Shan
+  term:
+    from: '2025-08-30'
+- role: vice-chair
+  holder:
+    name: FONG, Gene
+  term:
+    from: '2025-08-30'
+- role: secretary
+  holder:
+    name: SHARPE, Michael
+  term:
+    from: '1998-12-07'
+    to: '1999-03-08'
+- role: secretary
+  holder:
+    name: WILLIAMS, David Hugh
+  term:
+    from: '1999-10-15'
+    to: '2000-08-31'
+- role: secretary
+  holder:
+    name: GUTIERREZ MIGUELEZ, Cesar
+  term:
+    from: '2000-08-31'
+    to: '2006-09-27'
+- role: secretary
+  holder:
+    name: THOMASEN, Gert
+  term:
+    from: '2006-09-27'
+    to: '2007-09-17'
+- role: secretary
+  holder:
+    name: SESIA, Stefania
+  term:
+    from: '2007-09-17'
+    to: '2009-11-01'
+- role: secretary
+  holder:
+    name: TOUFIK, Issam
+  term:
+    from: '2009-11-01'
+    to: '2016-09-28'
+- role: secretary
+  holder:
+    name: KORHONEN, Juha
+  term:
+    from: '2016-09-28'
+    to: '2017-01-01'
+- role: secretary
+  holder:
+    name: MEREDITH, John M
+  term:
+    from: '2016-11-22'
+    to: '2017-03-01'
+- role: secretary
+  holder:
+    name: OH, Kyoungseok
+  term:
+    from: '2017-01-01'
+    to: '2019-12-31'
+- role: secretary
+  holder:
+    name: SUNELL, Kai-Erik
+  term:
+    from: '2020-01-01'
+    to: '2021-02-23'
+- role: secretary
+  holder:
+    name: JO, Young Ik
+  term:
+    from: '2020-01-22'
+    to: '2020-06-01'
+- role: secretary
+  holder:
+    name: TAYLOR, Carolyn
+  term:
+    from: '2021-02-23'
+    to: '2025-09-29'
+- role: secretary
+  holder:
+    name: LIAN, Jin
+  term:
+    from: '2024-09-23'
+- role: secretary
+  holder:
+    name: OH, Kyoungseok
+  term:
+    from: '2025-11-03'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/radio-access-networks-ran
+  at: '2026-12-06T06:17:19Z'
+  sha256: 98ddefac7e4109ae87029e832afcce2ec9be4e2263380219ee793c1783ca97bb
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--R4--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: 150a61aa070ad6f79316d20df4435ef6acdc10246ede471eaea70d560d167574

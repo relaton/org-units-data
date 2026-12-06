@@ -1,0 +1,466 @@
+{
+  "code": "S3",
+  "group": "3GPP SA 3",
+  "officials": [
+    {
+      "elected": "2001-05-28",
+      "ended": "2003-05-08",
+      "name": "WALKER, Michael",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Chair",
+      "remarks": "0"
+    },
+    {
+      "elected": "2003-05-08",
+      "ended": "2005-06-30",
+      "name": "NIEMI, Valtteri",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "elected at SA3#28"
+    },
+    {
+      "elected": "2005-06-30",
+      "ended": "2007-07-13",
+      "name": "NIEMI, Valtteri",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "re-elected at SA3#39"
+    },
+    {
+      "elected": "2007-07-13",
+      "ended": "2009-11-20",
+      "name": "NIEMI, Valtteri",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "re-elected SA3#48"
+    },
+    {
+      "elected": "2009-11-20",
+      "ended": "2011-11-11",
+      "name": "SAHLIN, Bengt",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "elected at SA3#57"
+    },
+    {
+      "elected": "2011-11-14",
+      "ended": "2013-11-15",
+      "name": "SAHLIN, Bengt",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected at SA3#65"
+    },
+    {
+      "elected": "2013-11-15",
+      "ended": "2015-11-13",
+      "name": "PRASAD, Anand",
+      "op": "TTC",
+      "organization": "NEC Corporation.",
+      "position": "Chair",
+      "remarks": "elected at SA3#73"
+    },
+    {
+      "elected": "2015-11-13",
+      "ended": "2017-12-01",
+      "name": "PRASAD, Anand",
+      "op": "TTC",
+      "organization": "NEC Corporation.",
+      "position": "Chair",
+      "remarks": "re-elected at SA3#81"
+    },
+    {
+      "elected": "2017-12-01",
+      "ended": "2019-05-10",
+      "name": "PRASAD, Anand",
+      "op": "TTC",
+      "organization": "NEC Corporation.",
+      "position": "Chair",
+      "remarks": "re-elected at S3#89 (3rd term)"
+    },
+    {
+      "elected": "2019-05-11",
+      "ended": "2021-05-20",
+      "name": "BEN HENDA, Noamen",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "elected at SA3#95"
+    },
+    {
+      "elected": "2021-05-20",
+      "ended": "2023-05-26",
+      "name": "NAIR, Suresh",
+      "op": "ATIS",
+      "organization": "Nokia",
+      "position": "Chair",
+      "remarks": "elected at SA3#103-e"
+    },
+    {
+      "elected": "2023-05-26",
+      "ended": "2025-05-23",
+      "name": "NAIR, Suresh",
+      "op": "ATIS",
+      "organization": "Nokia",
+      "position": "Chair",
+      "remarks": "re-elected at SA3#111 - 2nd term"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "(current)",
+      "name": "RAJADURAI, Rajavelsamy",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Chair",
+      "remarks": "elected at SA3#122"
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2001-05-28",
+      "name": "PÜTZ, Stefan",
+      "op": "ETSI",
+      "organization": "Telekom Deutschland GmbH",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "1999-10-08",
+      "name": "BERENZWEIG, Adam",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent Nederland B.V.",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-10-08",
+      "ended": "2001-05-27",
+      "name": "MARCOVICI, Michael",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent Nederland B.V.",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-05-28",
+      "ended": "2003-05-08",
+      "name": "MARCOVICI, Michael",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent Nederland B.V.",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-05-28",
+      "ended": "2003-05-08",
+      "name": "NIEMI, Valtteri",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-05-08",
+      "ended": "2005-02-02",
+      "name": "MARCOVICI, Michael",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent Nederland B.V.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA3#28; died 2005-02-02"
+    },
+    {
+      "elected": "2003-05-08",
+      "ended": "2005-06-30",
+      "name": "HOWARD, Peter",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Vice Chair",
+      "remarks": "elected at SA3#28"
+    },
+    {
+      "elected": "2005-06-30",
+      "ended": "2007-07-13",
+      "name": "HOWARD, Peter",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Vice Chair",
+      "remarks": "re-elected SA3#39"
+    },
+    {
+      "elected": "2005-06-30",
+      "ended": "2007-05-31",
+      "name": "PALANIGOUNDER, Anand",
+      "op": "ATIS",
+      "organization": "Nortel Networks (USA)",
+      "position": "Vice Chair",
+      "remarks": "elected SA3#39"
+    },
+    {
+      "elected": "2007-07-13",
+      "ended": "2009-11-20",
+      "name": "RAJADURAI, Rajavelsamy",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected SA3#48"
+    },
+    {
+      "elected": "2007-07-13",
+      "ended": "2009-11-20",
+      "name": "HOWARD, Peter",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Vice Chair",
+      "remarks": "re-elected SA3#48"
+    },
+    {
+      "elected": "2009-11-20",
+      "ended": "2011-11-11",
+      "name": "HOWARD, Peter",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA3#57"
+    },
+    {
+      "elected": "2009-11-20",
+      "ended": "2011-11-11",
+      "name": "WONG, Marcus",
+      "op": "ATIS",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at SA3#57"
+    },
+    {
+      "elected": "2011-11-14",
+      "ended": "2013-11-15",
+      "name": "PRASAD, Anand",
+      "op": "ETSI",
+      "organization": "NEC Europe Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA3#65"
+    },
+    {
+      "elected": "2011-11-14",
+      "ended": "2013-11-15",
+      "name": "ALDÉN, Magnus",
+      "op": "ETSI",
+      "organization": "TeliaSonera AB",
+      "position": "Vice Chair",
+      "remarks": "elected at SA3#65"
+    },
+    {
+      "elected": "2013-11-15",
+      "ended": "2014-11-21",
+      "name": "ZHU, Hongru",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at SA3#73 (Resigned as she has changed jobs)"
+    },
+    {
+      "elected": "2013-11-15",
+      "ended": "2015-11-15",
+      "name": "ZUGENMAIER, Alf",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "elected at SA3#73"
+    },
+    {
+      "elected": "2014-11-24",
+      "ended": "2015-11-13",
+      "name": "ZHANG, Dajiang",
+      "op": "ETSI",
+      "organization": "Microsoft Ireland",
+      "position": "Vice Chair",
+      "remarks": "elected at SA3#77"
+    },
+    {
+      "elected": "2015-11-13",
+      "ended": "2017-12-01",
+      "name": "ESCOTT, Adrian",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "elected at SA3#81"
+    },
+    {
+      "elected": "2015-11-13",
+      "ended": "2017-12-01",
+      "name": "ZUGENMAIER, Alf",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA3#81"
+    },
+    {
+      "elected": "2017-12-01",
+      "ended": "2019-11-22",
+      "name": "ZUGENMAIER, Alf",
+      "op": "ARIB",
+      "organization": "NTT DOCOMO INC..",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S3#89 (2nd term)"
+    },
+    {
+      "elected": "2017-12-01",
+      "ended": "2019-11-22",
+      "name": "ESCOTT, Adrian",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S3#89 (2nd term)"
+    },
+    {
+      "elected": "2019-11-23",
+      "ended": "2021-11-19",
+      "name": "RAJADURAI, Rajavelsamy",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at S3#97"
+    },
+    {
+      "elected": "2019-11-23",
+      "ended": "2021-11-19",
+      "name": "QI, Minpeng",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "elected at S3#97"
+    },
+    {
+      "elected": "2021-11-19",
+      "ended": "2023-11-10",
+      "name": "QI, Minpeng",
+      "op": "CCSA",
+      "organization": "China Mobile Com. Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S3#105-e 2nd term"
+    },
+    {
+      "elected": "2021-11-19",
+      "ended": "2023-11-10",
+      "name": "RAJADURAI, Rajavelsamy",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at S3#105-e 3rd term"
+    },
+    {
+      "elected": "2023-11-13",
+      "ended": "2025-11-21",
+      "name": "ZUGENMAIER, Alf",
+      "op": "TTC",
+      "organization": "NTT DOCOMO INC.",
+      "position": "Vice Chair",
+      "remarks": "elected at SA3#113"
+    },
+    {
+      "elected": "2023-11-13",
+      "ended": "2025-11-21",
+      "name": "WONG, Marcus",
+      "op": "CCSA",
+      "organization": "Guangdong OPPO Mobile Telecom.",
+      "position": "Vice Chair",
+      "remarks": "elected at SA3#113"
+    },
+    {
+      "elected": "2025-11-21",
+      "ended": "(current)",
+      "name": "WONG, Marcus",
+      "op": "CCSA",
+      "organization": "Guangdong OPPO Mobile Telecom.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA3#125 (second term)"
+    },
+    {
+      "elected": "2025-11-21",
+      "ended": "(current)",
+      "name": "ZUGENMAIER, Alf",
+      "op": "TTC",
+      "organization": "NTT DOCOMO INC.",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA3#125 (second term)"
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "POPE, Maurice",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2000-01-26",
+      "ended": "2000-05-29",
+      "name": "WILLIAMS, David Hugh",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2000-05-29",
+      "ended": "2005-03-11",
+      "name": "POPE, Maurice",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2007-05-02",
+      "name": "CLAYTON, Michael",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-05-09",
+      "ended": "2007-06-18",
+      "name": "POPE, Maurice",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "temporary replacement"
+    },
+    {
+      "elected": "2007-06-18",
+      "ended": "2012-03-05",
+      "name": "ZUMERLE, Dionisio",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2012-03-05",
+      "ended": "(current)",
+      "name": "CANO SOVERI, Mirko",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2016-07-18",
+      "ended": "(current)",
+      "name": "RIZZO, Carmine",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "SA3-LI ad hoc subgroup"
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--S3--officialsHistory.htm"
+}

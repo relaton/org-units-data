@@ -1,0 +1,115 @@
+{
+  "code": "N2",
+  "group": "3GPP CN 2",
+  "officials": [
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "YABUSAKI, Masami",
+      "op": "ETSI",
+      "organization": "DoCoMo Europe S.A.",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "2000-03-17",
+      "ended": "2000-05-26",
+      "name": "PALVIAINEN, Keijo",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Convenor",
+      "remarks": "1st election 2000/05/26"
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "2003-05-22",
+      "name": "PARK, Ian David Chalmers",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-05-22",
+      "ended": "2005-03-11",
+      "name": "PALVIAINEN, Keijo",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2000-05-26",
+      "name": "HABERMANN, Steffen",
+      "op": "ETSI",
+      "organization": "Telekom Deutschland GmbH",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2000-05-26",
+      "name": "HU, Yun-Chao",
+      "op": "TTC",
+      "organization": "Nippon Ericsson K.K.",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2000-03-15",
+      "ended": "2001-11-30",
+      "name": "GRECH, Michel",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent Telecom Ltd",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-11-30",
+      "ended": "2003-05-21",
+      "name": "HEWSON, Ruth",
+      "op": "ETSI",
+      "organization": "VODAFONE Group Plc",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-05-21",
+      "ended": "2005-03-11",
+      "name": "NOLDUS, Rogier",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "MEREDITH, John M",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2000-03-17",
+      "ended": "2001-01-30",
+      "name": "HELLMAN, Monica",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-05-15",
+      "ended": "2005-03-11",
+      "name": "BREKALO, Andrijana",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--N2--officialsHistory.htm"
+}

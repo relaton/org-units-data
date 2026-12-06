@@ -1,0 +1,338 @@
+---
+id: https://relaton.org/units/3gpp/SA4
+sdo:
+  ref: https://www.3gpp.org
+  name: 3GPP
+kind:
+  scheme: 3gpp
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: 3gpp-wg-code
+  notation: S4
+- scheme: 3gpp-url-code
+  notation: TSG-WG--S4
+names:
+- language: en
+  text: Codecs, Multimedia Service and System
+abbreviations:
+- language: en
+  text: SA4
+status:
+- status: active
+  source:
+    feed: 3gpp-groups-page
+    page: https://www.3gpp.org/3gpp-groups/service-system-aspects-sa
+    at: '2026-12-06T06:17:19Z'
+    sha256: df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/3gpp/SA
+posts:
+- role: convener
+  holder:
+    name: JÄRVINEN, Kari
+  term:
+    from: '1998-12-07'
+    to: '1999-02-28'
+- role: chair
+  holder:
+    name: JÄRVINEN, Kari
+  term:
+    from: '2000-06-28'
+    to: '2002-07-22'
+- role: chair
+  holder:
+    name: JÄRVINEN, Kari
+  term:
+    from: '2002-07-22'
+    to: '2004-04-17'
+- role: chair
+  holder:
+    name: JÄRVINEN, Kari
+  term:
+    from: '2004-04-17'
+    to: '2006-05-18'
+- role: chair
+  holder:
+    name: JÄRVINEN, Kari
+  term:
+    from: '2006-05-18'
+    to: '2008-06-30'
+- role: chair
+  holder:
+    name: JÄRVINEN, Kari
+  term:
+    from: '2008-06-30'
+    to: '2010-06-25'
+- role: chair
+  holder:
+    name: JÄRVINEN, Kari
+  term:
+    from: '2010-06-25'
+    to: '2012-08-17'
+- role: chair
+  holder:
+    name: JÄRVINEN, Kari
+  term:
+    from: '2012-08-17'
+    to: '2014-08-08'
+- role: chair
+  holder:
+    name: JÄRVINEN, Kari
+  term:
+    from: '2014-08-08'
+    to: '2016-09-09'
+- role: chair
+  holder:
+    name: GABIN, Frederic
+  term:
+    from: '2016-09-10'
+    to: '2018-10-19'
+- role: chair
+  holder:
+    name: GABIN, Frederic
+  term:
+    from: '2018-10-19'
+    to: '2020-06-29'
+- role: chair
+  holder:
+    name: GABIN, Frederic
+  term:
+    from: '2020-06-29'
+    to: '2021-04-14'
+- role: chair
+  holder:
+    name: GABIN, Frederic
+  term:
+    from: '2021-04-14'
+    to: '2023-04-21'
+- role: chair
+  holder:
+    name: GABIN, Frederic
+  term:
+    from: '2023-04-21'
+    to: '2024-01-09'
+- role: chair
+  holder:
+    name: GABIN, Frederic
+  term:
+    from: '2023-04-21'
+    to: '2025-05-23'
+- role: chair
+  holder:
+    name: TENIOU, Gilles
+  term:
+    from: '2025-05-24'
+- role: vice-chair
+  holder:
+    name: YAMAGUCHI, Hiroyuki
+  term:
+    from: '1999-01-01'
+    to: '2001-06-05'
+- role: vice-chair
+  holder:
+    name: JÄRVINEN, Kari
+  term:
+    from: '1999-03-01'
+    to: '2000-06-28'
+- role: vice-chair
+  holder:
+    name: OHYA, Tomoyuki
+  term:
+    from: '2001-06-05'
+    to: '2003-07-07'
+- role: vice-chair
+  holder:
+    name: QUINQUIS, Catherine
+  term:
+    from: '2003-07-07'
+    to: '2005-09-05'
+- role: vice-chair
+  holder:
+    name: GABIN, Frederic
+  term:
+    from: '2003-07-07'
+    to: '2005-09-05'
+- role: vice-chair
+  holder:
+    name: GABIN, Frederic
+  term:
+    from: '2003-07-18'
+    to: '2003-07-07'
+- role: vice-chair
+  holder:
+    name: QUINQUIS, Catherine
+  term:
+    from: '2003-07-18'
+    to: '2003-07-07'
+- role: vice-chair
+  holder:
+    name: QUINQUIS, Catherine
+  term:
+    from: '2005-09-05'
+    to: '2007-09-04'
+- role: vice-chair
+  holder:
+    name: GABIN, Frederic
+  term:
+    from: '2005-09-05'
+    to: '2007-03-27'
+- role: vice-chair
+  holder:
+    name: HALL, Edward
+  term:
+    from: '2007-09-03'
+    to: '2009-09-21'
+- role: vice-chair
+  holder:
+    name: RAGOT, Stephane
+  term:
+    from: '2008-06-30'
+    to: '2010-06-25'
+- role: vice-chair
+  holder:
+    name: HALL, Edward
+  term:
+    from: '2009-09-21'
+    to: '2011-08-19'
+- role: vice-chair
+  holder:
+    name: RAGOT, Stephane
+  term:
+    from: '2010-06-25'
+    to: '2012-08-17'
+- role: vice-chair
+  holder:
+    name: JUNG, Kyunghun
+  term:
+    from: '2011-08-19'
+    to: '2011-08-19'
+- role: vice-chair
+  holder:
+    name: JUNG, Kyunghun
+  term:
+    from: '2011-08-20'
+    to: '2013-09-27'
+- role: vice-chair
+  holder:
+    name: RAGOT, Stephane
+  term:
+    from: '2012-08-17'
+    to: '2014-08-08'
+- role: vice-chair
+  holder:
+    name: JUNG, Kyunghun
+  term:
+    from: '2013-09-27'
+    to: '2015-10-30'
+- role: vice-chair
+  holder:
+    name: GABIN, Frederic
+  term:
+    from: '2014-08-08'
+    to: '2016-09-09'
+- role: vice-chair
+  holder:
+    name: LEUNG, Nikolai
+  term:
+    from: '2015-10-31'
+    to: '2017-11-17'
+- role: vice-chair
+  holder:
+    name: TENIOU, Gilles
+  term:
+    from: '2016-09-10'
+    to: '2018-10-19'
+- role: vice-chair
+  holder:
+    name: LEUNG, Nikolai
+  term:
+    from: '2017-11-17'
+    to: '2019-01-24'
+- role: vice-chair
+  holder:
+    name: TENIOU, Gilles
+  term:
+    from: '2018-10-19'
+    to: '2020-07-01'
+- role: vice-chair
+  holder:
+    name: BRUHN, Stefan
+  term:
+    from: '2020-01-27'
+    to: '2021-08-27'
+- role: vice-chair
+  holder:
+    name: TENIOU, Gilles
+  term:
+    from: '2020-07-01'
+    to: '2021-04-14'
+- role: vice-chair
+  holder:
+    name: TENIOU, Gilles
+  term:
+    from: '2021-04-14'
+    to: '2023-04-21'
+- role: vice-chair
+  holder:
+    name: SONG, Jaeyeon
+  term:
+    from: '2021-08-27'
+    to: '2023-08-25'
+- role: vice-chair
+  holder:
+    name: TENIOU, Gilles
+  term:
+    from: '2023-04-21'
+    to: '2025-05-23'
+- role: vice-chair
+  holder:
+    name: SONG, Jaeyeon
+  term:
+    from: '2023-08-25'
+    to: '2025-11-21'
+- role: vice-chair
+  holder:
+    name: CHAMPEL, Mary-Luc
+  term:
+    from: '2025-05-24'
+- role: vice-chair
+  holder:
+    name: JANSSON TOFTGÅRD, Tomas
+  term:
+    from: '2025-11-21'
+- role: secretary
+  holder:
+    name: USAI, Paolino
+  term:
+    from: '1998-12-07'
+    to: '2020-01-31'
+- role: secretary
+  holder:
+    name: SAHA, Jayeeta
+  term:
+    from: '2020-01-08'
+    to: '2022-08-30'
+- role: secretary
+  holder:
+    name: FIRMIN, Frederic
+  term:
+    from: '2022-09-01'
+    to: '2022-11-18'
+- role: secretary
+  holder:
+    name: BREKALO, Andrijana
+  term:
+    from: '2022-11-07'
+sources:
+- feed: 3gpp-groups-page
+  page: https://www.3gpp.org/3gpp-groups/service-system-aspects-sa
+  at: '2026-12-06T06:17:19Z'
+  sha256: df0d53da7fae1bef5978ce5d073cd8a40084da86b2fb465c920284262eacc514
+- feed: 3gpp-officials-history
+  page: https://www.3gpp.org/dynareport?code=TSG-WG--S4--officialsHistory.htm
+  at: '2026-12-06T06:17:19Z'
+  sha256: 91b0403869cbb7742583f005efed32316961bfca9ced838379845a8d90089783

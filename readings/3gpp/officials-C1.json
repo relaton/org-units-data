@@ -1,0 +1,403 @@
+{
+  "code": "C1",
+  "group": "3GPP CT 1",
+  "officials": [
+    {
+      "elected": "2005-03-11",
+      "ended": "2005-08-31",
+      "name": "HIETALAHTI, Hannu",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2007-08-22",
+      "name": "MONRAD, Atle",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2007-08-22",
+      "ended": "2009-08-28",
+      "name": "MONRAD, Atle",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected CT1#48 / Changed company (2009-06-08) f"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-05-13",
+      "name": "MONRAD, Atle",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected at CT1#60"
+    },
+    {
+      "elected": "2011-05-13",
+      "ended": "2013-05-24",
+      "name": "MAYER, Georg",
+      "op": "ETSI",
+      "organization": "HUAWEI TECHNOLOGIES Co. Ltd.",
+      "position": "Chair",
+      "remarks": "elected at CT1#71"
+    },
+    {
+      "elected": "2013-05-24",
+      "ended": "2015-04-17",
+      "name": "MAYER, Georg",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Chair",
+      "remarks": "re-elected at CT1#83"
+    },
+    {
+      "elected": "2015-04-17",
+      "ended": "2017-04-07",
+      "name": "MONRAD, Atle",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "elected at CT1#91"
+    },
+    {
+      "elected": "2017-04-07",
+      "ended": "2018-11-30",
+      "name": "MONRAD, Atle",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected CT1#113 / Changed C"
+    },
+    {
+      "elected": "2018-12-01",
+      "ended": "2019-04-12",
+      "name": "MONRAD, Atle",
+      "op": "ETSI",
+      "organization": "InterDigital, Europe, Ltd.",
+      "position": "Chair",
+      "remarks": "confirmed after change of represented organization at CT1#113"
+    },
+    {
+      "elected": "2019-04-15",
+      "ended": "2021-04-23",
+      "name": "LEIS, Peter",
+      "op": "ETSI",
+      "organization": "Nokia Germany",
+      "position": "Chair",
+      "remarks": "Elected at CT1#116"
+    },
+    {
+      "elected": "2021-04-23",
+      "ended": "2023-04-21",
+      "name": "LEIS, Peter",
+      "op": "ETSI",
+      "organization": "Nokia Germany",
+      "position": "Chair",
+      "remarks": "re-elected at C1-129-e 2nd term"
+    },
+    {
+      "elected": "2023-04-21",
+      "ended": "2025-04-11",
+      "name": "CHAPONNIERE, Lena",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Chair",
+      "remarks": "Elected at CT-141-e"
+    },
+    {
+      "elected": "2025-04-12",
+      "ended": "(current)",
+      "name": "CHAPONNIERE, Lena",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Chair",
+      "remarks": "re-elected at CT1#154 (second term)"
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2007-08-22",
+      "name": "MAYER, Georg",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2005-08-31",
+      "ended": "2006-07-10",
+      "name": "MULLER, Pierre-Jean",
+      "op": "ETSI",
+      "organization": "NEC Technologies (UK) LTD",
+      "position": "Vice Chair",
+      "remarks": "(19.06.06) changed company from Nec Technologies ("
+    },
+    {
+      "elected": "2006-07-10",
+      "ended": "2007-08-22",
+      "name": "MULLER, Pierre-Jean",
+      "op": "CCSA",
+      "organization": "HuaWei Technologies Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "Elected 2005-08-31 but changed company 2006-06-20."
+    },
+    {
+      "elected": "2007-08-22",
+      "ended": "2009-08-28",
+      "name": "MAYER, Georg",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected CT1#48"
+    },
+    {
+      "elected": "2007-08-22",
+      "ended": "2009-08-28",
+      "name": "CHIN, Chen-ho",
+      "op": "ETSI",
+      "organization": "Samsung R&D Institute UK",
+      "position": "Vice Chair",
+      "remarks": "elected CT1#48"
+    },
+    {
+      "elected": "2009-08-08",
+      "ended": "2011-08-28",
+      "name": "LAIR, Yannick",
+      "op": "ETSI",
+      "organization": "NEC Technologies (UK) LTD",
+      "position": "Vice Chair",
+      "remarks": "elected at CT1#60"
+    },
+    {
+      "elected": "2009-08-28",
+      "ended": "2011-08-28",
+      "name": "CHIN, Chen-ho",
+      "op": "ETSI",
+      "organization": "BlackBerry UK Limited",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT1#60"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2013-08-09",
+      "name": "LAIR, Yannick",
+      "op": "ETSI",
+      "organization": "NEC Technologies (UK) LTD",
+      "position": "Vice Chair",
+      "remarks": "re-elected CT1#73"
+    },
+    {
+      "elected": "2011-08-28",
+      "ended": "2013-08-09",
+      "name": "WASS, Mikael",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "elected CT1#73"
+    },
+    {
+      "elected": "2013-08-12",
+      "ended": "2015-08-21",
+      "name": "WASS, Mikael",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT1#84"
+    },
+    {
+      "elected": "2013-08-12",
+      "ended": "2015-08-21",
+      "name": "CHIN, Chen-ho",
+      "op": "ETSI",
+      "organization": "Intel Corporation (UK) Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at CT1#84"
+    },
+    {
+      "elected": "2015-08-21",
+      "ended": "2017-08-22",
+      "name": "CHIN, Chen-ho",
+      "op": "ETSI",
+      "organization": "Intel Corporation (UK) Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT1#93"
+    },
+    {
+      "elected": "2015-08-21",
+      "ended": "2016-11-08",
+      "name": "LEIS, Peter",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": "elected at CT1#93"
+    },
+    {
+      "elected": "2016-11-08",
+      "ended": "2017-08-22",
+      "name": "LEIS, Peter",
+      "op": "ETSI",
+      "organization": "Nokia Germany",
+      "position": "Vice Chair",
+      "remarks": "Change of company name Nokia Networks became Nokia Germany - End of term August 2017"
+    },
+    {
+      "elected": "2017-08-22",
+      "ended": "2019-05-17",
+      "name": "LEIS, Peter",
+      "op": "ETSI",
+      "organization": "Nokia Germany",
+      "position": "Vice Chair",
+      "remarks": "elected at CT1#105"
+    },
+    {
+      "elected": "2017-08-22",
+      "ended": "2019-08-30",
+      "name": "KAURA, Ricky",
+      "op": "ETSI",
+      "organization": "Samsung R&D Institute UK",
+      "position": "Vice Chair",
+      "remarks": "elected at CT1#105"
+    },
+    {
+      "elected": "2019-05-17",
+      "ended": "2021-05-20",
+      "name": "AXELL, Jörgen",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT1#117"
+    },
+    {
+      "elected": "2019-08-31",
+      "ended": "2021-08-31",
+      "name": "CHAPONNIERE, Lena",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT1#119"
+    },
+    {
+      "elected": "2021-05-20",
+      "ended": "2023-05-26",
+      "name": "AXELL, Jörgen",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "re-elected CT1#130-e 2nd term"
+    },
+    {
+      "elected": "2021-08-27",
+      "ended": "2023-05-26",
+      "name": "CHAPONNIERE, Lena",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "re-eleted at C1#131-e 2nd term"
+    },
+    {
+      "elected": "2023-05-26",
+      "ended": "2025-05-23",
+      "name": "WON, Sung Hwan",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT1#142"
+    },
+    {
+      "elected": "2023-05-26",
+      "ended": "2025-05-23",
+      "name": "AGHILI, Behrouz",
+      "op": "ATIS",
+      "organization": "Apple Inc",
+      "position": "Vice Chair",
+      "remarks": "Elected at CT1#142"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "(current)",
+      "name": "AGHILI, Behrouz",
+      "op": "ATIS",
+      "organization": "Apple Inc",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT1#155 (second term)"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "(current)",
+      "name": "WON, Sung Hwan",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Vice Chair",
+      "remarks": "re-elected at CT1#155 (second term)"
+    },
+    {
+      "elected": "2005-03-11",
+      "ended": "2008-06-30",
+      "name": "BREKALO, Andrijana",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2008-06-09",
+      "ended": "2021-05-07",
+      "name": "FIRMIN, Frederic",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2020-11-05",
+      "ended": "2020-11-20",
+      "name": "KRAUSE, Joern",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2022-11-10",
+      "ended": "2023-02-16",
+      "name": "FIRMIN, Frederic",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2023-01-09",
+      "ended": "2025-12-31",
+      "name": "ARORA, Akansha",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2025-03-27",
+      "ended": "2025-11-28",
+      "name": "LIAN, Jin",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": "Temporary assignement"
+    },
+    {
+      "elected": "2025-10-07",
+      "ended": "(current)",
+      "name": "BIONDIC, Nevenka",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--C1--officialsHistory.htm"
+}

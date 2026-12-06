@@ -1,0 +1,457 @@
+{
+  "code": "S4",
+  "group": "3GPP SA 4",
+  "officials": [
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-02-28",
+      "name": "JÄRVINEN, Kari",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Convenor",
+      "remarks": ""
+    },
+    {
+      "elected": "2000-06-28",
+      "ended": "2002-07-22",
+      "name": "JÄRVINEN, Kari",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2002-07-22",
+      "ended": "2004-04-17",
+      "name": "JÄRVINEN, Kari",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-04-17",
+      "ended": "2006-05-18",
+      "name": "JÄRVINEN, Kari",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "re-elected SA4#39"
+    },
+    {
+      "elected": "2006-05-18",
+      "ended": "2008-06-30",
+      "name": "JÄRVINEN, Kari",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "re-elected SA4#39"
+    },
+    {
+      "elected": "2008-06-30",
+      "ended": "2010-06-25",
+      "name": "JÄRVINEN, Kari",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "re-elected SA4#49"
+    },
+    {
+      "elected": "2010-06-25",
+      "ended": "2012-08-17",
+      "name": "JÄRVINEN, Kari",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "re-elected SA4#59"
+    },
+    {
+      "elected": "2012-08-17",
+      "ended": "2014-08-08",
+      "name": "JÄRVINEN, Kari",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "re-elected SA4#70"
+    },
+    {
+      "elected": "2014-08-08",
+      "ended": "2016-09-09",
+      "name": "JÄRVINEN, Kari",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Chair",
+      "remarks": "re-elected SA4#80"
+    },
+    {
+      "elected": "2016-09-10",
+      "ended": "2018-10-19",
+      "name": "GABIN, Frederic",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "elected at SA4#90"
+    },
+    {
+      "elected": "2018-10-19",
+      "ended": "2020-06-29",
+      "name": "GABIN, Frederic",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": "re-elected at SA4#100 2nd term"
+    },
+    {
+      "elected": "2020-06-29",
+      "ended": "2021-04-14",
+      "name": "GABIN, Frederic",
+      "op": "ETSI",
+      "organization": "Dolby Laboratories Inc.",
+      "position": "Chair",
+      "remarks": "Elected 2018-10-19 but changed company 2020-06-29"
+    },
+    {
+      "elected": "2021-04-14",
+      "ended": "2023-04-21",
+      "name": "GABIN, Frederic",
+      "op": "ETSI",
+      "organization": "Dolby Laboratories Inc.",
+      "position": "Chair",
+      "remarks": "re-elected at SA4#113-e"
+    },
+    {
+      "elected": "2023-04-21",
+      "ended": "2024-01-09",
+      "name": "GABIN, Frederic",
+      "op": "ETSI",
+      "organization": "Dolby Laboratories Inc.",
+      "position": "Chair",
+      "remarks": "re-elected at SA4#123-e 3rd Term"
+    },
+    {
+      "elected": "2023-04-21",
+      "ended": "2025-05-23",
+      "name": "GABIN, Frederic",
+      "op": "ETSI",
+      "organization": "Dolby France SAS",
+      "position": "Chair",
+      "remarks": "re-elected at SA4#123-e 3rd Term"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "(current)",
+      "name": "TENIOU, Gilles",
+      "op": "CCSA",
+      "organization": "Tencent",
+      "position": "Chair",
+      "remarks": "elected at SA4#132"
+    },
+    {
+      "elected": "1999-01-01",
+      "ended": "2001-06-05",
+      "name": "YAMAGUCHI, Hiroyuki",
+      "op": "ETSI",
+      "organization": "NTT DoCoMo",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-03-01",
+      "ended": "2000-06-28",
+      "name": "JÄRVINEN, Kari",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-06-05",
+      "ended": "2003-07-07",
+      "name": "OHYA, Tomoyuki",
+      "op": "ETSI",
+      "organization": "NTT DoCoMo",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-07-07",
+      "ended": "2005-09-05",
+      "name": "QUINQUIS, Catherine",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-07-07",
+      "ended": "2005-09-05",
+      "name": "GABIN, Frederic",
+      "op": "ATIS",
+      "organization": "Ericsson Inc.",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-07-18",
+      "ended": "2003-07-07",
+      "name": "GABIN, Frederic",
+      "op": "ATIS",
+      "organization": "Ericsson Inc.",
+      "position": "Vice Chair",
+      "remarks": "error in dates - ignore this entry"
+    },
+    {
+      "elected": "2003-07-18",
+      "ended": "2003-07-07",
+      "name": "QUINQUIS, Catherine",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Vice Chair",
+      "remarks": "error in dates - ignore this entry"
+    },
+    {
+      "elected": "2005-09-05",
+      "ended": "2007-09-04",
+      "name": "QUINQUIS, Catherine",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Vice Chair",
+      "remarks": "elected at SA4#36"
+    },
+    {
+      "elected": "2005-09-05",
+      "ended": "2007-03-27",
+      "name": "GABIN, Frederic",
+      "op": "ATIS",
+      "organization": "Ericsson Inc.",
+      "position": "Vice Chair",
+      "remarks": "elected at SA4#36 / re-signed 27/03/2007"
+    },
+    {
+      "elected": "2007-09-03",
+      "ended": "2009-09-21",
+      "name": "HALL, Edward",
+      "op": "ETSI",
+      "organization": "Qualcomm UK Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at SA4#45"
+    },
+    {
+      "elected": "2008-06-30",
+      "ended": "2010-06-25",
+      "name": "RAGOT, Stephane",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Vice Chair",
+      "remarks": "elected SA4#49"
+    },
+    {
+      "elected": "2009-09-21",
+      "ended": "2011-08-19",
+      "name": "HALL, Edward",
+      "op": "ETSI",
+      "organization": "Qualcomm UK Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected SA4#55"
+    },
+    {
+      "elected": "2010-06-25",
+      "ended": "2012-08-17",
+      "name": "RAGOT, Stephane",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Vice Chair",
+      "remarks": "re-elected SA4#59"
+    },
+    {
+      "elected": "2011-08-19",
+      "ended": "2011-08-19",
+      "name": "JUNG, Kyunghun",
+      "op": "ETSI",
+      "organization": "Samsung R&D Institute UK",
+      "position": "Vice Chair",
+      "remarks": "Elected S4-65 (Kista)"
+    },
+    {
+      "elected": "2011-08-20",
+      "ended": "2013-09-27",
+      "name": "JUNG, Kyunghun",
+      "op": "ETSI",
+      "organization": "Samsung R&D Institute UK",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA4#65"
+    },
+    {
+      "elected": "2012-08-17",
+      "ended": "2014-08-08",
+      "name": "RAGOT, Stephane",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2013-09-27",
+      "ended": "2015-10-30",
+      "name": "JUNG, Kyunghun",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA4#75"
+    },
+    {
+      "elected": "2014-08-08",
+      "ended": "2016-09-09",
+      "name": "GABIN, Frederic",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA4#80"
+    },
+    {
+      "elected": "2015-10-31",
+      "ended": "2017-11-17",
+      "name": "LEUNG, Nikolai",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "elected at SA4#86"
+    },
+    {
+      "elected": "2016-09-10",
+      "ended": "2018-10-19",
+      "name": "TENIOU, Gilles",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Vice Chair",
+      "remarks": "elected at SA4#90"
+    },
+    {
+      "elected": "2017-11-17",
+      "ended": "2019-01-24",
+      "name": "LEUNG, Nikolai",
+      "op": "ATIS",
+      "organization": "Qualcomm Incorporated",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA4#96 (2nd term"
+    },
+    {
+      "elected": "2018-10-19",
+      "ended": "2020-07-01",
+      "name": "TENIOU, Gilles",
+      "op": "ETSI",
+      "organization": "Orange",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA4#100 2nd term"
+    },
+    {
+      "elected": "2020-01-27",
+      "ended": "2021-08-27",
+      "name": "BRUHN, Stefan",
+      "op": "ETSI",
+      "organization": "Dolby Laboratories Inc.",
+      "position": "Vice Chair",
+      "remarks": "elected SA4#107"
+    },
+    {
+      "elected": "2020-07-01",
+      "ended": "2021-04-14",
+      "name": "TENIOU, Gilles",
+      "op": "CCSA",
+      "organization": "Tencent",
+      "position": "Vice Chair",
+      "remarks": "Changed company 2020-07-01"
+    },
+    {
+      "elected": "2021-04-14",
+      "ended": "2023-04-21",
+      "name": "TENIOU, Gilles",
+      "op": "CCSA",
+      "organization": "Tencent",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA#113-e"
+    },
+    {
+      "elected": "2021-08-27",
+      "ended": "2023-08-25",
+      "name": "SONG, Jaeyeon",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "elected at SA4#115-e"
+    },
+    {
+      "elected": "2023-04-21",
+      "ended": "2025-05-23",
+      "name": "TENIOU, Gilles",
+      "op": "CCSA",
+      "organization": "Tencent",
+      "position": "Vice Chair",
+      "remarks": "re-elected at SA4#123-e 3rd Term"
+    },
+    {
+      "elected": "2023-08-25",
+      "ended": "2025-11-21",
+      "name": "SONG, Jaeyeon",
+      "op": "TTA",
+      "organization": "Samsung Electronics Co., Ltd",
+      "position": "Vice Chair",
+      "remarks": "Re-elected at S4#125 (2nd term)"
+    },
+    {
+      "elected": "2025-05-24",
+      "ended": "(current)",
+      "name": "CHAMPEL, Mary-Luc",
+      "op": "CCSA",
+      "organization": "Beijing Xiaomi Mobile Software",
+      "position": "Vice Chair",
+      "remarks": "elected at SA4#132"
+    },
+    {
+      "elected": "2025-11-21",
+      "ended": "(current)",
+      "name": "JANSSON TOFTGÅRD, Tomas",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Vice Chair",
+      "remarks": "elected at SA4#134"
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "2020-01-31",
+      "name": "USAI, Paolino",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2020-01-08",
+      "ended": "2022-08-30",
+      "name": "SAHA, Jayeeta",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2022-09-01",
+      "ended": "2022-11-18",
+      "name": "FIRMIN, Frederic",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2022-11-07",
+      "ended": "(current)",
+      "name": "BREKALO, Andrijana",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--S4--officialsHistory.htm"
+}

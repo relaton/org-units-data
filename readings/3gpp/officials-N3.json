@@ -1,0 +1,106 @@
+{
+  "code": "N3",
+  "group": "3GPP CN 3",
+  "officials": [
+    {
+      "elected": "1999-03-01",
+      "ended": "2001-02-27",
+      "name": "KLEHN, Norbert",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2001-02-27",
+      "ended": "2003-02-11",
+      "name": "KLEHN, Norbert",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": "1999/03/01 1st election"
+    },
+    {
+      "elected": "2003-02-11",
+      "ended": "2004-06-10",
+      "name": "KLEHN, Norbert",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-06-10",
+      "ended": "2005-03-11",
+      "name": "HUSLENDE, Ragnar",
+      "op": "ETSI",
+      "organization": "Ericsson LM",
+      "position": "Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2000-01-21",
+      "ended": "2001-02-27",
+      "name": "HEATON, Graham",
+      "op": "ETSI",
+      "organization": "Brand Communications Ltd",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2000-01-21",
+      "ended": "2001-02-27",
+      "name": "BRAUN, Achim",
+      "op": "ETSI",
+      "organization": "Alcatel-Lucent Deutschland AG",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2003-05-20",
+      "ended": "2005-03-11",
+      "name": "RÄSÄNEN, John",
+      "op": "ETSI",
+      "organization": "Nokia Corporation",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-05-12",
+      "ended": "2005-03-11",
+      "name": "BELLING, Thomas",
+      "op": "ETSI",
+      "organization": "Nokia Networks",
+      "position": "Vice Chair",
+      "remarks": ""
+    },
+    {
+      "elected": "1998-12-07",
+      "ended": "1999-03-01",
+      "name": "MEREDITH, John M",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "1999-08-01",
+      "ended": "2004-10-27",
+      "name": "BOSWARTHICK, David",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    },
+    {
+      "elected": "2004-10-27",
+      "ended": "2005-03-11",
+      "name": "HAN, Seung Don",
+      "op": "-",
+      "organization": "(3GPP Support)",
+      "position": "Secretary",
+      "remarks": ""
+    }
+  ],
+  "page": "https://www.3gpp.org/dynareport?code=TSG-WG--N3--officialsHistory.htm"
+}
