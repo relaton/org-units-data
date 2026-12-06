@@ -1,0 +1,151 @@
+---
+id: https://relaton.org/units/bsi/gel-9
+sdo:
+  ref: https://www.bsigroup.com
+  name: BSI
+kind:
+  scheme: bsi
+  concept: Technical committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: bsi-committee-reference
+  notation: GEL/9
+  canonical: true
+- scheme: bsi-portal-id
+  notation: '50001569'
+names:
+- language: en
+  text: Railway Electrotechnical Applications
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:34:46Z'
+  source:
+    feed: bsi-standardsdevelopment-committee-page
+    page: https://standardsdevelopment.bsigroup.com/committees/50001569
+    at: '2026-12-06T07:34:46Z'
+    sha256: 204eb93a9c9f2e4eb07c025f6eed401ea927e383d0d485f795c3470f76f216fd
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/bsi/spsc
+members:
+- member:
+    name: A S L E F - Associated Society of Locomotive Engineers and Fireman
+  role: member
+- member:
+    name: Alstom Group
+  role: member
+- member:
+    name: Atkins Global
+  role: member
+- member:
+    name: British Cables Association
+  role: member
+- member:
+    name: EnerSys Limited
+  role: member
+- member:
+    name: Enotrac
+  role: member
+- member:
+    name: Fluke Networks
+  role: member
+- member:
+    name: Hitachi Rail Europe
+  role: member
+- member:
+    name: Jacobs
+  role: member
+- member:
+    name: Light Rail Safety Standards Board
+  role: member
+- member:
+    name: London Underground Ltd
+  role: member
+- member:
+    name: Megger Ltd
+  role: member
+- member:
+    name: Mott MacDonald
+  role: member
+- member:
+    name: Network Rail
+  role: member
+- member:
+    name: R I A - Railway Industry Association
+  role: member
+- member:
+    name: R S S B - Rail Safety and Standards Board
+  role: member
+- member:
+    name: RazorSecure
+  role: member
+- member:
+    name: Siemens
+  role: member
+- member:
+    name: T F L - Transport for London
+  role: member
+- member:
+    name: 'TC9X WG10: EN 50500'
+  role: member
+- member:
+    name: Thales UK
+  role: member
+- member:
+    name: WSP
+  role: member
+posts:
+- role: manager
+- role: chair
+liaisons:
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/9/-/3
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/9/1
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/9/2
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/9/3
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/603
+  type: committee
+- target:
+    scheme: cen-reference
+    notation: CENELEC/TC 9X/WG 26
+  type: committee
+- target:
+    scheme: cen-reference
+    notation: CLC/TC 9X/WG 31
+  type: committee
+- target:
+    scheme: cen-reference
+    notation: CENELEC/TC 9X
+  type: mirror-of
+- target:
+    scheme: iec-reference
+    notation: IEC/TC 9
+  type: mirror-of
+scope:
+- language: en
+  text: Under the direction of the Standards Policy and Strategy Committee, is responsible
+    for the UK input into CENELEC/TC 9X and IEC/TC 9, for standards relating to railway
+    electrotechnical applications.
+sources:
+- feed: bsi-standardsdevelopment-committee-page
+  page: https://standardsdevelopment.bsigroup.com/committees/50001569
+  at: '2026-12-06T07:34:46Z'
+  sha256: 204eb93a9c9f2e4eb07c025f6eed401ea927e383d0d485f795c3470f76f216fd
+- feed: org-units-research bsi.md
+  at: '2026-12-05'

@@ -1,0 +1,88 @@
+---
+id: https://relaton.org/units/bsi/gel-9-2
+sdo:
+  ref: https://www.bsigroup.com
+  name: BSI
+kind:
+  scheme: bsi
+  concept: Subcommittee / lower tier
+  shared: subcommittee
+  duration: standing
+identifiers:
+- scheme: bsi-committee-reference
+  notation: GEL/9/2
+  canonical: true
+- scheme: bsi-portal-id
+  notation: '50002309'
+names:
+- language: en
+  text: Railway Electrotechnical Applications - Rolling stock
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:34:58Z'
+  source:
+    feed: bsi-standardsdevelopment-committee-page
+    page: https://standardsdevelopment.bsigroup.com/committees/50002309
+    at: '2026-12-06T07:34:58Z'
+    sha256: f61dbce6442485564434979bff44930dcdf612c061d9af83a9d4784c18e50130
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/bsi/gel-9
+members:
+- member:
+    name: Aegis Engineering Systems Ltd
+  role: member
+- member:
+    name: British Cables Association
+  role: member
+- member:
+    name: M & I Materials
+  role: member
+- member:
+    name: Morgan Advanced Materials plc
+  role: member
+- member:
+    name: Office of Road and Rail
+  role: member
+- member:
+    name: R I A - Railway Industry Association
+  role: member
+- member:
+    name: R S S B - Rail Safety and Standards Board
+  role: member
+- member:
+    name: Wabtec Rail
+  role: member
+- member:
+    name: WSP
+  role: member
+posts:
+- role: manager
+- role: chair
+liaisons:
+- target:
+    scheme: iec-reference
+    notation: IEC/TC 9/AHG 17
+  type: committee
+- target:
+    scheme: cen-reference
+    notation: CLC/SC 9XB
+  type: mirror-of
+- target:
+    scheme: iec-reference
+    notation: IEC/TC 9
+  type: mirror-of
+scope:
+- language: en
+  text: Under the direction of GEL/9, is responsible for the UK input to CLC/SC 9XB
+    and IEC/TC 9 for standards relating to all electromechanical equipment used on
+    rolling stock, excluding electronic control and power electronics.
+sources:
+- feed: bsi-standardsdevelopment-committee-page
+  page: https://standardsdevelopment.bsigroup.com/committees/50002309
+  at: '2026-12-06T07:34:58Z'
+  sha256: f61dbce6442485564434979bff44930dcdf612c061d9af83a9d4784c18e50130
+- feed: org-units-research bsi.md
+  at: '2026-12-05'

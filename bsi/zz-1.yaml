@@ -1,0 +1,41 @@
+---
+id: https://relaton.org/units/bsi/zz-1
+sdo:
+  ref: https://www.bsigroup.com
+  name: BSI
+kind:
+  scheme: bsi
+  concept: Generic committee reference
+  shared: committee
+  duration: standing
+identifiers:
+- scheme: bsi-committee-reference
+  notation: ZZ/1
+  canonical: true
+- scheme: bsi-portal-id
+  notation: '50079215'
+names:
+- language: en
+  text: Generic committee reference used for BSI Standards Solutions projects
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:35:04Z'
+  source:
+    feed: bsi-standardsdevelopment-committee-page
+    page: https://standardsdevelopment.bsigroup.com/committees/50079215
+    at: '2026-12-06T07:35:04Z'
+    sha256: 46bff7ba75b652148232da3af258000def2e3dbb797d7d6d04fa28953d765281
+  certainty: inferred
+posts:
+- role: manager
+scope:
+- language: en
+  text: Generic committee reference used for BSI Standards Solutions projects
+sources:
+- feed: bsi-standardsdevelopment-committee-page
+  page: https://standardsdevelopment.bsigroup.com/committees/50079215
+  at: '2026-12-06T07:35:04Z'
+  sha256: 46bff7ba75b652148232da3af258000def2e3dbb797d7d6d04fa28953d765281
+- feed: org-units-research bsi.md
+  at: '2026-12-05'

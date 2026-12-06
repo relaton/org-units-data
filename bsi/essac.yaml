@@ -1,0 +1,36 @@
+---
+id: https://relaton.org/units/bsi/essac
+sdo:
+  ref: https://www.bsigroup.com
+  name: BSI
+kind:
+  scheme: bsi
+  concept: Sector policy and strategy committee
+  shared: steering-committee
+  duration: standing
+names:
+- language: en
+  text: Electrotechnical Standardization Strategic Advisory Council
+abbreviations:
+- language: en
+  text: ESSAC
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:34:41Z'
+  source:
+    feed: bsi-standardsdevelopment-committee-page
+    page: https://standardsdevelopment.bsigroup.com/committees/50001580
+    at: '2026-12-06T07:34:41Z'
+    sha256: 0f53a2108aa8ed0a660a496f5a127b14b4d0ce816a3c2246e26e81cfea3f01c3
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/bsi/spsc
+sources:
+- feed: bsi-standardsdevelopment-committee-page
+  page: https://standardsdevelopment.bsigroup.com/committees/50001580
+  at: '2026-12-06T07:34:41Z'
+  sha256: 0f53a2108aa8ed0a660a496f5a127b14b4d0ce816a3c2246e26e81cfea3f01c3
+- feed: org-units-research bsi.md
+  at: '2026-12-05'
