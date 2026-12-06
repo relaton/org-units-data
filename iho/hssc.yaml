@@ -51,5 +51,5 @@ sources:
   at: '2026-12-06T07:32:38Z'
   sha256: ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042
 - feed: org-units-research iho.md
-  page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+  page: "https://github.com/relaton/relaton-iho/blob/main/lib/relaton_iho/eg.yml"
   at: '2026-12-05'

@@ -19,7 +19,7 @@ status:
 - status: active
   source:
     feed: org-units-research iho.md
-    page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+    page: "https://github.com/relaton/relaton-iho/blob/main/lib/relaton_iho/eg.yml"
     at: '2026-12-05'
   certainty: inferred
 parents:
@@ -27,5 +27,5 @@ parents:
     ref: https://relaton.org/units/iho/gebco
 sources:
 - feed: org-units-research iho.md
-  page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+  page: "https://github.com/relaton/relaton-iho/blob/main/lib/relaton_iho/eg.yml"
   at: '2026-12-05'
