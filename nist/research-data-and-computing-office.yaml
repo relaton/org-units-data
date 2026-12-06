@@ -1,0 +1,39 @@
+---
+id: https://relaton.org/units/nist/research-data-and-computing-office
+sdo:
+  ref: https://www.nist.gov
+  name: NIST
+kind:
+  scheme: nist
+  concept: Office
+  shared: office
+  duration: standing
+identifiers:
+- scheme: nist-path
+  notation: adlp/research-data-and-computing-office
+- scheme: nist-unit-name
+  notation: Research Data and Computing Office
+names:
+- language: en
+  text: Research Data and Computing Office
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:38:37Z'
+  source:
+    feed: nist-organization-structure
+    page: https://www.nist.gov/director/nist-organization-structure
+    at: '2026-12-06T07:38:37Z'
+    sha256: 27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/nist/laboratory-programs
+posts:
+- holder:
+    name: Gretchen Greene
+sources:
+- feed: nist-organization-structure
+  page: https://www.nist.gov/director/nist-organization-structure
+  at: '2026-12-06T07:38:37Z'
+  sha256: 27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63

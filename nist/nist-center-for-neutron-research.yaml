@@ -1,0 +1,39 @@
+---
+id: https://relaton.org/units/nist/nist-center-for-neutron-research
+sdo:
+  ref: https://www.nist.gov
+  name: NIST
+kind:
+  scheme: nist
+  concept: Laboratory
+  shared: laboratory
+  duration: standing
+identifiers:
+- scheme: nist-path
+  notation: ncnr
+- scheme: nist-unit-name
+  notation: NIST Center for Neutron Research
+names:
+- language: en
+  text: NIST Center for Neutron Research
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:38:37Z'
+  source:
+    feed: nist-organization-structure
+    page: https://www.nist.gov/director/nist-organization-structure
+    at: '2026-12-06T07:38:37Z'
+    sha256: 27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/nist/laboratory-programs
+posts:
+- holder:
+    name: James M. Adams
+sources:
+- feed: nist-organization-structure
+  page: https://www.nist.gov/director/nist-organization-structure
+  at: '2026-12-06T07:38:37Z'
+  sha256: 27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63

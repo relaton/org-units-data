@@ -1,0 +1,39 @@
+---
+id: https://relaton.org/units/nist/office-of-acquisition-and-agreements-management
+sdo:
+  ref: https://www.nist.gov
+  name: NIST
+kind:
+  scheme: nist
+  concept: Office
+  shared: office
+  duration: standing
+identifiers:
+- scheme: nist-path
+  notation: oaam
+- scheme: nist-unit-name
+  notation: Office of Acquisition and Agreements Management
+names:
+- language: en
+  text: Office of Acquisition and Agreements Management
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:38:37Z'
+  source:
+    feed: nist-organization-structure
+    page: https://www.nist.gov/director/nist-organization-structure
+    at: '2026-12-06T07:38:37Z'
+    sha256: 27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/nist/management-resources
+posts:
+- holder:
+    name: Alex Folk
+sources:
+- feed: nist-organization-structure
+  page: https://www.nist.gov/director/nist-organization-structure
+  at: '2026-12-06T07:38:37Z'
+  sha256: 27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63

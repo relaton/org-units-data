@@ -1,0 +1,73 @@
+---
+id: https://relaton.org/units/nist/information-technology-laboratory
+sdo:
+  ref: https://www.nist.gov
+  name: NIST
+kind:
+  scheme: nist
+  concept: Laboratory
+  shared: laboratory
+  duration: standing
+identifiers:
+- scheme: nist-path
+  notation: itl
+- scheme: nist-unit-name
+  notation: Information Technology Laboratory
+names:
+- language: en
+  text: Information Technology Laboratory
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:38:37Z'
+  source:
+    feed: nist-organization-structure
+    page: https://www.nist.gov/director/nist-organization-structure
+    at: '2026-12-06T07:38:37Z'
+    sha256: 27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/nist/laboratory-programs
+posts:
+- role: director
+  holder:
+    name: Kevin Stine
+- role: director
+  holder:
+    name: James St. Pierre
+- role: manager
+  holder:
+    name: Kari Reidy
+- role: assistant-director
+  holder:
+    name: Amanda Koepke (Acting)
+- role: advisor
+  holder:
+    name: Kamie Roberts (Acting)
+- role: executive-officer
+  holder:
+    name: Kamie Roberts (Acting)
+- role: advisor
+  holder:
+    name: Ram Sriram
+scope:
+- language: en
+  text: ITL's mission is to cultivate trust in information technology and metrology
+    and to serve as a trusted source of rigorous, independent, and unbiased research
+    and data.
+sources:
+- feed: nist-organization-structure
+  page: https://www.nist.gov/director/nist-organization-structure
+  at: '2026-12-06T07:38:37Z'
+  sha256: 27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63
+- feed: nist-itl
+  page: https://www.nist.gov/itl
+  at: '2026-12-06T07:38:38Z'
+  sha256: 6243c85fe1246e5db726ee0448054c11250b1f487b8bcf34920ffe6c670fb8ad
+- feed: nist-itl-leadership
+  page: https://www.nist.gov/itl/about-itl/itl-leadership
+  at: '2026-12-06T07:38:39Z'
+  sha256: abd7e0d515124f39ea8a917272d69c84001ee04db0f2f65f224b4cdadb3f0478
+- feed: org-units-research nist.md
+  at: '2026-12-05'

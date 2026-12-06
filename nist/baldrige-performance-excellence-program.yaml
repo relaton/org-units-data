@@ -1,0 +1,40 @@
+---
+id: https://relaton.org/units/nist/baldrige-performance-excellence-program
+sdo:
+  ref: https://www.nist.gov
+  name: NIST
+kind:
+  scheme: nist
+  concept: Program
+  shared: program
+identifiers:
+- scheme: nist-path
+  notation: baldrige
+- scheme: nist-unit-name
+  notation: Baldrige Performance Excellence Program
+names:
+- language: en
+  text: Baldrige Performance Excellence Program
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:38:37Z'
+  source:
+    feed: nist-organization-structure
+    page: https://www.nist.gov/director/nist-organization-structure
+    at: '2026-12-06T07:38:37Z'
+    sha256: 27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/nist/innovation-industry-services
+posts:
+- holder:
+    name: Robert Fangmeyer
+sources:
+- feed: nist-organization-structure
+  page: https://www.nist.gov/director/nist-organization-structure
+  at: '2026-12-06T07:38:37Z'
+  sha256: 27596d206cd54ce095dcd2d2f18010798838b76b75abf3572cc06c7ad0e3cb63
+- feed: org-units-research nist.md
+  at: '2026-12-05'
