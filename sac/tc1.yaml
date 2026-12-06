@@ -1,0 +1,47 @@
+---
+id: https://relaton.org/units/sac/tc1
+sdo:
+  ref: https://www.sac.gov.cn
+  name: SAC
+  abbreviation: SAC
+kind:
+  scheme: gb
+  concept: 全国专业标准化技术委员会
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: sac-reference
+  notation: TC1
+  canonical: true
+  path:
+  - TC1
+names:
+- language: zh
+  script: Hans
+  text: 电压电流等级和频率
+status:
+- status: active
+  valid:
+    from: '2026-12-05'
+  source:
+    feed: org-units-research gb.md
+    page: https://std.samr.gov.cn/org
+    at: '2026-12-05'
+  certainty: inferred
+parents:
+- organization:
+    ref: https://relaton.org/orgs/sac
+    name: 国家标准化管理委员会
+    abbreviation: SAC
+charter:
+  document:
+    ref: https://www.moj.gov.cn/pub/sfbgw/flfggz/flfggzbmgz/201711/t20171129_146068.html
+    identifier: 全国专业标准化技术委员会管理办法
+sources:
+- feed: org-units-research gb.md
+  page: https://std.samr.gov.cn/org
+  at: '2026-12-05'
+- feed: sac-measures
+  page: https://www.moj.gov.cn/pub/sfbgw/flfggz/flfggzbmgz/201711/t20171129_146068.html
+  at: '2026-12-06T07:52:08Z'
+  sha256: e30b6cfcf037c4c5b409a41770f8f54e8a3ce1aca564d539f25555847d76cbe3
