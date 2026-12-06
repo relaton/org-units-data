@@ -1,0 +1,54 @@
+---
+id: https://relaton.org/units/calconnect/tc-ischedule
+sdo:
+  ref: https://www.calconnect.org
+  name: CalConnect
+kind:
+  scheme: calconnect
+  concept: Technical Committee
+  shared: technical-committee
+  duration: time-bound
+identifiers:
+- scheme: calconnect
+  notation: TC-ISCHEDULE
+  canonical: true
+abbreviations:
+- language: en
+  text: TC-ISCHEDULE
+status:
+- status: concluded
+  valid:
+    from: '2017'
+  source:
+    feed: calconnect-closed-tcs-page
+    page: https://www.calconnect.org/about/technical-committees/closed-tcs/
+    at: '2026-12-06T07:53:52Z'
+    sha256: 2c901cab12afc5c59732970148e5b3f0a8748e0cfaf30f483af9795898b86bff
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/calconnect/tcc
+scope:
+- language: en
+  text: TC-ISCHEDULE was established to develop a proposal for the Internet Scheduling
+    Protocol (iSchedule) which specified a binding from the iCalendar Transport-Independent
+    Interoperability Protocol (iTIP) to the HyperText Transfer Protocol (HTTP). The
+    specification was developed and successfully demonstrated multiple times at CalConnect
+    events, however difficulties arose with identification and authorization issues
+    between servers not in well-defined federated or enterprise environments. The
+    basic iSchedule protocol has been implemented by several organizations. In 2017
+    TC-ISCHEDULE was closed and responsibility for the iSchedule specification was
+    transferred to TC-CALENDAR for progression.
+events:
+- type: replacement
+  date: '2017'
+  successors:
+  - ref: https://relaton.org/units/calconnect/tc-calendar
+  certainty: stated
+sources:
+- feed: calconnect-closed-tcs-page
+  page: https://www.calconnect.org/about/technical-committees/closed-tcs/
+  at: '2026-12-06T07:53:52Z'
+  sha256: 2c901cab12afc5c59732970148e5b3f0a8748e0cfaf30f483af9795898b86bff
+- feed: org-units-research calconnect.md
+  at: '2026-12-05'

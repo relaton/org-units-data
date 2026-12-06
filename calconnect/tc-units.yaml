@@ -1,0 +1,56 @@
+---
+id: https://relaton.org/units/calconnect/tc-units
+sdo:
+  ref: https://www.calconnect.org
+  name: CalConnect
+kind:
+  scheme: calconnect
+  concept: Technical Committee
+  shared: technical-committee
+  duration: time-bound
+identifiers:
+- scheme: calconnect
+  notation: TC-UNITS
+  canonical: true
+names:
+- language: en
+  text: Contact information standards
+abbreviations:
+- language: en
+  text: TC-UNITS
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:53:51Z'
+  source:
+    feed: calconnect-technical-committees-page
+    page: https://www.calconnect.org/about/technical-committees/
+    at: '2026-12-06T07:53:51Z'
+    sha256: 436fef847e299250b3b7f1919a22a8a265bf6688bcf11f5555ee947325cb1fed
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/calconnect/tcc
+charter:
+  document:
+    ref: https://www.calconnect.org/about/technical-committees/tc-units/
+    identifier: TC-UNITS Charter
+scope:
+- language: en
+  text: Establish international standards for representation and encoding of units,
+    quantities, and dimensions, and the mechanisms for encoding and interpretation
+    of formulas that utilize units.
+events:
+- type: charter
+  decidedBy:
+    ref: https://relaton.org/units/calconnect/tcc
+    name: Technical Coordination Committee
+    abbreviation: TCC
+  certainty: stated
+sources:
+- feed: calconnect-technical-committees-page
+  page: https://www.calconnect.org/about/technical-committees/
+  at: '2026-12-06T07:53:51Z'
+  sha256: 436fef847e299250b3b7f1919a22a8a265bf6688bcf11f5555ee947325cb1fed
+- feed: org-units-research calconnect.md
+  at: '2026-12-05'

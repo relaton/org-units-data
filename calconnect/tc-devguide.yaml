@@ -1,0 +1,55 @@
+---
+id: https://relaton.org/units/calconnect/tc-devguide
+sdo:
+  ref: https://www.calconnect.org
+  name: CalConnect
+kind:
+  scheme: calconnect
+  concept: Technical Committee
+  shared: technical-committee
+  duration: time-bound
+identifiers:
+- scheme: calconnect
+  notation: TC-DEVGUIDE
+  canonical: true
+names:
+- language: en
+  text: Developer guides
+abbreviations:
+- language: en
+  text: TC-DEVGUIDE
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:53:51Z'
+  source:
+    feed: calconnect-technical-committees-page
+    page: https://www.calconnect.org/about/technical-committees/
+    at: '2026-12-06T07:53:51Z'
+    sha256: 436fef847e299250b3b7f1919a22a8a265bf6688bcf11f5555ee947325cb1fed
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/calconnect/tcc
+charter:
+  document:
+    ref: https://www.calconnect.org/about/technical-committees/tc-devguide/
+    identifier: TC-DEVGUIDE Charter
+scope:
+- language: en
+  text: Develop "cookbook" and supporting materials on how to use iCalendar and potentially
+    other APIs such as CalDAV.
+events:
+- type: charter
+  decidedBy:
+    ref: https://relaton.org/units/calconnect/tcc
+    name: Technical Coordination Committee
+    abbreviation: TCC
+  certainty: stated
+sources:
+- feed: calconnect-technical-committees-page
+  page: https://www.calconnect.org/about/technical-committees/
+  at: '2026-12-06T07:53:51Z'
+  sha256: 436fef847e299250b3b7f1919a22a8a265bf6688bcf11f5555ee947325cb1fed
+- feed: org-units-research calconnect.md
+  at: '2026-12-05'

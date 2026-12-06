@@ -1,0 +1,51 @@
+---
+id: https://relaton.org/units/calconnect/tc-usecase
+sdo:
+  ref: https://www.calconnect.org
+  name: CalConnect
+kind:
+  scheme: calconnect
+  concept: Technical Committee
+  shared: technical-committee
+  duration: time-bound
+identifiers:
+- scheme: calconnect
+  notation: TC-USECASE
+  canonical: true
+abbreviations:
+- language: en
+  text: TC-USECASE
+status:
+- status: concluded
+  valid:
+    from: '2013'
+  source:
+    feed: calconnect-closed-tcs-page
+    page: https://www.calconnect.org/about/technical-committees/closed-tcs/
+    at: '2026-12-06T07:53:52Z'
+    sha256: 2c901cab12afc5c59732970148e5b3f0a8748e0cfaf30f483af9795898b86bff
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/calconnect/tcc
+scope:
+- language: en
+  text: TC-USECASE was chartered to develop use cases and recommendations for areas
+    of calendaring on behalf of Technical Committees, in particular from the perspective
+    of the user community. In particular its early work focused on the concept of
+    a "Minimum Interoperable Subset" - the minimum set of functionality which must
+    interoperate between two separate implementations to allow an organization deploying
+    both implementations to successfully function. TC-USECASE also developed and published
+    the first version of the Calendaring and Scheduling Glossary of Terms. TC-USECASE
+    was closed in 2013 and its mandate assigned to the CalConnect Steering Committee.
+events:
+- type: conclusion
+  date: '2013'
+  certainty: stated
+sources:
+- feed: calconnect-closed-tcs-page
+  page: https://www.calconnect.org/about/technical-committees/closed-tcs/
+  at: '2026-12-06T07:53:52Z'
+  sha256: 2c901cab12afc5c59732970148e5b3f0a8748e0cfaf30f483af9795898b86bff
+- feed: org-units-research calconnect.md
+  at: '2026-12-05'

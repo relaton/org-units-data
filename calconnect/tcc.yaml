@@ -1,0 +1,119 @@
+---
+id: https://relaton.org/units/calconnect/tcc
+sdo:
+  ref: https://www.calconnect.org
+  name: CalConnect
+kind:
+  scheme: calconnect
+  concept: Technical Coordination Committee
+  shared: coordination-committee
+  duration: standing
+identifiers:
+- scheme: calconnect
+  notation: TCC
+  canonical: true
+names:
+- language: en
+  text: Technical Coordination Committee
+abbreviations:
+- language: en
+  text: TCC
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:53:51Z'
+  source:
+    feed: calconnect-structure-page
+    page: https://www.calconnect.org/about/structure/
+    at: '2026-12-06T07:53:51Z'
+    sha256: 194909a3f062406042c99a38801bc60a1df04dde8fc102861ef5be3e97ef418b
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/calconnect/board-of-directors
+posts:
+- role: chair
+  holder:
+    name: Ken Murchison
+liaisons:
+- target:
+    scheme: iso-reference
+    notation: ISO/PC 317
+  type: iso-a
+- target:
+    scheme: iso-reference
+    notation: ISO/TC 37
+  type: iso-a
+- target:
+    scheme: iso-reference
+    notation: ISO/TC 37/SC 4
+  type: iso-a
+- target:
+    scheme: iso-reference
+    notation: ISO/TC 37/SC 5
+  type: iso-a
+- target:
+    scheme: iso-reference
+    notation: ISO/TC 46
+  type: iso-a
+- target:
+    scheme: iso-reference
+    notation: ISO/TC 46/SC 4
+  type: iso-a
+- target:
+    scheme: iso-reference
+    notation: ISO/TC 46/SC 9
+  type: iso-a
+- target:
+    scheme: iso-reference
+    notation: ISO/TC 154
+  type: iso-a
+- target:
+    scheme: iso-reference
+    notation: ISO/TC 211
+  type: iso-a
+- target:
+    scheme: iso-reference
+    notation: ISO/IEC JTC 1/SC 27
+  type: iso-a
+- target:
+    scheme: acronym
+    notation: CALEXT
+  type: ietf-liaison
+- target:
+    scheme: acronym
+    notation: TZDIST-bis
+  type: ietf-liaison
+- target:
+    scheme: itu-t
+    notation: ITU-T
+  type: organizational-liaison
+scope:
+- language: en
+  text: The TCC consists of the Chairs of the active Technical Committees and Provisional
+    Committees, and functions as an ongoing status and coordination group for the
+    Technical Committees under the guidance of the Board of Directors or its representative.
+contacts:
+- type: mailing-list
+  value: tcc-l
+events:
+- type: renaming
+  predecessors:
+  - scheme: calconnect
+    notation: TC-CHAIRS
+  certainty: stated
+sources:
+- feed: calconnect-structure-page
+  page: https://www.calconnect.org/about/structure/
+  at: '2026-12-06T07:53:51Z'
+  sha256: 194909a3f062406042c99a38801bc60a1df04dde8fc102861ef5be3e97ef418b
+- feed: calconnect-tcc-page
+  page: https://www.calconnect.org/about/technical-committees/tcc/
+  at: '2026-12-06T07:53:53Z'
+  sha256: 89a60246df1b846658bc6e2ceaa9c120f03bd0526fe2b9b0429f763e3f488102
+- feed: calconnect-liaisons-page
+  page: https://www.calconnect.org/about/liaisons-and-relationships/
+  at: '2026-12-06T07:53:52Z'
+  sha256: b6620b7a9fb3a5f56c00a636785ccba0695ebb42f970ed857cebf30c67bee9e5
+- feed: org-units-research calconnect.md
+  at: '2026-12-05'
