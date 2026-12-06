@@ -1,0 +1,37 @@
+---
+id: https://relaton.org/units/bipm/jcrb
+sdo:
+  ref: https://www.bipm.org
+  name: BIPM
+kind:
+  scheme: bipm
+  concept: Joint Committee
+  shared: joint-committee
+  duration: standing
+identifiers:
+- scheme: bipm-abbreviation
+  notation: JCRB
+- scheme: bipm-url
+  notation: https://www.bipm.org/en/committees/jc/jcrb
+  canonical: true
+names:
+- language: en
+  text: Joint Committee of the Regional Metrology Organizations and the BIPM
+abbreviations:
+- language: en
+  text: JCRB
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:40:16Z'
+  source:
+    feed: bipm-jc
+    page: https://www.bipm.org/en/committees/jc
+    at: '2026-12-06T07:40:16Z'
+    sha256: 9790056aa21db33601f29d370d142a62cb6bf5a6b5a43a226d865e8efae5eab1
+  certainty: inferred
+sources:
+- feed: bipm-jc
+  page: https://www.bipm.org/en/committees/jc
+  at: '2026-12-06T07:40:16Z'
+  sha256: 9790056aa21db33601f29d370d142a62cb6bf5a6b5a43a226d865e8efae5eab1

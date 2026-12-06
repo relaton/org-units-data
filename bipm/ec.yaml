@@ -1,0 +1,37 @@
+---
+id: https://relaton.org/units/bipm/ec
+sdo:
+  ref: https://www.bipm.org
+  name: BIPM
+kind:
+  scheme: bipm
+  concept: Election Commission
+  shared: committee
+  duration: standing
+identifiers:
+- scheme: bipm-abbreviation
+  notation: EC
+names:
+- language: en
+  text: Election Commission
+abbreviations:
+- language: en
+  text: EC
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:40:12Z'
+  source:
+    feed: bipm-cgpm
+    page: https://www.bipm.org/en/committees/cg/cgpm
+    at: '2026-12-06T07:40:12Z'
+    sha256: fba428fca879c16a9020b1fb35b6a1c983f2ec3a890060703a39ce4485fb94a3
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/bipm/cgpm
+sources:
+- feed: bipm-cgpm
+  page: https://www.bipm.org/en/committees/cg/cgpm
+  at: '2026-12-06T07:40:12Z'
+  sha256: fba428fca879c16a9020b1fb35b6a1c983f2ec3a890060703a39ce4485fb94a3

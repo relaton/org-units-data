@@ -1,0 +1,52 @@
+---
+id: https://relaton.org/units/bipm/cipm
+sdo:
+  ref: https://www.bipm.org
+  name: BIPM
+kind:
+  scheme: bipm
+  concept: Comité international des poids et mesures
+  shared: executive-council
+  duration: standing
+identifiers:
+- scheme: bipm-abbreviation
+  notation: CIPM
+- scheme: bipm-url
+  notation: https://www.bipm.org/en/committees/ci/cipm
+  canonical: true
+names:
+- language: en
+  text: International Committee for Weights and Measures
+- language: fr
+  text: Comité international des poids et mesures
+abbreviations:
+- language: en
+  text: CIPM
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:40:07Z'
+  source:
+    feed: bipm-cipm
+    page: https://www.bipm.org/en/committees/ci/cipm
+    at: '2026-12-06T07:40:07Z'
+    sha256: f442c9d9df853eaf6fb9548ad5623570ff3043119b24fb329f9ce1da3376c4bc
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/bipm/cgpm
+posts:
+- role: president
+  holder:
+    name: Dr P. Richard
+- role: secretary
+  holder:
+    name: Mr H.A. Frøystein
+sources:
+- feed: bipm-cipm
+  page: https://www.bipm.org/en/committees/ci/cipm
+  at: '2026-12-06T07:40:07Z'
+  sha256: f442c9d9df853eaf6fb9548ad5623570ff3043119b24fb329f9ce1da3376c4bc
+- feed: org-units-research bipm.md
+  page: https://www.bipm.org/en/committees/ci/cipm
+  at: '2026-12-05'

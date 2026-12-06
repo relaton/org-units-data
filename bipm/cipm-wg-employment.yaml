@@ -1,0 +1,37 @@
+---
+id: https://relaton.org/units/bipm/cipm-wg-employment
+sdo:
+  ref: https://www.bipm.org
+  name: BIPM
+kind:
+  scheme: bipm
+  concept: CIPM ad hoc Working Group
+  shared: working-group
+  duration: time-bound
+identifiers:
+- scheme: bipm-abbreviation
+  notation: CIPM-WG-EMPLOYMENT
+names:
+- language: en
+  text: CIPM ad hoc Working Group on Conditions of Employment
+abbreviations:
+- language: en
+  text: CIPM-WG-EMPLOYMENT
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:40:07Z'
+  source:
+    feed: bipm-cipm
+    page: https://www.bipm.org/en/committees/ci/cipm
+    at: '2026-12-06T07:40:07Z'
+    sha256: f442c9d9df853eaf6fb9548ad5623570ff3043119b24fb329f9ce1da3376c4bc
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/bipm/cipm
+sources:
+- feed: bipm-cipm
+  page: https://www.bipm.org/en/committees/ci/cipm
+  at: '2026-12-06T07:40:07Z'
+  sha256: f442c9d9df853eaf6fb9548ad5623570ff3043119b24fb329f9ce1da3376c4bc

@@ -1,0 +1,44 @@
+---
+id: https://relaton.org/units/bipm/ccri
+sdo:
+  ref: https://www.bipm.org
+  name: BIPM
+kind:
+  scheme: bipm
+  concept: Consultative Committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: bipm-abbreviation
+  notation: CCRI
+- scheme: bipm-url
+  notation: https://www.bipm.org/en/committees/cc/ccri
+  canonical: true
+names:
+- language: en
+  text: Consultative Committee for Ionizing Radiation
+abbreviations:
+- language: en
+  text: CCRI
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:40:00Z'
+  source:
+    feed: bipm-cc-index
+    page: https://www.bipm.org/en/committees/cc
+    at: '2026-12-06T07:40:00Z'
+    sha256: 0244303dfaf4a9e2f9a31d39aa2593c7d0b2dafb6375353d4ed24b0691b803d9
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/bipm/cipm
+charter:
+  document:
+    ref: https://www.bipm.org/documents/20126/258863167/CIPM-D-01.pdf/b1a4abb0-8d65-78fd-7e27-76aeb3c7d525
+    identifier: CIPM-D-01
+sources:
+- feed: bipm-cc-index
+  page: https://www.bipm.org/en/committees/cc
+  at: '2026-12-06T07:40:00Z'
+  sha256: 0244303dfaf4a9e2f9a31d39aa2593c7d0b2dafb6375353d4ed24b0691b803d9
