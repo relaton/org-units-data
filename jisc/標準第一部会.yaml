@@ -46,5 +46,5 @@ sources:
   page: https://www.meti.go.jp/policy/economy/hyojun-kijun/maintenance/document.html
   at: '2026-12-05'
 - feed: org-units-research jis.md
-  page: "/Users/mulgogi/src/mn/mn-samples-jis/sources/*.adoc"
+  page: "https://github.com/metanorma/mn-samples-jis/tree/main/sources"
   at: '2026-12-05'
