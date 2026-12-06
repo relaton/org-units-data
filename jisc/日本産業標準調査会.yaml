@@ -1,0 +1,66 @@
+---
+id: https://relaton.org/units/jisc/日本産業標準調査会
+sdo:
+  ref: https://www.jisc.go.jp
+  name: JISC
+  abbreviation: JISC
+kind:
+  scheme: jis
+  concept: 調査会
+  shared: council
+  duration: standing
+identifiers:
+- scheme: jis-unit-name
+  notation: 日本産業標準調査会
+names:
+- language: ja
+  script: Jpan
+  text: 日本産業標準調査会
+- language: ja
+  script: Jpan
+  text: 日本工業標準調査会
+- language: en
+  text: Japanese Industrial Standards Committee
+abbreviations:
+- language: en
+  text: JISC
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:50:04Z'
+  source:
+    feed: jisc-meti-documents
+    page: https://www.meti.go.jp/policy/economy/hyojun-kijun/maintenance/document.html
+    at: '2026-12-06T07:50:04Z'
+    sha256: 3ef9c74171f7408eddf2e7e7f1ffe4282d5466fd5e254225c307f99e5a9e862b
+  certainty: inferred
+parents:
+- organization:
+    name: 経済産業省
+    abbreviation: METI
+charter:
+  document:
+    ref: https://laws.e-gov.go.jp/api/1/lawdata/413M60000400002
+    identifier: 日本産業標準調査会規則
+scope:
+- language: ja
+  text: 調査会は、この法律によりその権限に属させられた事項を調査審議するほか、産業標準化及び国際標準化の促進に関し、関係各大臣の諮問に応じて答申し、又は関係各大臣に対し建議することができる。
+events:
+- type: renaming
+  certainty: stated
+sources:
+- feed: jisc-meti-documents
+  page: https://www.meti.go.jp/policy/economy/hyojun-kijun/maintenance/document.html
+  at: '2026-12-06T07:50:04Z'
+  sha256: 3ef9c74171f7408eddf2e7e7f1ffe4282d5466fd5e254225c307f99e5a9e862b
+- feed: jisc-industrial-standardization-act
+  page: https://laws.e-gov.go.jp/api/1/lawdata/324AC0000000185
+  at: '2026-12-06T07:49:58Z'
+  sha256: 600328eef995da6959d635ec5b8edb65899b93431d7fb025dc55ceb64712ef10
+- feed: jisc-rules
+  page: https://laws.e-gov.go.jp/api/1/lawdata/413M60000400002
+  at: '2026-12-06T07:50:01Z'
+  sha256: 3d1397874a2c868b168cbff1358a8cd663135bb1497e4e0a8c923a6095e72074
+- feed: org-units-research jis.md
+  page: https://www.meti.go.jp/policy/economy/hyojun-kijun/maintenance/document.html
+  at: '2026-12-05'
