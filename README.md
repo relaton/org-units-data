@@ -10,6 +10,7 @@ ietf/<acronym>.yaml
 iec/<FSP_ORG_ID or reference slug>.yaml
 cen/<FSP_ORG_ID>.yaml
 3gpp/<acronym>.yaml
+ogc/<slug>.yaml
 readings/3gpp/             the page readings a register was generated from, where the body publishes no data feed
 ```
 
@@ -39,6 +40,7 @@ A unit present in the previous snapshot and absent from the new one keeps its re
 | IEC | 372 | the committee list and its disbanded table, read from the Internet Archive capture of 2026-07-15 13:00:50 UTC (`https://web.archive.org/web/20260715130050id_/https://www.iec.ch/technical-committees-and-subcommittees`; the live page answers a WAF challenge): 222 current and 150 disbanded rows, transcribed as the parser reads them | 2026-12-06 | 0bb0d457bd |
 | CEN and CENELEC | 1065 | the APEX register read live with a session: 617 active rows and the 448 disbanded rows with their notes | 2026-12-06 | 0bb0d457bd |
 | 3GPP | 34 | the TSG and working group pages, the Closed Groups page, the PCG and MCC pages and the 33 histories of officials, read as 39 page readings (`readings/3gpp/`, fetched 2026-12-06T06:14:27Z): 1,137 officer posts | 2026-12-06T06:14:27Z | dc33b6cd18 |
+| OGC | 97 | the standards working group and domain working group registers and the two area taxonomies of the WordPress REST API, read live (62 and 35 records); the state, the vote and the roster are not published as data and are stated by the procedures' default, with the certainty `inferred` | 2026-12-06 | 1856b44921 |
 
 The text of a record is the text of the feed as published: a title a body publishes between quotation marks is carried between quotation marks.
 
