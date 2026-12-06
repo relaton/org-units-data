@@ -1,0 +1,50 @@
+---
+id: https://relaton.org/units/iala/arm
+sdo:
+  ref: https://www.iala.int
+  name: International Organization for Marine Aids to Navigation
+  abbreviation: IALA
+kind:
+  scheme: iala
+  concept: Technical committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: iala-committee
+  notation: ARM
+  canonical: true
+names:
+- language: en
+  text: Aids to Navigation Requirements and Management
+abbreviations:
+- language: en
+  text: ARM
+status:
+- status: active
+  source:
+    feed: iala-web
+    page: https://www.iala.int/about-iala/committees/arm
+    at: '2026-12-06T07:43:37Z'
+    sha256: ff2a261cf399f5daca0607c8144db408c34b118030bbc0d9296f71dd8b1f35d0
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iala/council
+posts:
+- role: chair
+  holder:
+    name: Guttorm Tomren (Norway)
+- role: vice-chair
+  holder:
+    name: Natasha McMahon (Canada)
+scope:
+- language: en
+  text: The AtoN Requirements and Management Committee (ARM) is structured into three
+    Working Groups to deliver the 2023 – 2027 work plan. The Committee works to a
+    Work Programme agreed by the Policy Advisory Panel (PAP) and reports its progress
+    to PAP and Council at regular intervals.
+sources:
+- feed: iala-web
+  page: https://www.iala.int/about-iala/committees/arm
+  at: '2026-12-06T07:43:37Z'
+  sha256: ff2a261cf399f5daca0607c8144db408c34b118030bbc0d9296f71dd8b1f35d0

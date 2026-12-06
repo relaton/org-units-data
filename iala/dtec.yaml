@@ -1,0 +1,55 @@
+---
+id: https://relaton.org/units/iala/dtec
+sdo:
+  ref: https://www.iala.int
+  name: International Organization for Marine Aids to Navigation
+  abbreviation: IALA
+kind:
+  scheme: iala
+  concept: Technical committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: iala-committee
+  notation: DTEC
+  canonical: true
+- scheme: iala-committee
+  notation: ENAV
+  canonical: false
+- scheme: iala-committee
+  notation: e-NAV
+  canonical: false
+names:
+- language: en
+  text: Digital Technologies
+- language: en
+  text: e-Navigation Information Services and Communications
+abbreviations:
+- language: en
+  text: DTEC
+status:
+- status: active
+  source:
+    feed: iala-web
+    page: https://www.iala.int/committee-dashboards/committee-structure
+    at: '2026-12-06T07:43:31Z'
+    sha256: d66200414c9b6d6b1e86e528e92a21e9fd497d8c1482a6518b7f39905974aade
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iala/council
+events:
+- type: renaming
+  decidedBy:
+    name: IALA Council
+  decision:
+    identifier: 78th session of the IALA Council
+  predecessors:
+  - scheme: iala-committee
+    notation: ENAV
+  certainty: stated
+sources:
+- feed: iala-web
+  page: https://www.iala.int/committee-dashboards/committee-structure
+  at: '2026-12-06T07:43:31Z'
+  sha256: d66200414c9b6d6b1e86e528e92a21e9fd497d8c1482a6518b7f39905974aade
