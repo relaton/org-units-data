@@ -1,0 +1,56 @@
+---
+id: https://relaton.org/units/iho/hdcg
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: HDCG
+abbreviations:
+- language: en
+  text: HDCG
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/hdcg
+    at: '2026-12-06T07:40:29Z'
+    sha256: 3c9a840d54139753304ff9dea22902d610f1fbdf993cfe4fd63c6e118ba0c524
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/hssc
+posts:
+- role: chair
+  holder:
+    name: Ms Yuxiao LYU (China)
+- role: secretary
+  holder:
+    name: Assistant Director Sam HARPER (IHO)
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+scope:
+- language: en
+  text: The HDCG is tasked with reviewing and updating the content of the reference
+    version of the IHO Hydrographic Dictionary, currently available in Chinese, English,
+    French, Indonesian, and Spanish, whilst maintaining close liaison with the IHO
+    GI Registry and nationally developed language versions of the Hydrographic Dictionary
+    maintained by individual or groups of Member States.
+sources:
+- feed: iho-web
+  page: https://iho.int/en/hdcg
+  at: '2026-12-06T07:40:29Z'
+  sha256: 3c9a840d54139753304ff9dea22902d610f1fbdf993cfe4fd63c6e118ba0c524
+- feed: iho-web
+  page: https://iho.int/en/hssc
+  at: '2026-12-06T07:32:38Z'
+  sha256: ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042

@@ -1,0 +1,61 @@
+---
+id: https://relaton.org/units/iho/csbwg
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: CSBWG
+names:
+- language: en
+  text: Crowd-Sourced Bathymetry Working Group
+abbreviations:
+- language: en
+  text: CSBWG
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/csbwg
+    at: '2026-12-06T07:40:11Z'
+    sha256: 8f2fed528052771d3cc2c372c2b81aeb437ece7a7f0aa919cbf4cc3676ea9013
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+posts:
+- role: chair
+  holder:
+    name: Jennifer JENCKS (USA)
+- role: vice-chair
+  holder:
+    name: Victoria OBURA (KENYA)
+- role: secretary
+  holder:
+    name: Assistant Director Sam HARPER (IHO Secretariat)
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+scope:
+- language: en
+  text: The CSBWG is tasked with maintaining IHO publication B-12 - IHO Guidelines
+    for Crowdsourced Bathymetry - as well as investigating and highlighting use cases
+    of CSB data, providing guidance on data quality and standards in liaison with
+    the IHO DQWG and considering incentives to increase data contributions by mariners.
+sources:
+- feed: iho-web
+  page: https://iho.int/en/csbwg
+  at: '2026-12-06T07:40:11Z'
+  sha256: 8f2fed528052771d3cc2c372c2b81aeb437ece7a7f0aa919cbf4cc3676ea9013
+- feed: iho-web
+  page: https://iho.int/en/ircc
+  at: '2026-12-06T07:32:36Z'
+  sha256: af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c

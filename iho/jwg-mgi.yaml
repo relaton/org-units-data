@@ -1,0 +1,55 @@
+---
+id: https://relaton.org/units/iho/jwg-mgi
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: JWG-MGI
+names:
+- language: en
+  text: UN-GGIM – IHO Joint Working Group on Marine Geospatial Information
+abbreviations:
+- language: en
+  text: JWG-MGI
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/jwg-mgi
+    at: '2026-12-06T07:40:08Z'
+    sha256: d904ae16f9dacdfa62bfd8fd52397a23258f8d2bd1ceec6cf4ebf0b03d857789
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+posts:
+- role: chair
+  holder:
+    name: Mr Parry Oei (Singapore)
+- role: chair
+  holder:
+    name: Ms Caitlin Boatright (USA)
+- role: vice-chair
+  holder:
+    name: Mr Chris Hemmingway (Canada)
+liaisons:
+- target:
+    scheme: organization
+    notation: UN-GGIM
+  type: joint
+sources:
+- feed: iho-web
+  page: https://iho.int/en/jwg-mgi
+  at: '2026-12-06T07:40:08Z'
+  sha256: d904ae16f9dacdfa62bfd8fd52397a23258f8d2bd1ceec6cf4ebf0b03d857789
+- feed: iho-web
+  page: https://iho.int/en/ircc
+  at: '2026-12-06T07:32:36Z'
+  sha256: af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c

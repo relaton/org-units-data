@@ -1,0 +1,40 @@
+---
+id: https://relaton.org/units/iho/council
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Council
+  shared: council
+  duration: standing
+names:
+- language: en
+  text: IHO Council
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/iho-council
+    at: '2026-12-06T07:32:33Z'
+    sha256: 3c38d4a1a397d364e456010cbf6e048c89cb6cc5d4d5f482d77e3ed1aef0b86b
+  certainty: inferred
+parents:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+scope:
+- language: en
+  text: During the inter-Assembly period, the Council coordinates the activities of
+    the Organization within the framework of the strategy, work programme and financial
+    arrangements; it prepares proposals concerning the overall strategy and the work
+    programme, considers the financial statements and budget estimates, reviews proposals
+    submitted to it by subsidiary organs, proposes the establishment of new subsidiary
+    organs, and reviews draft agreements between the Organization and other organizations.
+sources:
+- feed: iho-web
+  page: https://iho.int/en/iho-council
+  at: '2026-12-06T07:32:33Z'
+  sha256: 3c38d4a1a397d364e456010cbf6e048c89cb6cc5d4d5f482d77e3ed1aef0b86b

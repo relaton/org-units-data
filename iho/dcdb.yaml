@@ -1,0 +1,44 @@
+---
+id: https://relaton.org/units/iho/dcdb
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Data centre
+  shared: data-centre
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: DCDB
+names:
+- language: en
+  text: IHO Data Centre for Digital Bathymetry
+abbreviations:
+- language: en
+  text: DCDB
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/dcdb
+    at: '2026-12-06T07:40:16Z'
+    sha256: d5a313685a0a362e041c6d9229f8ce1e40f06bdbf0fc4a746fad6b17a2b7cebe
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+events:
+- type: formation
+  date: 1990-06
+  certainty: stated
+sources:
+- feed: iho-web
+  page: https://iho.int/en/dcdb
+  at: '2026-12-06T07:40:16Z'
+  sha256: d5a313685a0a362e041c6d9229f8ce1e40f06bdbf0fc4a746fad6b17a2b7cebe
+- feed: iho-web
+  page: https://iho.int/en/ircc
+  at: '2026-12-06T07:32:36Z'
+  sha256: af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c

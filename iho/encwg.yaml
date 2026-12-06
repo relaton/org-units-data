@@ -1,0 +1,55 @@
+---
+id: https://relaton.org/units/iho/encwg
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: ENCWG
+names:
+- language: en
+  text: ENC Standards Maintenance Working Group
+abbreviations:
+- language: en
+  text: ENCWG
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/encwg
+    at: '2026-12-06T07:40:27Z'
+    sha256: 4efe73b98fa30c3b022c02275cf1ebfd892097d9ec6f2ab97c1057867b30cd25
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/hssc
+posts:
+- role: chair
+  holder:
+    name: Mr. Thomas MELLOR (United Kingdom)
+- role: vice-chair
+  holder:
+    name: Mr. Richard FOWLE (Denmark)
+- role: secretary
+  holder:
+    name: Mr. Yong BAEK (IHO Secretariat)
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+sources:
+- feed: iho-web
+  page: https://iho.int/en/encwg
+  at: '2026-12-06T07:40:27Z'
+  sha256: 4efe73b98fa30c3b022c02275cf1ebfd892097d9ec6f2ab97c1057867b30cd25
+- feed: iho-web
+  page: https://iho.int/en/hssc
+  at: '2026-12-06T07:32:38Z'
+  sha256: ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042

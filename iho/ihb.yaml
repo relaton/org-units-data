@@ -1,0 +1,65 @@
+---
+id: https://relaton.org/units/iho/ihb
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Bureau
+  shared: secretariat
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: IHB
+names:
+- language: en
+  text: IHO Secretariat
+- language: en
+  text: International Hydrography Bureau
+abbreviations:
+- language: en
+  text: IHB
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/iho-secretariat
+    at: '2026-12-06T07:40:45Z'
+    sha256: 42e7934b218a444ba2aa44cbf9d1eef85faa5770fe0288fe868ef39a5a33b136
+  certainty: inferred
+parents:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+posts:
+- role: secretary-general
+  holder:
+    name: Rear Admiral Luigi SINAPI
+- role: director
+  holder:
+    name: Dr John NYBERG
+- role: director
+  holder:
+    name: Adam GREENLAND
+- role: assistant-director
+  holder:
+    name: Leonel MANTEIGAS
+- role: assistant-director
+  holder:
+    name: Eric LANGLOIS
+- role: assistant-director
+  holder:
+    name: Yong BAEK
+- role: assistant-director
+  holder:
+    name: Samuel HARPER
+sources:
+- feed: iho-web
+  page: https://iho.int/en/iho-secretariat
+  at: '2026-12-06T07:40:45Z'
+  sha256: 42e7934b218a444ba2aa44cbf9d1eef85faa5770fe0288fe868ef39a5a33b136
+- feed: org-units-research iho.md
+  page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+  at: '2026-12-05'

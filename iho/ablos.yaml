@@ -1,0 +1,57 @@
+---
+id: https://relaton.org/units/iho/ablos
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Board / Guiding Committee
+  shared: board
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: ABLOS
+abbreviations:
+- language: en
+  text: ABLOS
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/ablos
+    at: '2026-12-06T07:40:22Z'
+    sha256: e9fbb7ac5dc6e70190e96c55d61d50572e824ef2d32bdc074bca44dddc6df42f
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/hssc
+posts:
+- role: chair
+  holder:
+    name: Dr. Richard Gross (IGA Rep.) (USA)
+- role: vice-chair
+  holder:
+    name: Professor Lorenzo Schiano Di Pepe (IHO Rep.) (Italy)
+- role: secretary
+  holder:
+    name: Assistant Director Leonel MANTEIGAS (IHO)
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+liaisons:
+- target:
+    scheme: organization
+    notation: IAG
+  type: joint
+sources:
+- feed: iho-web
+  page: https://iho.int/en/ablos
+  at: '2026-12-06T07:40:22Z'
+  sha256: e9fbb7ac5dc6e70190e96c55d61d50572e824ef2d32bdc074bca44dddc6df42f
+- feed: iho-web
+  page: https://iho.int/en/hssc
+  at: '2026-12-06T07:32:38Z'
+  sha256: ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042

@@ -1,0 +1,40 @@
+---
+id: https://relaton.org/units/iho/s-100wg
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: S-100WG
+names:
+- language: en
+  text: S-100 Working Group
+abbreviations:
+- language: en
+  text: S-100WG
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/s-100wg
+    at: '2026-12-06T07:40:40Z'
+    sha256: d10187c4b7fffdcb8408af460835b77d3f07a30a39e038761b18d7684087bf65
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/hssc
+sources:
+- feed: iho-web
+  page: https://iho.int/en/s-100wg
+  at: '2026-12-06T07:40:40Z'
+  sha256: d10187c4b7fffdcb8408af460835b77d3f07a30a39e038761b18d7684087bf65
+- feed: iho-web
+  page: https://iho.int/en/hssc
+  at: '2026-12-06T07:32:38Z'
+  sha256: ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042

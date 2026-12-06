@@ -1,0 +1,74 @@
+---
+id: https://relaton.org/units/iho/gebco
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Board / Guiding Committee
+  shared: board
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: GEBCO
+  canonical: true
+- scheme: iho-abbreviation
+  notation: GGC
+  canonical: false
+names:
+- language: en
+  text: Joint IHO-IOC Guiding Committee for the General Bathymetric Chart of the Oceans
+abbreviations:
+- language: en
+  text: GEBCO
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/gebco
+    at: '2026-12-06T07:40:19Z'
+    sha256: 78b1bb504d8589624c3c24a1d300e8d8ea434dfa3df452197c1ca59bf67d2aa2
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+posts:
+- role: chair
+  holder:
+    name: Mr Evert FLIER (IHO)
+- role: vice-chair
+  holder:
+    name: Ms Pip BRICHER (IOC)
+- role: secretary
+  holder:
+    name: Mr Sam HARPER (IHO)
+- role: treasurer
+  holder:
+    name: IHO Secretariat
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+liaisons:
+- target:
+    scheme: organization
+    notation: IOC
+  type: joint
+scope:
+- language: en
+  text: The Joint IHO-IOC Guiding Committee for the General Bathymetric Chart of the
+    Oceans (GEBCO) guides the GEBCO Programme, an IHO and IOC joint Programme that
+    since 1903 has been collecting bathymetric data and mapping the Earth's oceans.
+    It comprises 5 representatives from the IHO Member States and 5 representatives
+    from the IOC Member States.
+sources:
+- feed: iho-web
+  page: https://iho.int/en/gebco
+  at: '2026-12-06T07:40:19Z'
+  sha256: 78b1bb504d8589624c3c24a1d300e8d8ea434dfa3df452197c1ca59bf67d2aa2
+- feed: iho-web
+  page: https://iho.int/en/ircc
+  at: '2026-12-06T07:32:36Z'
+  sha256: af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c

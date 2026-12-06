@@ -1,0 +1,36 @@
+---
+id: https://relaton.org/units/iho/ienwg
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: IENWG
+names:
+- language: en
+  text: IHO-European Union (EU) Network Working Group
+abbreviations:
+- language: en
+  text: IENWG
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/ircc
+    at: '2026-12-06T07:32:36Z'
+    sha256: af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+sources:
+- feed: iho-web
+  page: https://iho.int/en/ircc
+  at: '2026-12-06T07:32:36Z'
+  sha256: af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c

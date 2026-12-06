@@ -1,0 +1,92 @@
+---
+id: https://relaton.org/units/iho/niohc
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Regional Hydrographic Commission
+  shared: regional-commission
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: NIOHC
+  canonical: true
+names:
+- language: en
+  text: North Indian Ocean Hydrographic Commission
+abbreviations:
+- language: en
+  text: NIOHC
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/north-indian-ocean-hc
+    at: '2026-12-06T07:37:42Z'
+    sha256: 59449096e20d60a20f41b5cdabd28b1361f996b0f9a3e878e2ed78509463fcff
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+members:
+- member:
+    name: Bangladesh
+  role: member
+- member:
+    name: Egypt
+  role: member
+- member:
+    name: India
+  role: member
+- member:
+    name: Indonesia
+  role: member
+- member:
+    name: Myanmar
+  role: member
+- member:
+    name: Pakistan
+  role: member
+- member:
+    name: Saudi Arabia
+  role: member
+- member:
+    name: Sri Lanka
+  role: member
+- member:
+    name: Thailand
+  role: member
+- member:
+    name: United Kingdom
+  role: member
+- member:
+    name: Malaysia
+  role: observer
+- member:
+    name: Russian Federation
+  role: observer
+- member:
+    name: Sudan
+  role: observer
+posts:
+- role: chair
+  holder:
+    name: Rear Admiral Golam SADEQ (Bangladesh)
+- role: vice-chair
+  holder:
+    name: Rear Admiral Peush PAWSEY (India)
+events:
+- type: formation
+  date: '2002'
+  certainty: stated
+sources:
+- feed: iho-web
+  page: https://iho.int/en/north-indian-ocean-hc
+  at: '2026-12-06T07:37:42Z'
+  sha256: 59449096e20d60a20f41b5cdabd28b1361f996b0f9a3e878e2ed78509463fcff
+- feed: iho-web
+  page: https://iho.int/en/rhcs
+  at: '2026-12-06T07:32:39Z'
+  sha256: 62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1

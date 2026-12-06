@@ -1,0 +1,72 @@
+---
+id: https://relaton.org/units/iho/cbsc
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Sub-Committee
+  shared: subcommittee
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: CDSC
+  canonical: true
+- scheme: iho-abbreviation
+  notation: CBSC
+  canonical: false
+names:
+- language: en
+  text: Capacity Development Sub-Committee
+abbreviations:
+- language: en
+  text: CDSC
+- language: en
+  text: CBSC
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/cbsc
+    at: '2026-12-06T07:39:58Z'
+    sha256: ec9433039d7ab443725a764e180b8b8511fcea9e81882081ba5a4200615c3b8c
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+posts:
+- role: chair
+  holder:
+    name: Mr Evert FLIER (Norway)
+- role: vice-chair
+  holder:
+    name: Ms Lucy FIELDHOUSE (UK)
+- role: secretary
+  holder:
+    name: Assistant Director Leonel MANTEIGAS (IHO Secretariat)
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+scope:
+- language: en
+  text: Continuously assess the status of hydrographic surveying, nautical charting
+    and maritime safety information worldwide, establish and maintain close relationships
+    with national agencies and international organizations which may provide funding
+    or other support for developing countries, and cooperate with Regional Hydrographic
+    Commissions in the assessment of needs, in raising awareness on the importance
+    of hydrography and in the provision of education and training.
+sources:
+- feed: iho-web
+  page: https://iho.int/en/cbsc
+  at: '2026-12-06T07:39:58Z'
+  sha256: ec9433039d7ab443725a764e180b8b8511fcea9e81882081ba5a4200615c3b8c
+- feed: iho-web
+  page: https://iho.int/en/ircc
+  at: '2026-12-06T07:32:36Z'
+  sha256: af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c
+- feed: org-units-research iho.md
+  page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+  at: '2026-12-05'

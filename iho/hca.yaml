@@ -1,0 +1,153 @@
+---
+id: https://relaton.org/units/iho/hca
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Hydrographic Commission on Antarctica
+  shared: regional-commission
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: HCA
+names:
+- language: en
+  text: IHO Hydrographic Commission on Antarctica
+abbreviations:
+- language: en
+  text: HCA
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/hca
+    at: '2026-12-06T07:40:03Z'
+    sha256: 01d143d58a3b9596cd5b442b62c74fe6299b0ed06994a5e3684a2056da82812a
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+members:
+- member:
+    name: Argentina
+  role: member
+- member:
+    name: Australia
+  role: member
+- member:
+    name: Brazil
+  role: member
+- member:
+    name: Chile
+  role: member
+- member:
+    name: China
+  role: member
+- member:
+    name: Colombia
+  role: member
+- member:
+    name: Ecuador
+  role: member
+- member:
+    name: France
+  role: member
+- member:
+    name: Germany
+  role: member
+- member:
+    name: Greece
+  role: member
+- member:
+    name: India
+  role: member
+- member:
+    name: Italy
+  role: member
+- member:
+    name: Japan
+  role: member
+- member:
+    name: Korea (Rep. of)
+  role: member
+- member:
+    name: Netherlands
+  role: member
+- member:
+    name: New Zealand
+  role: member
+- member:
+    name: Norway
+  role: member
+- member:
+    name: Peru
+  role: member
+- member:
+    name: Poland
+  role: member
+- member:
+    name: Russian Federation
+  role: member
+- member:
+    name: South Africa
+  role: member
+- member:
+    name: Spain
+  role: member
+- member:
+    name: Türkiye
+  role: member
+- member:
+    name: Uruguay
+  role: member
+- member:
+    name: United Kingdom
+  role: member
+- member:
+    name: United States of America
+  role: member
+- member:
+    name: Venezuela
+  role: member
+- member:
+    name: Antarctic Treaty Secretariat (ATS)
+  role: observer
+- member:
+    name: Council of Managers of National Antarctic Programmes (COMNAP)
+  role: observer
+- member:
+    name: International Association of Antarctic Tour Operators (IAATO)
+  role: observer
+- member:
+    name: Scientific Committee on Antarctic Research (SCAR)
+  role: observer
+- member:
+    name: International Maritime Organization (IMO)
+  role: observer
+- member:
+    name: Intergovernmental Oceanographic Commission (IOC)
+  role: observer
+- member:
+    name: General Bathymetric Chart of the Oceans (GEBCO)
+  role: observer
+- member:
+    name: International Bathymetric Chart of the Southern Ocean (IBCSO)
+  role: observer
+posts:
+- role: chair
+  holder:
+    name: IHO Secretariat (S-G)
+- role: vice-chair
+  holder:
+    name: Chile
+sources:
+- feed: iho-web
+  page: https://iho.int/en/hca
+  at: '2026-12-06T07:40:03Z'
+  sha256: 01d143d58a3b9596cd5b442b62c74fe6299b0ed06994a5e3684a2056da82812a
+- feed: iho-web
+  page: https://iho.int/en/ircc
+  at: '2026-12-06T07:32:36Z'
+  sha256: af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c

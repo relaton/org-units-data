@@ -1,0 +1,40 @@
+---
+id: https://relaton.org/units/iho/uschc
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Regional Hydrographic Commission
+  shared: regional-commission
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: USCHC
+  canonical: true
+names:
+- language: en
+  text: US / Canada HC
+abbreviations:
+- language: en
+  text: USCHC
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/rhcs
+    at: '2026-12-06T07:32:39Z'
+    sha256: 62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+sources:
+- feed: iho-web
+  page: https://iho.int/en/rhcs
+  at: '2026-12-06T07:32:39Z'
+  sha256: 62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1
+- feed: org-units-research iho.md
+  page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+  at: '2026-12-05'

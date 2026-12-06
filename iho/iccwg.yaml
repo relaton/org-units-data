@@ -1,0 +1,28 @@
+---
+id: https://relaton.org/units/iho/iccwg
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: ICCWG
+abbreviations:
+- language: en
+  text: ICCWG
+status:
+- status: active
+  source:
+    feed: org-units-research iho.md
+    page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+    at: '2026-12-05'
+  certainty: inferred
+sources:
+- feed: org-units-research iho.md
+  page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+  at: '2026-12-05'

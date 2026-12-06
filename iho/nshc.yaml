@@ -1,0 +1,83 @@
+---
+id: https://relaton.org/units/iho/nshc
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Regional Hydrographic Commission
+  shared: regional-commission
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: NSHC
+  canonical: true
+names:
+- language: en
+  text: North Sea Hydrographic Commission
+abbreviations:
+- language: en
+  text: NSHC
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/north-sea-hc
+    at: '2026-12-06T07:37:15Z'
+    sha256: ea05884d25360cb72472cd041cabcf1ec6d36fa2b83386b630daed71ef1c3cf0
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+members:
+- member:
+    name: Belgium
+  role: member
+- member:
+    name: Denmark
+  role: member
+- member:
+    name: France
+  role: member
+- member:
+    name: Germany
+  role: member
+- member:
+    name: Iceland
+  role: member
+- member:
+    name: Ireland
+  role: member
+- member:
+    name: Netherlands
+  role: member
+- member:
+    name: Norway
+  role: member
+- member:
+    name: Sweden
+  role: member
+- member:
+    name: United Kingdom
+  role: member
+posts:
+- role: chair
+  holder:
+    name: RAdm Angus Essenhigh (UK)
+- role: vice-chair
+  holder:
+    name: Mr Thomas Dehling (GER)
+events:
+- type: formation
+  date: '1962-01-10'
+  certainty: stated
+sources:
+- feed: iho-web
+  page: https://iho.int/en/north-sea-hc
+  at: '2026-12-06T07:37:15Z'
+  sha256: ea05884d25360cb72472cd041cabcf1ec6d36fa2b83386b630daed71ef1c3cf0
+- feed: iho-web
+  page: https://iho.int/en/rhcs
+  at: '2026-12-06T07:32:39Z'
+  sha256: 62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1

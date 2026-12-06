@@ -1,0 +1,28 @@
+---
+id: https://relaton.org/units/iho/s-124pt
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Project Team
+  shared: project-team
+  duration: time-bound
+identifiers:
+- scheme: iho-abbreviation
+  notation: S-124PT
+abbreviations:
+- language: en
+  text: S-124PT
+status:
+- status: active
+  source:
+    feed: org-units-research iho.md
+    page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+    at: '2026-12-05'
+  certainty: inferred
+sources:
+- feed: org-units-research iho.md
+  page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+  at: '2026-12-05'

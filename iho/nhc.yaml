@@ -1,0 +1,68 @@
+---
+id: https://relaton.org/units/iho/nhc
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Regional Hydrographic Commission
+  shared: regional-commission
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: NHC
+  canonical: true
+names:
+- language: en
+  text: Nordic Hydrographic Commission
+abbreviations:
+- language: en
+  text: NHC
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/nordic-hc
+    at: '2026-12-06T07:36:17Z'
+    sha256: dd787de3830c3d0e905f2bc381abdc3869b034c3153be0593746b144b62f181a
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+members:
+- member:
+    name: Denmark
+  role: member
+- member:
+    name: Finland
+  role: member
+- member:
+    name: Iceland
+  role: member
+- member:
+    name: Norway
+  role: member
+- member:
+    name: Sweden
+  role: member
+posts:
+- role: chair
+  holder:
+    name: Mr. Gudmund Jønsson (Norway)
+- role: vice-chair
+  holder:
+    name: Mr. Evert Flier (Norway)
+events:
+- type: formation
+  date: '1929-03-18'
+  certainty: stated
+sources:
+- feed: iho-web
+  page: https://iho.int/en/nordic-hc
+  at: '2026-12-06T07:36:17Z'
+  sha256: dd787de3830c3d0e905f2bc381abdc3869b034c3153be0593746b144b62f181a
+- feed: iho-web
+  page: https://iho.int/en/rhcs
+  at: '2026-12-06T07:32:39Z'
+  sha256: 62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1
