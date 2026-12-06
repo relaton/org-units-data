@@ -1,0 +1,377 @@
+---
+id: https://relaton.org/units/itu-t/sg5
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Study Group
+  shared: study-group
+  duration: period-bound
+identifiers:
+- scheme: itu-t-sg
+  notation: SG5
+names:
+- language: en
+  text: Environment, EMF & circular economy
+  valid:
+    from: '2022'
+    to: '2024'
+- language: en
+  text: Environment, EMF, climate action & circular economy
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: SG5
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/2022-2024/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: cb8c7da91fbb01fe6547d9201ae65520dbee472f521bf033b7f4ede2d6d69b7b
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/itu-t
+    name: Telecommunication Standardization Sector
+    abbreviation: ITU-T
+posts:
+- role: chair
+  holder:
+    name: Dominique WÜRGES
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Shuguang QI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Neha UPADHYAY
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Byung Chan KIM
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Derrick Simiyu KHAMALI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: William MNYIPPEMBE
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Helen Nakiguli SEKASALA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Beniamino GORINI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Daniel DIANAT
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Rafia BARKAT
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Khaled ALSALEEM
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Fatima ALOUANE
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Saydiaxrol SAYDIAKBAROV
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Beniamino GORINI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: XIA ZHANG
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Neha UPADHYAY
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Paolo GEMMA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Ying SHI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Shuguang QI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Sangjin JEONG
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Jean-Manuel CANET
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Minako HARA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: advisor
+  holder:
+    name: Reyna UBEDA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: administrative-assistant
+  holder:
+    name: Ahmad Alaa ALMIDANI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Dominique WÜRGES
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Pedro BRISSON
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Jean-Manuel CANET
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Beniamino GORINI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Byung Chan KIM
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Vincent Urbain NAMRONA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Shuguang QI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Saydiaxrol SAYDIAKBAROV
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Kazuhiro TAKAYA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Nevine TEWFIK
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Fryderyk LEWICKI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Alfredo DEBATTISTA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Beniamino GORINI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: XIA ZHANG
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Paolo GEMMA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Nevine TEWFIK
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Shuguang QI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Paolo GEMMA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: engineer
+  holder:
+    name: Reyna UBEDA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: administrative-assistant
+  holder:
+    name: Ahmad Alaa ALMIDANI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+sources:
+- feed: itu-t-studygroups
+  page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+  at: '2026-12-06T07:14:58Z'
+  sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+- feed: itu-list-mgmt
+  page: https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=05&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: 5caa512e6cc64e62df745b1ea6dd079645331796c508560b6d1cefa9e94f7fdd
+- feed: itu-list-mgmt
+  page: https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=05&Period=17
+  at: '2026-12-06T07:14:58Z'
+  sha256: 6ae2243b2db182d2c394df9a2341e96e3982893002f69f1c3cf2e2b80854083b

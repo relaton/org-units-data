@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/itu-t/wp4-13
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: WP
+  shared: working-party
+  duration: period-bound
+identifiers:
+- scheme: itu-t-wp
+  notation: WP4/13
+names:
+- language: en
+  text: Scenarios, Deployment and Technologies
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: WP4/13
+status:
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=13&Period=18
+    at: '2026-12-06T07:14:58Z'
+    sha256: ac3e007d06224d66d979aa29398e42fa0ed86424e9b058170fe74332b007985c
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/sg13
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=13&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: ac3e007d06224d66d979aa29398e42fa0ed86424e9b058170fe74332b007985c

@@ -1,0 +1,58 @@
+---
+id: https://relaton.org/units/itu-t/wp4-17
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: WP
+  shared: working-party
+  duration: period-bound
+identifiers:
+- scheme: itu-t-wp
+  notation: WP4/17
+names:
+- language: en
+  text: Service and application security
+  valid:
+    from: '2022'
+    to: '2024'
+- language: en
+  text: Security of AI, cloud computing, big data infrastructures, services and applications
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: WP4/17
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=17
+    at: '2026-12-06T07:14:58Z'
+    sha256: 0d8866cefda4ecb0a79f1d34b3390a20f6ac56739e8505a25b31a14bb5fbe6db
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=18
+    at: '2026-12-06T07:14:58Z'
+    sha256: 2973628914ba59bbfe6cd03a861a71d8de41941593456d2b71cfbde3709995f6
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/sg17
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: 2973628914ba59bbfe6cd03a861a71d8de41941593456d2b71cfbde3709995f6

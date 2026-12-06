@@ -1,0 +1,229 @@
+---
+id: https://relaton.org/units/itu-t/sg21
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Study Group
+  shared: study-group
+  duration: period-bound
+identifiers:
+- scheme: itu-t-sg
+  notation: SG21
+names:
+- language: en
+  text: Multimedia, content delivery & cable TV
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: SG21
+status:
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/itu-t
+    name: Telecommunication Standardization Sector
+    abbreviation: ITU-T
+posts:
+- role: chair
+  holder:
+    name: Noah LUO
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Vincent AFFLECK
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Avinash AGARWAL
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Kei KAWAMURA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Shin-Gak KANG
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Joseph ONAYA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Lukasz LITWIC
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Mehmet ÖZDEM
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Roberto Mitsuake HIRAYAMA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Justin RIDGE
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Sarra REBHI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Sirojiddin USMANOV
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Kei KAWAMURA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Avinash AGARWAL
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Feng OUYANG
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Hideki YAMAMOTO
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Miran CHOI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Kai WEI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Justin RIDGE
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Yuan ZHANG
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Hideo IMANAKA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Shin-Gak KANG
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: secretary
+  holder:
+    name: Stefano POLIDORI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: administrative-assistant
+  holder:
+    name: Hiba TAHAWI
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+events:
+- type: merger
+  decidedBy:
+    abbreviation: WTSA-24
+  predecessors:
+  - ref: https://relaton.org/units/itu-t/sg16
+    scheme: itu-t-sg
+    notation: SG16
+  - ref: https://relaton.org/units/itu-t/sg9
+    scheme: itu-t-sg
+    notation: SG9
+  certainty: stated
+sources:
+- feed: itu-t-studygroups
+  page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+  at: '2026-12-06T07:14:58Z'
+  sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+- feed: itu-list-mgmt
+  page: https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=21&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: bb795ed0ad9c65d8096cdb3b4bf7bbeb277fee6eeb1c2719b1d18b89804ce4b3

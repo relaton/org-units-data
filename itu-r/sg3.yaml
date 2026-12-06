@@ -1,0 +1,44 @@
+---
+id: https://relaton.org/units/itu-r/sg3
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Study Group
+  shared: study-group
+  duration: period-bound
+identifiers:
+- scheme: itu-r-sg
+  notation: SG 3
+names:
+- language: en
+  text: Radio-wave propagation
+  valid:
+    from: '2023'
+    to: '2027'
+abbreviations:
+- language: en
+  text: SG 3
+status:
+- status: active
+  period: 2023-2027
+  valid:
+    from: '2023'
+    to: '2027'
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/Pages/default.aspx
+    at: '2026-12-06T07:16:06Z'
+    sha256: f7ac13c839af9e6f5a26dcb5bc75fc24388cd6d89a4d288edfd79a626d391b03
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/itu-r
+    name: Radiocommunication Sector
+    abbreviation: ITU-R
+sources:
+- feed: itu-r-studygroups
+  page: https://www.itu.int/en/ITU-R/study-groups/Pages/default.aspx
+  at: '2026-12-06T07:16:06Z'
+  sha256: f7ac13c839af9e6f5a26dcb5bc75fc24388cd6d89a4d288edfd79a626d391b03

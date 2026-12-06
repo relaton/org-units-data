@@ -1,0 +1,41 @@
+---
+id: https://relaton.org/units/itu-t/fg-ai4ad
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: FG
+  shared: focus-group
+  duration: time-bound
+identifiers:
+- scheme: itu-fg
+  notation: FG-AI4AD
+names:
+- language: en
+  text: ITU-T Focus Group on AI for autonomous and assisted driving
+abbreviations:
+- language: en
+  text: FG-AI4AD
+status:
+- status: concluded
+  valid:
+    from: 2022-09
+  source:
+    feed: itu-t-focusgroups-concluded
+    page: https://www.itu.int/en/ITU-T/focusgroups/Pages/concluded.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: a29b5b1e8b770a6bacbd3a18677d415db5279ced5a52e95883f0a0d13f413c89
+  certainty: stated
+events:
+- type: formation
+  date: 2019-10
+  certainty: stated
+- type: state-change
+  date: 2022-09
+  certainty: stated
+sources:
+- feed: itu-t-focusgroups-concluded
+  page: https://www.itu.int/en/ITU-T/focusgroups/Pages/concluded.aspx
+  at: '2026-12-06T07:14:58Z'
+  sha256: a29b5b1e8b770a6bacbd3a18677d415db5279ced5a52e95883f0a0d13f413c89

@@ -1,0 +1,309 @@
+---
+id: https://relaton.org/units/itu-t/sg15
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Study Group
+  shared: study-group
+  duration: period-bound
+identifiers:
+- scheme: itu-t-sg
+  notation: SG15
+names:
+- language: en
+  text: Transport, access & home
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: SG15
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/2022-2024/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: cb8c7da91fbb01fe6547d9201ae65520dbee472f521bf033b7f4ede2d6d69b7b
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-t-studygroups
+    page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/itu-t
+    name: Telecommunication Standardization Sector
+    abbreviation: ITU-T
+posts:
+- role: chair
+  holder:
+    name: Glenn PARSONS
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Mohamed Amine BENZIANE
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Sudipta BHAUMIK
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Taesik CHEUNG
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Adel HLILOU
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Tom HUBER
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Umarbek IZBASAROV
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Marcel KEBRE
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Stephen SHEW
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Fatai ZHANG
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Ian HORSLEY
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Frank VAN DER PUTTEN
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Sudipta BHAUMIK
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Fabio CAVALIERE
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Tom HUBER
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: vice-chair
+  holder:
+    name: Silvana RODRIGUES
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: secretary
+  holder:
+    name: Hiroshi OTA
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: advisor
+  holder:
+    name: Hayato FUKUZONO
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: administrative-assistant
+  holder:
+    name: Emmanuelle LABARE
+  term:
+    from: '2025'
+    to: '2028'
+  period: 2025-2028
+- role: chair
+  holder:
+    name: Glenn PARSONS
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Mohamed Amine BENZIANE
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Sudipta BHAUMIK
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Taesik CHEUNG
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Tom HUBER
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Emanuele NASTRI
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Cyrille Vivien VEZONGADA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Fatai ZHANG
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Tom STARR
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Ian HORSLEY
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Paul DOOLAN
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Sudipta BHAUMIK
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: chair
+  holder:
+    name: Malcolm BETTS
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: vice-chair
+  holder:
+    name: Tom HUBER
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: advisor
+  holder:
+    name: Hiroshi OTA
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+- role: administrative-assistant
+  holder:
+    name: Emmanuelle LABARE
+  term:
+    from: '2022'
+    to: '2024'
+  period: 2022-2024
+sources:
+- feed: itu-t-studygroups
+  page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
+  at: '2026-12-06T07:14:58Z'
+  sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+- feed: itu-list-mgmt
+  page: https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=15&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: d84d6aa29c429bcdb359cd855ea60a191817d56380dd34d0c70edb140730cc9f
+- feed: itu-list-mgmt
+  page: https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=15&Period=17
+  at: '2026-12-06T07:14:58Z'
+  sha256: 0544bd0ed81571156281a0a27dfc9fecd20308c196a193bc0013a66400212488

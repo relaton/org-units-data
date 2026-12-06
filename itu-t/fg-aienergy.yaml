@@ -1,0 +1,41 @@
+---
+id: https://relaton.org/units/itu-t/fg-aienergy
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Focus Group
+  shared: focus-group
+  duration: time-bound
+identifiers:
+- scheme: itu-fg
+  notation: FG-AIEnergy
+names:
+- language: en
+  text: Focus Group on AI + Energy
+abbreviations:
+- language: en
+  text: FG-AIEnergy
+status:
+- status: active
+  valid:
+    from: 2026-10
+  source:
+    feed: itu-t-focusgroups
+    page: https://www.itu.int/en/ITU-T/focusgroups/Pages/default.aspx
+    at: '2026-12-06T07:14:58Z'
+    sha256: 499b466091e6cd1c526a245180268b0a22f91ffdefbeae93490694c8c4cd647c
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/sg5
+events:
+- type: formation
+  date: 2026-10
+  certainty: stated
+sources:
+- feed: itu-t-focusgroups
+  page: https://www.itu.int/en/ITU-T/focusgroups/Pages/default.aspx
+  at: '2026-12-06T07:14:58Z'
+  sha256: 499b466091e6cd1c526a245180268b0a22f91ffdefbeae93490694c8c4cd647c

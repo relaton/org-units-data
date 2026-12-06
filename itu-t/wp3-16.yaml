@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/itu-t/wp3-16
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: WP
+  shared: working-party
+  duration: period-bound
+identifiers:
+- scheme: itu-t-wp
+  notation: WP3/16
+names:
+- language: en
+  text: Audiovisual technologies and intelligent immersive applications
+  valid:
+    from: '2022'
+    to: '2024'
+abbreviations:
+- language: en
+  text: WP3/16
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=16&Period=17
+    at: '2026-12-06T07:14:58Z'
+    sha256: 3db1edec6ee1558145eb13f2aa197cb911dc32b466068bd462f3a85920c645d9
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/sg16
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=16&Period=17
+  at: '2026-12-06T07:14:58Z'
+  sha256: 3db1edec6ee1558145eb13f2aa197cb911dc32b466068bd462f3a85920c645d9

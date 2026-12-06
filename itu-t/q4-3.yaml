@@ -1,0 +1,43 @@
+---
+id: https://relaton.org/units/itu-t/q4-3
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Q
+  shared: question
+  duration: time-bound
+identifiers:
+- scheme: itu-t-q
+  notation: Q4/3
+names:
+- language: en
+  text: Regional studies for the development of cost models together with related
+    economic and policy issues
+  valid:
+    from: '2022'
+    to: '2024'
+abbreviations:
+- language: en
+  text: Q4/3
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=03&Period=17
+    at: '2026-12-06T07:14:58Z'
+    sha256: c47e3e68172ef0a89100a73bb2b1add65270a820c6fc0013fef319e2cb223ab9
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/wp2-3
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=03&Period=17
+  at: '2026-12-06T07:14:58Z'
+  sha256: c47e3e68172ef0a89100a73bb2b1add65270a820c6fc0013fef319e2cb223ab9

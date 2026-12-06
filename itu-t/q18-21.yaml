@@ -1,0 +1,43 @@
+---
+id: https://relaton.org/units/itu-t/q18-21
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Q
+  shared: question
+  duration: time-bound
+identifiers:
+- scheme: itu-t-q
+  notation: Q18/21
+names:
+- language: en
+  text: IP-enabled multimedia applications and services for cable television networks
+    enabled by converged platforms
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: Q18/21
+status:
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=21&Period=18
+    at: '2026-12-06T07:14:58Z'
+    sha256: bb1b2125029740d1b06d9e88fffbd9de3b45f850549525a6f75c925fb4478c70
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/wp1-21
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=21&Period=18
+  at: '2026-12-06T07:14:58Z'
+  sha256: bb1b2125029740d1b06d9e88fffbd9de3b45f850549525a6f75c925fb4478c70

@@ -9,6 +9,8 @@ iso/<numeric id>.yaml      one record per unit, named by the number the body giv
 ietf/<acronym>.yaml
 iec/<FSP_ORG_ID or reference slug>.yaml
 cen/<FSP_ORG_ID>.yaml
+itu-t/<slug>.yaml          two registers of one body: the sectors state their
+itu-r/<slug>.yaml          structure on different pages, one directory each
 3gpp/<acronym>.yaml
 ogc/<slug>.yaml
 readings/3gpp/             the page readings a register was generated from, where the body publishes no data feed
@@ -41,10 +43,14 @@ A unit present in the previous snapshot and absent from the new one keeps its re
 | CEN and CENELEC | 1065 | the APEX register read live with a session: 617 active rows and the 448 disbanded rows with their notes | 2026-12-06 | 0bb0d457bd |
 | 3GPP | 34 | the TSG and working group pages, the Closed Groups page, the PCG and MCC pages and the 33 histories of officials, read as 39 page readings (`readings/3gpp/`, fetched 2026-12-06T06:14:27Z): 1,137 officer posts | 2026-12-06T06:14:27Z | dc33b6cd18 |
 | OGC | 97 | the standards working group and domain working group registers and the two area taxonomies of the WordPress REST API, read live (62 and 35 records); the state, the vote and the roster are not published as data and are stated by the procedures' default, with the certainty `inferred` | 2026-12-06 | 1856b44921 |
+| ITU-T | 230 | the structure ITU publishes per study period: the study groups pages of the two periods the lists application serves and their structure and management lists, the focus groups pages (in operation and concluded), the two pages that state the mergers, read live: 19 study groups, 40 working parties, 154 questions, 15 focus groups, TSAG and SCV | 2026-12-06T07:14:58Z | 0db2928c69 |
+| ITU-R | 54 | the study groups page of study period 2023-2027, the page of each of its six study groups (21 working parties), the joint task groups and the Disbanded Groups page, read live; the leadership query answers a plain fetch with an access-policy page, so the register carries no post | 2026-12-06T07:16:06Z | 0db2928c69 |
 
 The text of a record is the text of the feed as published: a title a body publishes between quotation marks is carried between quotation marks.
 
 One kind is reported by its records rather than guessed: `CEN/SS nnn` (105 records), because the expansion of SS is not established. A reported kind is a finding about the register, not an error in the record.
+
+A structure list of an ITU-T study group names more than its working parties and its questions; the rows that are neither (regional groups, joint coordination activities, correspondence groups, ad hoc groups) are set aside on a full run with a count — 138 rows on this snapshot, of which about 90 are designations of units no page of the sector records elsewhere. Their recording is relaton/relaton's to extend, not a defect of this register.
 
 ## Rulings in force
 

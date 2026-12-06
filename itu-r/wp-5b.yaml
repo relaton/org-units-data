@@ -1,0 +1,43 @@
+---
+id: https://relaton.org/units/itu-r/wp-5b
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: Working Party
+  shared: working-party
+  duration: period-bound
+identifiers:
+- scheme: itu-r-wp
+  notation: WP 5B
+names:
+- language: en
+  text: Maritime mobile service including Global Maritime Distress and Safety System
+    (GMDSS); aeronautical mobile service and radiodetermination service
+  valid:
+    from: '2023'
+    to: '2027'
+abbreviations:
+- language: en
+  text: WP 5B
+status:
+- status: active
+  period: 2023-2027
+  valid:
+    from: '2023'
+    to: '2027'
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg5
+    at: '2026-12-06T07:16:06Z'
+    sha256: 73575bf628d02a2e8c070edddacc68822fbc845d205ee48a7e4fb829fc23b0ca
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-r/sg5
+sources:
+- feed: itu-r-studygroups
+  page: https://www.itu.int/en/ITU-R/study-groups/rsg5
+  at: '2026-12-06T07:16:06Z'
+  sha256: 73575bf628d02a2e8c070edddacc68822fbc845d205ee48a7e4fb829fc23b0ca
