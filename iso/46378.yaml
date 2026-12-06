@@ -1,0 +1,118 @@
+---
+id: https://relaton.org/units/iso/46378
+sdo:
+  ref: https://www.iso.org
+  name: ISO
+kind:
+  scheme: iso
+  concept: Subcommittee
+  shared: subcommittee
+  duration: standing
+identifiers:
+- scheme: iso-reference
+  notation: ISO/TC 17/SC 9
+  canonical: true
+- scheme: iso-id
+  notation: '46378'
+names:
+- language: en
+  text: Tinplate and blackplate
+- language: fr
+  text: Fer blanc et fer noir
+status:
+- status: active
+  source:
+    feed: iso-open-data
+    at: '2026-12-06T04:38:51Z'
+    sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/iso/46232
+members:
+- member:
+    ref: https://relaton.org/orgs/iso/1511
+    abbreviation: DIN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1635
+    abbreviation: SAC
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1738
+    abbreviation: AFNOR
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1794
+    abbreviation: BIS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1803
+    abbreviation: INSO
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1823
+    abbreviation: UNI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1835
+    abbreviation: JISC
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1988
+    abbreviation: NBSM
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2027
+    abbreviation: NEN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2064
+    abbreviation: BSI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1520
+    abbreviation: IRAM
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1561
+    abbreviation: NBN
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1717
+    abbreviation: UNE
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1798
+    abbreviation: BSN
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2058
+    abbreviation: ASRO
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2110
+    abbreviation: UNMS SR
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2133
+    abbreviation: CAS
+  role: o-member
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iso/1835
+    abbreviation: JISC
+liaisons:
+- target:
+    ref: https://relaton.org/units/iso/51358
+    scheme: iso-reference
+    notation: ISO/TC 107
+  type: committee
+events:
+- type: formation
+  date: '1980-01-31'
+  certainty: stated
+sources:
+- feed: iso-open-data
+  at: '2026-12-06T04:38:51Z'
+  sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'

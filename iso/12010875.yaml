@@ -1,0 +1,48 @@
+---
+id: https://relaton.org/units/iso/12010875
+sdo:
+  ref: https://www.iso.org
+  name: ISO
+kind:
+  scheme: iso
+  concept: Joint subcommittee
+  shared: joint-subcommittee
+  duration: standing
+identifiers:
+- scheme: iso-reference
+  notation: IEC/ISO JTC 3/JSC 3A
+  canonical: true
+- scheme: iso-id
+  notation: '12010875'
+names:
+- language: en
+  text: Quantum computing
+- language: fr
+  text: Calcul quantique
+status:
+- status: active
+  source:
+    feed: iso-open-data
+    at: '2026-12-06T04:38:51Z'
+    sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/iso/10138914
+members:
+- member:
+    ref: https://relaton.org/orgs/iso/1738
+    abbreviation: AFNOR
+  role: p-member
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iso/1738
+    abbreviation: AFNOR
+events:
+- type: formation
+  date: '2026-07-29'
+  certainty: stated
+sources:
+- feed: iso-open-data
+  at: '2026-12-06T04:38:51Z'
+  sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'

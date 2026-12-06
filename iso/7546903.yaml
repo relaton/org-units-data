@@ -1,0 +1,167 @@
+---
+id: https://relaton.org/units/iso/7546903
+sdo:
+  ref: https://www.iso.org
+  name: ISO
+kind:
+  scheme: iso
+  concept: Subcommittee
+  shared: subcommittee
+  duration: standing
+identifiers:
+- scheme: iso-reference
+  notation: ISO/TC 215/SC 1
+  canonical: true
+- scheme: iso-id
+  notation: '7546903'
+names:
+- language: en
+  text: Genomics and Multi-Omics Informatics
+- language: fr
+  text: Informatique génomique
+status:
+- status: active
+  source:
+    feed: iso-open-data
+    at: '2026-12-06T04:38:51Z'
+    sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/iso/54960
+members:
+- member:
+    ref: https://relaton.org/orgs/iso/1511
+    abbreviation: DIN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1524
+    abbreviation: SA
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1529
+    abbreviation: ASI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1561
+    abbreviation: NBN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1635
+    abbreviation: SAC
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1663
+    abbreviation: KATS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1696
+    abbreviation: DS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1717
+    abbreviation: UNE
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1794
+    abbreviation: BIS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1803
+    abbreviation: INSO
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1815
+    abbreviation: NSAI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1835
+    abbreviation: JISC
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2027
+    abbreviation: NEN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2064
+    abbreviation: BSI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2074
+    abbreviation: SSC
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2101
+    abbreviation: SIS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2106
+    abbreviation: SNV
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2176
+    abbreviation: GOST R
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2188
+    abbreviation: ANSI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1700
+    abbreviation: EOS
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1734
+    abbreviation: SFS
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1982
+    abbreviation: SON
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1994
+    abbreviation: SN
+  role: o-member
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iso/1663
+    abbreviation: KATS
+liaisons:
+- target:
+    ref: https://relaton.org/units/iso/45316
+    scheme: iso-reference
+    notation: ISO/IEC JTC 1/SC 29
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/4514241
+    scheme: iso-reference
+    notation: ISO/TC 276
+  type: committee
+- target:
+    ref: https://relaton.org/orgs/iso/542900
+    notation: CDISC
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/548404
+    notation: IHE
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/567570
+    notation: SNOMED
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/6756917
+    notation: GA4GH
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/11386815
+    notation: MAQC
+  type: organizational
+events:
+- type: formation
+  date: '2019-07-01'
+  certainty: stated
+sources:
+- feed: iso-open-data
+  at: '2026-12-06T04:38:51Z'
+  sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'

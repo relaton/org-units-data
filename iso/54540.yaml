@@ -1,0 +1,236 @@
+---
+id: https://relaton.org/units/iso/54540
+sdo:
+  ref: https://www.iso.org
+  name: ISO
+kind:
+  scheme: iso
+  concept: Technical committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: iso-reference
+  notation: ISO/TC 195
+  canonical: true
+- scheme: iso-id
+  notation: '54540'
+names:
+- language: en
+  text: Building construction machinery and equipment
+- language: fr
+  text: Machines et matériels pour la construction des bâtiments
+status:
+- status: active
+  source:
+    feed: iso-open-data
+    at: '2026-12-06T04:38:51Z'
+    sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'
+  certainty: stated
+members:
+- member:
+    ref: https://relaton.org/orgs/iso/1511
+    abbreviation: DIN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1529
+    abbreviation: ASI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1635
+    abbreviation: SAC
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1663
+    abbreviation: KATS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1690
+    abbreviation: AZSTAND
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1717
+    abbreviation: UNE
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1734
+    abbreviation: SFS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1738
+    abbreviation: AFNOR
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1794
+    abbreviation: BIS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1823
+    abbreviation: UNI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1835
+    abbreviation: JISC
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2027
+    abbreviation: NEN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2045
+    abbreviation: PKN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2064
+    abbreviation: BSI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2101
+    abbreviation: SIS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2106
+    abbreviation: SNV
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2168
+    abbreviation: TSE
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2176
+    abbreviation: GOST R
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2188
+    abbreviation: ANSI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1561
+    abbreviation: NBN
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1591
+    abbreviation: BBN
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1597
+    abbreviation: BDS
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1629
+    abbreviation: INN
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1684
+    abbreviation: NC
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1696
+    abbreviation: DS
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1784
+    abbreviation: MSZT
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1803
+    abbreviation: INSO
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2041
+    abbreviation: BPS
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2058
+    abbreviation: ASRO
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2110
+    abbreviation: UNMS SR
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2133
+    abbreviation: CAS
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2139
+    abbreviation: TISI
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2209
+    abbreviation: ISS
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/288025
+    abbreviation: RSB
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/308878
+    abbreviation: O'ZTTSA
+  role: o-member
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iso/1635
+    abbreviation: SAC
+liaisons:
+- target:
+    ref: https://relaton.org/units/iso/48474
+    scheme: iso-reference
+    notation: ISO/TC 43/SC 1
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/48558
+    scheme: iso-reference
+    notation: ISO/TC 43/SC 2
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/50164
+    scheme: iso-reference
+    notation: ISO/TC 82
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/50642
+    scheme: iso-reference
+    notation: ISO/TC 96
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/52172
+    scheme: iso-reference
+    notation: ISO/TC 127
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/52188
+    scheme: iso-reference
+    notation: ISO/TC 127/SC 3
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/54954
+    scheme: iso-reference
+    notation: ISO/TC 214
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/534959
+    scheme: iso-reference
+    notation: ISO/TC 110/SC 4
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/5902445
+    scheme: iso-reference
+    notation: ISO/TC 297
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/6910144
+    scheme: iso-reference
+    notation: ISO/TC 82/SC 8
+  type: committee
+- target:
+    ref: https://relaton.org/orgs/iso/8859
+    notation: CECE
+  type: organizational
+events:
+- type: formation
+  date: '1989-01-01'
+  certainty: stated
+sources:
+- feed: iso-open-data
+  at: '2026-12-06T04:38:51Z'
+  sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'

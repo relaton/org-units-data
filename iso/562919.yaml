@@ -1,0 +1,155 @@
+---
+id: https://relaton.org/units/iso/562919
+sdo:
+  ref: https://www.iso.org
+  name: ISO
+kind:
+  scheme: iso
+  concept: Project committee
+  shared: project-committee
+  duration: time-bound
+identifiers:
+- scheme: iso-reference
+  notation: ISO/PC 245
+  canonical: true
+- scheme: iso-id
+  notation: '562919'
+names:
+- language: en
+  text: Cross-border trade of second-hand goods
+- language: fr
+  text: Commerce frontalier des biens de seconde main
+status:
+- status: active
+  source:
+    feed: iso-open-data
+    at: '2026-12-06T04:38:51Z'
+    sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'
+  certainty: stated
+members:
+- member:
+    ref: https://relaton.org/orgs/iso/1485
+    abbreviation: SABS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1511
+    abbreviation: DIN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1591
+    abbreviation: BBN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1635
+    abbreviation: SAC
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1663
+    abbreviation: KATS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1717
+    abbreviation: UNE
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1844
+    abbreviation: JSMO
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1921
+    abbreviation: MBS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1988
+    abbreviation: NBSM
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2064
+    abbreviation: BSI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2091
+    abbreviation: SLSI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2106
+    abbreviation: SNV
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2120
+    abbreviation: TBS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2176
+    abbreviation: GOST R
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/308866
+    abbreviation: UNBS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1524
+    abbreviation: SA
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1823
+    abbreviation: UNI
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1931
+    abbreviation: IMANOR
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1998
+    abbreviation: NZSO
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2027
+    abbreviation: NEN
+  role: o-member
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iso/1635
+    abbreviation: SAC
+liaisons:
+- target:
+    ref: https://relaton.org/units/iso/53186
+    scheme: iso-reference
+    notation: ISO/TC 154
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/7145156
+    scheme: iso-reference
+    notation: ISO/TC 321
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/7203984
+    scheme: iso-reference
+    notation: ISO/TC 323
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/7314327
+    scheme: iso-reference
+    notation: ISO/TC 324
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/9824329
+    scheme: iso-reference
+    notation: ISO/TC 344
+  type: committee
+- target:
+    ref: https://relaton.org/orgs/iso/10995725
+    notation: ODCCN
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/11949434
+    notation: BIR
+  type: organizational
+events:
+- type: formation
+  date: '2008-05-27'
+  certainty: stated
+sources:
+- feed: iso-open-data
+  at: '2026-12-06T04:38:51Z'
+  sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'

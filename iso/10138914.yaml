@@ -1,0 +1,146 @@
+---
+id: https://relaton.org/units/iso/10138914
+sdo:
+  ref: https://www.iso.org
+  name: ISO
+kind:
+  scheme: iso
+  concept: Joint technical committee
+  shared: joint-technical-committee
+  duration: standing
+identifiers:
+- scheme: iso-reference
+  notation: IEC/ISO JTC 3
+  canonical: true
+- scheme: iso-id
+  notation: '10138914'
+names:
+- language: en
+  text: Quantum technologies
+- language: fr
+  text: Technologies quantiques
+status:
+- status: active
+  source:
+    feed: iso-open-data
+    at: '2026-12-06T04:38:51Z'
+    sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/iec
+    abbreviation: IEC
+- organization:
+    ref: https://relaton.org/orgs/iso
+    abbreviation: ISO
+members:
+- member:
+    ref: https://relaton.org/orgs/iso/2064
+    abbreviation: BSI
+  role: p-member
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iso/2064
+    abbreviation: BSI
+liaisons:
+- target:
+    ref: https://relaton.org/units/iso/45020
+    scheme: iso-reference
+    notation: ISO/IEC JTC 1
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/45072
+    scheme: iso-reference
+    notation: ISO/IEC JTC 1/SC 6
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/45086
+    scheme: iso-reference
+    notation: ISO/IEC JTC 1/SC 7
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/45202
+    scheme: iso-reference
+    notation: ISO/IEC JTC 1/SC 22
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/45306
+    scheme: iso-reference
+    notation: ISO/IEC JTC 1/SC 27
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/53686
+    scheme: iso-reference
+    notation: ISO/TC 172
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/54618
+    scheme: iso-reference
+    notation: ISO/TC 201
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/55106
+    scheme: iso-reference
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/55114
+    scheme: iso-reference
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/55158
+    scheme: iso-reference
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/55212
+    scheme: iso-reference
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/381983
+    scheme: iso-reference
+    notation: ISO/TC 229
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/547654
+    scheme: iso-reference
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/5541446
+    scheme: iso-reference
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/6209572
+    scheme: iso-reference
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/6794475
+    scheme: iso-reference
+    notation: ISO/IEC JTC 1/SC 42
+  type: committee
+- target:
+    ref: https://relaton.org/orgs/iso/3182
+    notation: EC - European Commission
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/9006
+    notation: ETSI
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/9657
+    notation: ITU
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/10147
+    notation: GLOBAL ACI
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/11326
+    notation: IEEE
+  type: organizational
+events:
+- type: formation
+  date: '2024-01-10'
+  certainty: stated
+sources:
+- feed: iso-open-data
+  at: '2026-12-06T04:38:51Z'
+  sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'

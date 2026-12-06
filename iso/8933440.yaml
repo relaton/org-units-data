@@ -1,0 +1,337 @@
+---
+id: https://relaton.org/units/iso/8933440
+sdo:
+  ref: https://www.iso.org
+  name: ISO
+kind:
+  scheme: iso
+  concept: Technical committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: iso-reference
+  notation: ISO/TC 338
+  canonical: true
+- scheme: iso-id
+  notation: '8933440'
+names:
+- language: en
+  text: Menstrual products
+- language: fr
+  text: Produits menstruels
+status:
+- status: active
+  source:
+    feed: iso-open-data
+    at: '2026-12-06T04:38:51Z'
+    sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'
+  certainty: stated
+members:
+- member:
+    ref: https://relaton.org/orgs/iso/1485
+    abbreviation: SABS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1511
+    abbreviation: DIN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1520
+    abbreviation: IRAM
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1524
+    abbreviation: SA
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1529
+    abbreviation: ASI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1561
+    abbreviation: NBN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1569
+    abbreviation: NSI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1579
+    abbreviation: ABNT
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1619
+    abbreviation: SCC
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1635
+    abbreviation: SAC
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1674
+    abbreviation: CODINORM
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1690
+    abbreviation: AZSTAND
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1696
+    abbreviation: DS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1700
+    abbreviation: EOS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1717
+    abbreviation: UNE
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1725
+    abbreviation: IES
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1734
+    abbreviation: SFS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1738
+    abbreviation: AFNOR
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1747
+    abbreviation: GSA
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1794
+    abbreviation: BIS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1803
+    abbreviation: INSO
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1823
+    abbreviation: UNI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1835
+    abbreviation: JISC
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1854
+    abbreviation: KEBS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1921
+    abbreviation: MBS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1982
+    abbreviation: SON
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1988
+    abbreviation: NBSM
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2027
+    abbreviation: NEN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2054
+    abbreviation: IPQ
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2064
+    abbreviation: BSI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2068
+    abbreviation: ASN
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2078
+    abbreviation: SSMO
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2091
+    abbreviation: SLSI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2101
+    abbreviation: SIS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2106
+    abbreviation: SNV
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2120
+    abbreviation: TBS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2176
+    abbreviation: GOST R
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2188
+    abbreviation: ANSI
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/2215
+    abbreviation: ZABS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/288025
+    abbreviation: RSB
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/308829
+    abbreviation: SAZ
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/308866
+    abbreviation: UNBS
+  role: p-member
+- member:
+    ref: https://relaton.org/orgs/iso/1644
+    abbreviation: ICONTEC
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1663
+    abbreviation: KATS
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1711
+    abbreviation: INEN
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1788
+    abbreviation: IST
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1798
+    abbreviation: BSN
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1815
+    abbreviation: NSAI
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1819
+    abbreviation: SII
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1954
+    abbreviation: DGN
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1994
+    abbreviation: SN
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/1998
+    abbreviation: NZSO
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2045
+    abbreviation: PKN
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2058
+    abbreviation: ASRO
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2110
+    abbreviation: UNMS SR
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2133
+    abbreviation: CAS
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/2139
+    abbreviation: TISI
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/308857
+    abbreviation: COSQC
+  role: o-member
+- member:
+    ref: https://relaton.org/orgs/iso/308878
+    abbreviation: O'ZTTSA
+  role: o-member
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iso/2101
+    abbreviation: SIS
+liaisons:
+- target:
+    ref: https://relaton.org/units/iso/48148
+    scheme: iso-reference
+    notation: ISO/TC 38
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/52374
+    scheme: iso-reference
+    notation: ISO/TC 133
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/53290
+    scheme: iso-reference
+    notation: ISO/TC 157
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/53832
+    scheme: iso-reference
+    notation: ISO/TC 173/SC 3
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/54508
+    scheme: iso-reference
+    notation: ISO/TC 194
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/54892
+    scheme: iso-reference
+    notation: ISO/TC 210
+  type: committee
+- target:
+    ref: https://relaton.org/units/iso/4857129
+    scheme: iso-reference
+    notation: ISO/TC 283
+  type: committee
+- target:
+    ref: https://relaton.org/orgs/iso/9022
+    notation: EDANA
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/9323
+    notation: ITC
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/524630
+    notation: INDA
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/534923
+    notation: UNFPA
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/5055067
+    notation: UNOPS
+  type: organizational
+- target:
+    ref: https://relaton.org/orgs/iso/10995725
+    notation: ODCCN
+  type: organizational
+events:
+- type: formation
+  date: '2022-02-28'
+  certainty: stated
+sources:
+- feed: iso-open-data
+  at: '2026-12-06T04:38:51Z'
+  sha256: '07707787ba0426efcdb5f193a727361f154ca395b1b63c474ec41c925d099348'
