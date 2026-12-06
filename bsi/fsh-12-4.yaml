@@ -1,0 +1,25 @@
+---
+id: https://relaton.org/units/bsi/fsh-12-4
+sdo:
+  ref: https://www.bsigroup.com
+  name: BSI
+kind:
+  scheme: bsi
+  concept: Subcommittee / lower tier
+  shared: subcommittee
+  duration: standing
+identifiers:
+- scheme: bsi-committee-reference
+  notation: FSH/12/4
+  canonical: true
+status:
+- status: active
+  valid:
+    from: '2026-12-05'
+  source:
+    feed: org-units-research bsi.md
+    at: '2026-12-05'
+  certainty: inferred
+sources:
+- feed: org-units-research bsi.md
+  at: '2026-12-05'

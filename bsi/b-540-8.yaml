@@ -1,0 +1,33 @@
+---
+id: https://relaton.org/units/bsi/b-540-8
+sdo:
+  ref: https://www.bsigroup.com
+  name: BSI
+kind:
+  scheme: bsi
+  concept: Mirror committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: bsi-committee-reference
+  notation: B/540/8
+  canonical: true
+names:
+- language: en
+  text: Mirror committee for ISO/TC 163
+status:
+- status: active
+  valid:
+    from: '2026-12-05'
+  source:
+    feed: org-units-research bsi.md
+    at: '2026-12-05'
+  certainty: inferred
+liaisons:
+- target:
+    scheme: iso-reference
+    notation: ISO/TC 163
+  type: mirror-of
+sources:
+- feed: org-units-research bsi.md
+  at: '2026-12-05'

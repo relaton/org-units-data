@@ -1,0 +1,311 @@
+---
+id: https://relaton.org/units/bsi/l-1
+sdo:
+  ref: https://www.bsigroup.com
+  name: BSI
+kind:
+  scheme: bsi
+  concept: Coordination committee
+  shared: coordination-committee
+  duration: standing
+identifiers:
+- scheme: bsi-committee-reference
+  notation: L/1
+  canonical: true
+- scheme: bsi-portal-id
+  notation: '50001580'
+names:
+- language: en
+  text: Electrotechnology Technical Advisory Group – (ETAG)
+abbreviations:
+- language: en
+  text: ETAG
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:34:41Z'
+  source:
+    feed: bsi-standardsdevelopment-committee-page
+    page: https://standardsdevelopment.bsigroup.com/committees/50001580
+    at: '2026-12-06T07:34:41Z'
+    sha256: 0f53a2108aa8ed0a660a496f5a127b14b4d0ce816a3c2246e26e81cfea3f01c3
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/bsi/essac
+members:
+- member:
+    name: A M D E A - Association of Manufacturers of Domestic Appliances
+  role: member
+- member:
+    name: B E A M A Limited
+  role: member
+- member:
+    name: British Cables Association
+  role: member
+- member:
+    name: BSI Director of Standards
+  role: member
+- member:
+    name: Consumer and Public Interest Network
+  role: member
+- member:
+    name: DBT - Department for Business and Trade
+  role: member
+- member:
+    name: Electrical Contractors Association
+  role: member
+- member:
+    name: G A M B I C A Association Limited
+  role: member
+- member:
+    name: Huawei Technologies
+  role: member
+- member:
+    name: I E T - Institution of Engineering and Technology
+  role: member
+- member:
+    name: Intertek Group PLC
+  role: member
+- member:
+    name: Lighting Industry Association
+  role: member
+- member:
+    name: National Physical Laboratory
+  role: member
+- member:
+    name: techUK
+  role: member
+- member:
+    name: UK member of ACEA
+  role: member
+posts:
+- role: manager
+- role: chair
+liaisons:
+- target:
+    scheme: bsi-committee-reference
+    notation: AMT/9
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: CH/62
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: CPL/116
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: CPL/34
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: CPL/61
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: DLT/1
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: DS/1
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: EL/1
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: EPL/278
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: EPL/47
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: EPL/76
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: EPL/80
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: EPL/87
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: EXL/23
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: FSS/0
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/10
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/101
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/111
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/20
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/210
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/600
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/603
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/65
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/81
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/86
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GW/1
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: IST/38
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: IST/6
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: JPEL/18
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: JPEL/64
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: JPELD/64
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: NCE/8
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: PEL/114
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: PEL/121
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: Pel/21
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: PEL/23
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: PEL/36
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: PEL/37
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: PEL/42
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: PEL/69
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: PEL/85
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: PEL/99
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: PH/23
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: RHE/24
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: TCT/7
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/15
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: GEL/82
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: L/13
+  type: committee
+- target:
+    scheme: bsi-committee-reference
+    notation: L/6
+  type: committee
+scope:
+- language: en
+  text: 'Reporting to the Electrotechnical Standardization Strategic Advisory Council
+    (ESSAC) and providing advice to BSI management, ETAG has the responsibility to:
+    1. Provide advice on technical policy matters within the International Electrotechnical
+    Commission (IEC), European Committee for Standardization (CENELEC) and nationally
+    on behalf of the UK electrotechnology sector (electrical, electronic, and related
+    technologies). 2. Develop positions and provide policy steer to the UK representatives
+    of the IEC Standardization Management Board (SMB) and Technical Board (BT) on
+    technical management board matters. 3. Propose new fields of technical activity
+    for the UK to submit and lead within the IEC, including joint technical activities
+    with ISO, and CENELEC. 4. Identify technical domains or areas which can be reorganized
+    at the international level to maximise UK participation and ensure a coherent
+    approach for standards-makers and users. 5. Provide advice on nominations and
+    identify experts to participate in subgroup activity under the IEC SMB, such as
+    Ad-hoc Groups, Strategic Groups, Systems Work, Advisory Groups and others as appropriate.
+    6. Advise and support ESSAC on the strategic implications of technical issues.
+    7. Nominate a volunteer to represent the UK on the IEC Standardization Management
+    Board (SMB). 8. Resolve disputes on technical matters between BSI committees in
+    the electrotechnology area where there are conflicts of scope or projects which
+    involve two or more technical committees 9. Advise BSI input on standards development
+    issues raised by electrotechnical BSI committees and act as a co-ordination committee
+    for all electrotechnical committee activity.'
+sources:
+- feed: bsi-standardsdevelopment-committee-page
+  page: https://standardsdevelopment.bsigroup.com/committees/50001580
+  at: '2026-12-06T07:34:41Z'
+  sha256: 0f53a2108aa8ed0a660a496f5a127b14b4d0ce816a3c2246e26e81cfea3f01c3
+- feed: org-units-research bsi.md
+  at: '2026-12-05'
