@@ -21,7 +21,7 @@ status:
   source:
     feed: iec-committee-list
     page: https://www.iec.ch/technical-committees-and-subcommittees
-    at: '2026-12-06T06:13:09Z'
+    at: '2026-12-06T06:33:34Z'
     sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
   certainty: stated
 parents:
@@ -34,5 +34,5 @@ events:
 sources:
 - feed: iec-committee-list
   page: https://www.iec.ch/technical-committees-and-subcommittees
-  at: '2026-12-06T06:13:09Z'
+  at: '2026-12-06T06:33:34Z'
   sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
