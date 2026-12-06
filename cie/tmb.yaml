@@ -1,0 +1,72 @@
+---
+id: https://relaton.org/units/cie/tmb
+sdo:
+  ref: https://www.cie.co.at
+  name: CIE
+  abbreviation: CIE
+kind:
+  scheme: cie
+  concept: Technical Management Board
+  shared: technical-management-board
+  duration: standing
+identifiers:
+- scheme: cie-abbreviation
+  notation: TMB
+names:
+- language: en
+  text: Technical Management Board
+abbreviations:
+- language: en
+  text: TMB
+status:
+- status: active
+  source:
+    feed: cie-web
+    page: https://www.cie.co.at/about-cie/how-it-organized/technical-management-board
+    at: '2026-12-06T07:44:44Z'
+    sha256: 41c85ea9d91a3719e74bcf97d0ff53a8e8e136051885efd9bea960d879f841ea
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/cie/governing-board
+posts:
+- role: vice-president
+  holder:
+    name: Tony Bergen (Australia)
+- role: vice-president
+  holder:
+    name: Peter Thorns (United Kingdom)
+- role: secretary-general
+  holder:
+    name: Diana Wernisch (Austria)
+- role: director
+  holder:
+    name: Kaida Xiao (United Kingdom)
+- role: director
+  holder:
+    name: Dong-Hoon Lee (South Korea)
+- role: director
+  holder:
+    name: Nozomu Yoshizawa (Japan)
+- role: director
+  holder:
+    name: Dionýz Gašparovský (Slovakia)
+- role: director
+  holder:
+    name: Wei Zhang (China)
+- role: director
+  holder:
+    name: Noel Richard (France)
+scope:
+- language: en
+  text: The Technical Management Board (TMB) is coordinating the technical work of
+    the Commission, including the approval of the creation or disbanding of Technical
+    Committees, the approval of the appointment of chairs of Technical Committees
+    and the approval of technical publications. It consists of the Division Directors,
+    the Vice-President Technical, the Vice-President Standards, and the Secretary
+    General (ex-officio) and is chaired by the Vice-President Technical.
+sources:
+- feed: cie-web
+  page: https://www.cie.co.at/about-cie/how-it-organized/technical-management-board
+  at: '2026-12-06T07:44:44Z'
+  sha256: 41c85ea9d91a3719e74bcf97d0ff53a8e8e136051885efd9bea960d879f841ea

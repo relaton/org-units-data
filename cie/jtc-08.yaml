@@ -1,0 +1,44 @@
+---
+id: https://relaton.org/units/cie/jtc-08
+sdo:
+  ref: https://www.cie.co.at
+  name: CIE
+  abbreviation: CIE
+kind:
+  scheme: cie
+  concept: Joint Technical Committee
+  shared: joint-technical-committee
+  duration: time-bound
+identifiers:
+- scheme: cie-jtc
+  notation: JTC 08
+  canonical: true
+names:
+- language: en
+  text: Terminology in light and lighting
+status:
+- status: active
+  source:
+    feed: cie-web
+    page: https://www.cie.co.at/technical-work/division/div1/technical-committees
+    at: '2026-12-06T07:44:51Z'
+    sha256: e31b8436389c990b1913c4e1d3e0f1a9c4418876650d66729578dd755d25266a
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/cie/div-1
+- unit:
+    ref: https://relaton.org/units/cie/div-2
+- unit:
+    ref: https://relaton.org/units/cie/div-3
+- unit:
+    ref: https://relaton.org/units/cie/div-4
+- unit:
+    ref: https://relaton.org/units/cie/div-6
+- unit:
+    ref: https://relaton.org/units/cie/div-8
+sources:
+- feed: cie-web
+  page: https://www.cie.co.at/technical-work/division/div1/technical-committees
+  at: '2026-12-06T07:44:51Z'
+  sha256: e31b8436389c990b1913c4e1d3e0f1a9c4418876650d66729578dd755d25266a

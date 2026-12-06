@@ -1,0 +1,41 @@
+---
+id: https://relaton.org/units/cie/governing-board
+sdo:
+  ref: https://www.cie.co.at
+  name: CIE
+  abbreviation: CIE
+kind:
+  scheme: cie
+  concept: Governing Board
+  shared: governing-board
+  duration: standing
+names:
+- language: en
+  text: CIE Governing Board
+status:
+- status: active
+  source:
+    feed: cie-web
+    page: https://www.cie.co.at/about-cie/how-it-organized
+    at: '2026-12-06T07:44:41Z'
+    sha256: d2001141bc7c76beca5f0ba516c9c88c1a9b38219d6a1d6fe6a07443c2eb820a
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/cie/general-assembly
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/cie
+    name: CIE Central Bureau
+scope:
+- language: en
+  text: Between the meetings of the General Assembly the administrative responsibility
+    and the technical activities are delegated to the CIE Governing Board. This Board
+    consists of the President, the President Elect, Treasurer and Secretary General
+    and an appropriate number of Vice Presidents, and the Division Directors. These
+    officers are elected for a 4 year term by the National Committees (General Assembly).
+sources:
+- feed: cie-web
+  page: https://www.cie.co.at/about-cie/how-it-organized
+  at: '2026-12-06T07:44:41Z'
+  sha256: d2001141bc7c76beca5f0ba516c9c88c1a9b38219d6a1d6fe6a07443c2eb820a

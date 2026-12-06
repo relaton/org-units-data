@@ -1,0 +1,43 @@
+---
+id: https://relaton.org/units/cie/central-bureau
+sdo:
+  ref: https://www.cie.co.at
+  name: CIE
+  abbreviation: CIE
+kind:
+  scheme: cie
+  concept: Central Bureau
+  shared: secretariat
+  duration: standing
+names:
+- language: en
+  text: CIE Central Bureau
+status:
+- status: active
+  source:
+    feed: cie-web
+    page: https://www.cie.co.at/about-cie/how-it-organized
+    at: '2026-12-06T07:44:41Z'
+    sha256: d2001141bc7c76beca5f0ba516c9c88c1a9b38219d6a1d6fe6a07443c2eb820a
+  certainty: inferred
+parents:
+- organization:
+    ref: https://relaton.org/orgs/cie
+    name: CIE
+    abbreviation: CIE
+scope:
+- language: en
+  text: The daily work of the CIE is managed by the staff at the CIE Central Bureau,
+    the headquarters of the CIE which is based in Vienna, Austria. This work encompasses
+    supporting the work of the General Assembly, Governing Board and the Divisions,
+    including the promotion of the CIE, preparation of CIE events, liaison with other
+    organizations (including the ISO and IEC) and the publication of CIE technical
+    work.
+contacts:
+- type: address
+  value: Vienna, Austria
+sources:
+- feed: cie-web
+  page: https://www.cie.co.at/about-cie/how-it-organized
+  at: '2026-12-06T07:44:41Z'
+  sha256: d2001141bc7c76beca5f0ba516c9c88c1a9b38219d6a1d6fe6a07443c2eb820a
