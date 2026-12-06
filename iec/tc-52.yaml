@@ -1,0 +1,50 @@
+---
+id: https://relaton.org/units/iec/tc-52
+sdo:
+  ref: https://www.iec.ch
+  name: IEC
+kind:
+  scheme: iec
+  concept: Technical committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: iec-reference
+  notation: TC 52
+  canonical: true
+names:
+- language: en
+  text: Printed circuits
+status:
+- status: concluded
+  valid:
+    from: '1999-06-14'
+  source:
+    feed: iec-committee-list
+    page: https://www.iec.ch/technical-committees-and-subcommittees
+    at: '2026-12-06T06:13:09Z'
+    sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/iec
+    abbreviation: IEC
+events:
+- type: merger
+  date: '1999-06-14'
+  decidedBy:
+    name: Committee of Action
+    abbreviation: CA
+  decision:
+    identifier: Decision N° 105 taken at the CA of 1999-06-14/15 in Geneva and Decision
+      N° 106/10 taken at the CA of 1999-10-21 in Kyoto
+  successors:
+  - ref: https://relaton.org/units/iec/1286
+    scheme: iec-reference
+    notation: TC 91
+  certainty: stated
+sources:
+- feed: iec-committee-list
+  page: https://www.iec.ch/technical-committees-and-subcommittees
+  at: '2026-12-06T06:13:09Z'
+  sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777

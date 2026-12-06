@@ -1,0 +1,43 @@
+---
+id: https://relaton.org/units/cen/6359
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: Technical Committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: cen-reference
+  notation: ECISS/TC 22
+  canonical: true
+- scheme: cen-org-id
+  notation: '6359'
+names:
+- language: en
+  text: Steels for pressure purposes - Qualities
+status:
+- status: replaced
+  valid:
+    from: '2010-04-20'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: replacement
+  date: '2010-04-20'
+  decision:
+    identifier: "2010-04-20 EMA: ECISS/TC 22 became ECISS/TC 107 following the restructuration.\r\n\r\nMr. Aloys Hocké accepted as Chairperson on 2008-04-09. (Res. 7/2008)"
+  successors:
+  - scheme: cen-reference
+    notation: ECISS/TC 107
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

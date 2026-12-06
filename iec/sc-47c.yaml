@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/iec/sc-47c
+sdo:
+  ref: https://www.iec.ch
+  name: IEC
+kind:
+  scheme: iec
+  concept: Subcommittee
+  shared: subcommittee
+  duration: standing
+identifiers:
+- scheme: iec-reference
+  notation: SC 47C
+  canonical: true
+names:
+- language: en
+  text: Optoelectronic, display and imaging devices
+status:
+- status: replaced
+  source:
+    feed: iec-committee-list
+    page: https://www.iec.ch/technical-committees-and-subcommittees
+    at: '2026-12-06T06:13:09Z'
+    sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/iec/1251
+    scheme: iec-reference
+    notation: TC 47
+events:
+- type: replacement
+  successors:
+  - ref: https://relaton.org/units/iec/1313
+    scheme: iec-reference
+    notation: TC 110
+  certainty: stated
+sources:
+- feed: iec-committee-list
+  page: https://www.iec.ch/technical-committees-and-subcommittees
+  at: '2026-12-06T06:13:09Z'
+  sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777

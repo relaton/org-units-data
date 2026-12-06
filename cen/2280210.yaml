@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/cen/2280210
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: CEN Workshop
+  shared: workshop
+  duration: time-bound
+identifiers:
+- scheme: cen-reference
+  notation: CEN/WS 087
+  canonical: true
+- scheme: cen-org-id
+  notation: '2280210'
+names:
+- language: en
+  text: Novel methods for isolating wear particles from joint replacements and related
+    devices and for evaluating their biological impact in vitro
+status:
+- status: concluded
+  valid:
+    from: '2017-05-09'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: conclusion
+  date: '2017-05-09'
+  decision:
+    identifier: '2017-05-09: Mrs Burman added as secretary on PM request to dataservice
+      on 2017-05-08.'
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

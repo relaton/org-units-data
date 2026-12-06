@@ -1,0 +1,38 @@
+---
+id: https://relaton.org/units/cen/6328
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: SS
+identifiers:
+- scheme: cen-reference
+  notation: CEN/SS H99
+  canonical: true
+- scheme: cen-org-id
+  notation: '6328'
+names:
+- language: en
+  text: Products for household and leisure use - Undetermined
+status:
+- status: concluded
+  valid:
+    from: '2025-11-07'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: conclusion
+  date: '2025-11-07'
+  decision:
+    identifier: "2025-11-07: CEN/SS H99 disbanded further to TGG 1 decision taken on 2025-07-01: disband those CEN/Subsectors with no active publications nor WIs\r\n\r\nChairman appointment by Res 1 of CEN/BT/TF 165. Start Date: 2004-04-21 . End\r\nDate: 2007-04-21. (Note by STDSUP, 2004-05-06)'"
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

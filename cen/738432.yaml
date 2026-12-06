@@ -1,0 +1,51 @@
+---
+id: https://relaton.org/units/cen/738432
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: Joint Working Group (JWG)
+  shared: working-group
+  duration: time-bound
+identifiers:
+- scheme: cen-reference
+  notation: CEN/CLC/JWG 3
+  canonical: true
+- scheme: cen-org-id
+  notation: '738432'
+names:
+- language: en
+  text: Energy Management and related services - General requirements and qualification
+    procedures
+status:
+- status: replaced
+  valid:
+    from: '2017-09-12'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/cen
+    abbreviation: CEN
+- organization:
+    ref: https://relaton.org/orgs/clc
+    abbreviation: CLC
+events:
+- type: replacement
+  date: '2017-09-12'
+  decision:
+    identifier: "2017-09-12 GVN: disbanded and covered by CEN/CLC/TC 14/WG 2\r\n\r\n2009-12-04: OD JWG to replace TF 189\r\n2009-12-11: OD Conversion of CEN/CLC Task Force 189 and 190 into CEN/CLC Joint Working Groups authorized by JPG meeting of 2009-12-10\r\n2011-01-24 GVN: Scope retrieved from CELIS added"
+  successors:
+  - scheme: cen-reference
+    notation: CEN/CLC/TC 14/WG 2
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

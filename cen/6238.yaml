@@ -1,0 +1,41 @@
+---
+id: https://relaton.org/units/cen/6238
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: Technical Committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: cen-reference
+  notation: CEN/TC 257
+  canonical: true
+- scheme: cen-org-id
+  notation: '6238'
+names:
+- language: en
+  text: Symbols and information provided with medical devices and nomenclature for
+    regulatory data exchange
+status:
+- status: concluded
+  valid:
+    from: '2007-03-15'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: conclusion
+  date: '2007-03-15'
+  decision:
+    identifier: "20070321 Disbanded following the creation of CEN/CLC/TC 3 by JPG decision 2007-03-15.\r\nReallocation of TC Secretariat from SFS to NEN per CEN/BT resolution C023/2006.\r\n2004-10-29, CEN/TC 257 resolution 5/2004 reappoints Mr Reinikainen as Chairman (MHT)"
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

@@ -1,0 +1,44 @@
+---
+id: https://relaton.org/units/iec/tc-41
+sdo:
+  ref: https://www.iec.ch
+  name: IEC
+kind:
+  scheme: iec
+  concept: Technical committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: iec-reference
+  notation: TC 41
+  canonical: true
+names:
+- language: en
+  text: Electrical relays
+status:
+- status: concluded
+  source:
+    feed: iec-committee-list
+    page: https://www.iec.ch/technical-committees-and-subcommittees
+    at: '2026-12-06T06:13:09Z'
+    sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/iec
+    abbreviation: IEC
+events:
+- type: conclusion
+  successors:
+  - ref: https://relaton.org/units/iec/1289
+    scheme: iec-reference
+    notation: TC 94
+  - ref: https://relaton.org/units/iec/1291
+    scheme: iec-reference
+    notation: TC 95
+  certainty: stated
+sources:
+- feed: iec-committee-list
+  page: https://www.iec.ch/technical-committees-and-subcommittees
+  at: '2026-12-06T06:13:09Z'
+  sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777

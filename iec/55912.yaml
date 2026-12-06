@@ -1,0 +1,37 @@
+---
+id: https://relaton.org/units/iec/55912
+sdo:
+  ref: https://www.iec.ch
+  name: IEC
+kind:
+  scheme: iec
+  concept: Project committee
+  shared: project-committee
+  duration: time-bound
+identifiers:
+- scheme: iec-reference
+  notation: PC 133
+  canonical: true
+- scheme: iec-org-id
+  notation: '55912'
+names:
+- language: en
+  text: Measurement and computational methodologies for antenna characterization and
+    data representation
+status:
+- status: active
+  source:
+    feed: iec-committee-list
+    page: https://www.iec.ch/technical-committees-and-subcommittees
+    at: '2026-12-06T06:13:09Z'
+    sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/iec
+    abbreviation: IEC
+sources:
+- feed: iec-committee-list
+  page: https://www.iec.ch/technical-committees-and-subcommittees
+  at: '2026-12-06T06:13:09Z'
+  sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777

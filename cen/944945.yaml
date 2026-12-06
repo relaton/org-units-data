@@ -1,0 +1,40 @@
+---
+id: https://relaton.org/units/cen/944945
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: CEN Workshop
+  shared: workshop
+  duration: time-bound
+identifiers:
+- scheme: cen-reference
+  notation: CEN/WS eBIZ
+  canonical: true
+- scheme: cen-org-id
+  notation: '944945'
+names:
+- language: en
+  text: eBusiness in the fashion industry, textile, clothing and footwear
+status:
+- status: concluded
+  valid:
+    from: '2013-08-13'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: conclusion
+  date: '2013-08-13'
+  decision:
+    identifier: "2013-08-13 EMA: WS disbanded following e-mail from KK sent to dataservice on 2013-08-13.\r\n\r\n2013-06-19 LVO: Mr Postigo added as Secretary following e-mail of AENOR sent to dataservice on 2013-06-18.\r\n\r\n2012-04-05 EMA: WS created following e-mail from KK sent to dataservice on 2012-04-04."
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

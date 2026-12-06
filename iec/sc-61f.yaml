@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/iec/sc-61f
+sdo:
+  ref: https://www.iec.ch
+  name: IEC
+kind:
+  scheme: iec
+  concept: Subcommittee
+  shared: subcommittee
+  duration: standing
+identifiers:
+- scheme: iec-reference
+  notation: SC 61F
+  canonical: true
+names:
+- language: en
+  text: Safety of hand-held motor-operated electric tools
+status:
+- status: replaced
+  source:
+    feed: iec-committee-list
+    page: https://www.iec.ch/technical-committees-and-subcommittees
+    at: '2026-12-06T06:13:09Z'
+    sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/iec/1236
+    scheme: iec-reference
+    notation: TC 61
+events:
+- type: replacement
+  successors:
+  - ref: https://relaton.org/units/iec/4112
+    scheme: iec-reference
+    notation: TC 116
+  certainty: stated
+sources:
+- feed: iec-committee-list
+  page: https://www.iec.ch/technical-committees-and-subcommittees
+  at: '2026-12-06T06:13:09Z'
+  sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777

@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/iec/ta-14
+sdo:
+  ref: https://www.iec.ch
+  name: IEC
+kind:
+  scheme: iec
+  concept: Technical Area
+  shared: technical-area
+  duration: standing
+identifiers:
+- scheme: iec-reference
+  notation: TA 14
+  canonical: true
+names:
+- language: en
+  text: Interfaces and methods of measurement for personal computing equipment
+status:
+- status: concluded
+  source:
+    feed: iec-committee-list
+    page: https://www.iec.ch/technical-committees-and-subcommittees
+    at: '2026-12-06T06:13:09Z'
+    sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/iec/1297
+    scheme: iec-reference
+    notation: TC 100
+events:
+- type: conclusion
+  successors:
+  - ref: https://relaton.org/units/iec/1297
+    scheme: iec-reference
+    notation: TC 100
+  certainty: stated
+sources:
+- feed: iec-committee-list
+  page: https://www.iec.ch/technical-committees-and-subcommittees
+  at: '2026-12-06T06:13:09Z'
+  sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
