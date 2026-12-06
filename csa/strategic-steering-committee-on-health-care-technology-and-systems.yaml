@@ -1,0 +1,33 @@
+---
+id: https://relaton.org/units/csa/strategic-steering-committee-on-health-care-technology-and-systems
+sdo:
+  ref: https://www.csagroup.org
+  name: CSA Group
+kind:
+  scheme: csa
+  concept: Strategic Steering Committee
+  shared: steering-committee
+  duration: standing
+identifiers:
+- scheme: csa-committee-name
+  notation: Strategic Steering Committee on Health Care Technology and Systems
+names:
+- language: en
+  text: Strategic Steering Committee on Health Care Technology and Systems
+- language: fr
+  text: Comité directeur stratégique sur la technologie des soins de santé
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:52:08Z'
+  source:
+    feed: csa-scc-standardsdb-record
+    page: https://scc-ccn.ca/standardsdb/standards/4027804
+    at: '2026-12-06T07:52:08Z'
+    sha256: aa8f637ca2d2ba0e8b97a871ba5a6371631acbbd4d3da26650027c1a5f1389b0
+  certainty: inferred
+sources:
+- feed: csa-scc-standardsdb-record
+  page: https://scc-ccn.ca/standardsdb/standards/4027804
+  at: '2026-12-06T07:52:08Z'
+  sha256: aa8f637ca2d2ba0e8b97a871ba5a6371631acbbd4d3da26650027c1a5f1389b0
