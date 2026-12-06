@@ -18,7 +18,7 @@ status:
     from: '2026-12-05'
   source:
     feed: org-units-research bsi.md
-    page: "/Users/mulgogi/src/mn/mn-samples-bsi/sources.mnconvert/standards/bs-6004-2012/document.adoc"
+    page: "https://github.com/metanorma/mn-samples-bsi/blob/main/sources.mnconvert/standards/bs-6004-2012/document.adoc"
     at: '2026-12-05'
   certainty: inferred
 parents:
@@ -26,5 +26,5 @@ parents:
     ref: https://relaton.org/units/bsi/gel-20
 sources:
 - feed: org-units-research bsi.md
-  page: "/Users/mulgogi/src/mn/mn-samples-bsi/sources.mnconvert/standards/bs-6004-2012/document.adoc"
+  page: "https://github.com/metanorma/mn-samples-bsi/blob/main/sources.mnconvert/standards/bs-6004-2012/document.adoc"
   at: '2026-12-05'

@@ -14,7 +14,7 @@ identifiers:
   canonical: true
 charter:
   document:
-    ref: "/Users/mulgogi/src/calconnect/VCARD/pc-qr-charter.txt"
+    ref: "https://github.com/CalConnect/VCARD/blob/main/pc-qr-charter.txt"
     identifier: pc-qr-charter
 sources:
 - feed: org-units-research calconnect.md
