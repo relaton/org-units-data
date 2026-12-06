@@ -13,6 +13,18 @@ itu-t/<slug>.yaml          two registers of one body: the sectors state their
 itu-r/<slug>.yaml          structure on different pages, one directory each
 3gpp/<acronym>.yaml
 ogc/<slug>.yaml
+iho/<slug>.yaml            the bodies that publish no register: the units read
+iala/<slug>.yaml           from the pages the body publishes, one directory per body
+wmo/<slug>.yaml
+cie/<slug>.yaml
+bipm/<slug>.yaml
+oiml/<slug>.yaml
+sac/<slug>.yaml
+jisc/<name>.yaml           JISC publishes no identifier scheme: the key is the name
+bsi/<reference slug>.yaml
+nist/<slug>.yaml
+csa/<slug>.yaml
+calconnect/<slug>.yaml
 readings/3gpp/             the page readings a register was generated from, where the body publishes no data feed
 ```
 
@@ -28,6 +40,8 @@ rake "org:parse:ietf[,,ietf]"
 ```
 
 Each task reads the published feed, takes the previous snapshot from the directory it writes, and writes one file per unit. The first argument is the feed (the published one by default), the second the directory of the previous snapshot.
+
+The bodies that publish no register are read from the pages they publish instead, and the register is kept with those readings under `readings/<body>/`: every fact carries the page it was read from with the fetch time and the digest of the saved copy, and a fact that rests on the per-body research alone (a reference only the body's documents print, a charter kept in the body's own repository) names the research file as its feed, dated when the research read it. No fact is recorded that the research file marks as not established.
 
 ## Snapshot rule
 
@@ -45,8 +59,22 @@ A unit present in the previous snapshot and absent from the new one keeps its re
 | OGC | 97 | the standards working group and domain working group registers and the two area taxonomies of the WordPress REST API, read live (62 and 35 records); the state, the vote and the roster are not published as data and are stated by the procedures' default, with the certainty `inferred` | 2026-12-06 | 1856b44921 |
 | ITU-T | 230 | the structure ITU publishes per study period: the study groups pages of the two periods the lists application serves and their structure and management lists, the focus groups pages (in operation and concluded), the two pages that state the mergers, read live: 19 study groups, 40 working parties, 154 questions, 15 focus groups, TSAG and SCV | 2026-12-06T07:14:58Z | 0db2928c69 |
 | ITU-R | 54 | the study groups page of study period 2023-2027, the page of each of its six study groups (21 working parties), the joint task groups and the Disbanded Groups page, read live; the leadership query answers a plain fetch with an access-policy page, so the register carries no post | 2026-12-06T07:16:06Z | 0db2928c69 |
+| IHO | 51 | the IHO site read live (38 pages) and the relaton-iho data file for the facts no page states: the Assembly, Council, IRCC, HSSC, the regional hydrographic commissions, the working groups and the project teams | 2026-12-06T07:40:45Z | 0db2928c69 |
+| IALA | 16 | the IALA site read live (7 pages): the General Assembly, Council, the technical committees, the working groups and the task forces | 2026-12-06T07:43:42Z | 0db2928c69 |
+| WMO | 44 | the WMO site read live (6 pages): the Congress, Executive Council, Bureau, the regional associations, the two technical commissions with their standing committees and expert teams | 2026-12-06T07:44:15Z | 0db2928c69 |
+| CIE | 32 | the CIE site read live (6 pages): the General Assembly, Governing Board, Technical Management Board, divisions, technical committees and reporterships | 2026-12-06T07:44:53Z | 0db2928c69 |
+| BIPM | 30 | the BIPM site read live (15 pages): the CGPM, the CIPM and its sub-committees, the ten consultative committees with their working groups and the joint committees; the CCDS to CCTF renaming of 1997 is one unit | 2026-12-06T07:40:16Z | 0db2928c69 |
+| OIML | 119 | the OIML site read live (7 pages): the Conference, CIML, Presidential Council, BIML, the OIML-CS bodies and the whole TC/SC/PG tree, notations kept whole (TC8/SC1/p12) | 2026-12-06T07:47:10Z | 0db2928c69 |
+| SAC | 12 | the SAC site and the Measures read live (3 pages): the national technical committees and subcommittees, with the five-year term of the Measures as the period of each assignment | 2026-12-06T07:52:08Z | 0db2928c69 |
+| JISC | 8 | the METI and JSA pages read live (4 pages): the council, its divisions and expert committees, keyed by their Japanese names because JISC publishes no identifier scheme | 2026-12-06T07:50:04Z | 0db2928c69 |
+| BSI | 26 | the BSI committee pages read live (5 pages); 20 records carry the reference and the research-file source alone, because the page or the reference is printed only on BSI documents | 2026-12-06T07:35:20Z | 0db2928c69 |
+| NIST | 47 | the NIST organization pages read live (3 pages): laboratories, divisions and offices | 2026-12-06T07:38:39Z | 0db2928c69 |
+| CSA | 5 | the CSA Group fact sheet and the SCC pages, read through a reader service (3 pages) because a direct request answers 403 | 2026-12-06T07:58:26Z | 0db2928c69 |
+| CalConnect | 34 | the CalConnect site read live (6 pages): the technical and provisional committees with their charter dates | 2026-12-06T07:53:53Z | 0db2928c69 |
 
 The text of a record is the text of the feed as published: a title a body publishes between quotation marks is carried between quotation marks.
+
+This snapshot holds **4,442 records**: the feeds and registers of six bodies, ITU's two sectors, and the twelve bodies that publish no register.
 
 One kind is reported by its records rather than guessed: `CEN/SS nnn` (105 records), because the expansion of SS is not established. A reported kind is a finding about the register, not an error in the record.
 
@@ -58,4 +86,6 @@ One record per unit, also for a unit with several parents (CIE `JTC 08` has six;
 
 ## Adding a body
 
-A parser in relaton/relaton (`lib/relaton/org/parsers/<body>.rb`, a rake task, specs against real fixtures) and a directory here, generated by the task. The register of a body is added when its parser is merged; the bodies planned are listed in relaton/relaton#671 to #678.
+For a body that publishes a register: a parser in relaton/relaton (`lib/relaton/org/parsers/<body>.rb`, a rake task, specs against real fixtures) and a directory here, generated by the task. The register of a body is added when its parser is merged; the bodies planned are listed in relaton/relaton#671 to #678.
+
+For a body that publishes no register: no parser and no task — the register is read from the pages the body publishes, kept with its readings under `readings/<body>/`, and every record names the page or the research file each fact rests on (relaton/relaton#678).
