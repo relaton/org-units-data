@@ -1,0 +1,30 @@
+---
+id: https://relaton.org/units/wmo/mg-sercom
+sdo:
+  ref: https://wmo.int
+  name: World Meteorological Organization
+  abbreviation: WMO
+kind:
+  scheme: wmo
+  concept: Management Group
+  shared: management-group
+  duration: standing
+names:
+- language: en
+  text: SERCOM Management Group
+status:
+- status: active
+  source:
+    feed: wmo-web
+    page: https://community.wmo.int/site/knowledge-hub/governance/sercom
+    at: '2026-12-06T07:44:11Z'
+    sha256: 7ff2024822ebffb866d4d3d788a7b4c32b521d33c98a4229a8b837d4221682f0
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/wmo/sercom
+sources:
+- feed: wmo-web
+  page: https://community.wmo.int/site/knowledge-hub/governance/sercom
+  at: '2026-12-06T07:44:11Z'
+  sha256: 7ff2024822ebffb866d4d3d788a7b4c32b521d33c98a4229a8b837d4221682f0

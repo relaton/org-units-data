@@ -1,0 +1,37 @@
+---
+id: https://relaton.org/units/wmo/bureau
+sdo:
+  ref: https://wmo.int
+  name: World Meteorological Organization
+  abbreviation: WMO
+kind:
+  scheme: wmo
+  concept: Bureau
+  shared: bureau
+  duration: standing
+names:
+- language: en
+  text: Bureau
+status:
+- status: active
+  source:
+    feed: wmo-web
+    page: https://wmo.int/about-us/governance
+    at: '2026-12-06T07:43:59Z'
+    sha256: 0fb97af305ccfc6dfa6ae55deb2d87376f3e539c5a5376dfdc32e76623d848e5
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/wmo/congress
+scope:
+- language: en
+  text: Together, the Officers and the Secretary-General form the Bureau, an informal
+    consultative mechanism. Its primary role is planning, organization and coordination
+    of the work of Congress and the Executive Council; it also reviews the implementation
+    of the directives of Congress and the Executive Council. Meetings of the Bureau
+    are normally held twice a year.
+sources:
+- feed: wmo-web
+  page: https://wmo.int/about-us/governance
+  at: '2026-12-06T07:43:59Z'
+  sha256: 0fb97af305ccfc6dfa6ae55deb2d87376f3e539c5a5376dfdc32e76623d848e5

@@ -1,0 +1,36 @@
+---
+id: https://relaton.org/units/wmo/wcrp
+sdo:
+  ref: https://wmo.int
+  name: World Meteorological Organization
+  abbreviation: WMO
+kind:
+  scheme: wmo
+  concept: Affiliated Research Programme
+  shared: program
+  duration: standing
+identifiers:
+- scheme: wmo-abbreviation
+  notation: WCRP
+names:
+- language: en
+  text: World Climate Research Programme
+abbreviations:
+- language: en
+  text: WCRP
+status:
+- status: active
+  source:
+    feed: wmo-web
+    page: https://community.wmo.int/site/knowledge-hub/governance/research-board
+    at: '2026-12-06T07:44:15Z'
+    sha256: 743e5f87040b9f122660d4ca619a214894563f8a8aca488b835997841a1ec2a7
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/wmo/research-board
+sources:
+- feed: wmo-web
+  page: https://community.wmo.int/site/knowledge-hub/governance/research-board
+  at: '2026-12-06T07:44:15Z'
+  sha256: 743e5f87040b9f122660d4ca619a214894563f8a8aca488b835997841a1ec2a7

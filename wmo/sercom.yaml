@@ -1,0 +1,57 @@
+---
+id: https://relaton.org/units/wmo/sercom
+sdo:
+  ref: https://wmo.int
+  name: World Meteorological Organization
+  abbreviation: WMO
+kind:
+  scheme: wmo
+  concept: Technical Commission
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: wmo-abbreviation
+  notation: SERCOM
+  canonical: true
+names:
+- language: en
+  text: Commission for Weather, Climate, Hydrological, Marine, and Related Environmental
+    Services and Applications
+- language: en
+  text: Services Commission
+abbreviations:
+- language: en
+  text: SERCOM
+status:
+- status: active
+  source:
+    feed: wmo-web
+    page: https://community.wmo.int/site/knowledge-hub/governance/sercom
+    at: '2026-12-06T07:44:11Z'
+    sha256: 7ff2024822ebffb866d4d3d788a7b4c32b521d33c98a4229a8b837d4221682f0
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/wmo/congress
+scope:
+- language: en
+  text: SERCOM supports the WMO Strategic Plan by developing and implementing globally
+    harmonized services and applications related to weather, climate, hydrological,
+    marine, cryosphere, and environmental services. The Commission is composed of
+    technical experts designated by WMO Members; the members of the Commission elect
+    its president and vice-president over a four-year term of service.
+events:
+- type: formation
+  date: '2019'
+  decidedBy:
+    name: eighteenth World Meteorological Congress
+  certainty: stated
+sources:
+- feed: wmo-web
+  page: https://community.wmo.int/site/knowledge-hub/governance/sercom
+  at: '2026-12-06T07:44:11Z'
+  sha256: 7ff2024822ebffb866d4d3d788a7b4c32b521d33c98a4229a8b837d4221682f0
+- feed: wmo-web
+  page: https://wmo.int/main-bodies/services-commission-sercom
+  at: '2026-12-06T07:44:04Z'
+  sha256: 3d7bfc988b78671b7661c3ccaa8125c86a576ace283ab483c81d81c5b13f2c46
