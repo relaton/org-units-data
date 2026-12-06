@@ -1,0 +1,39 @@
+---
+id: https://relaton.org/units/iala/pap
+sdo:
+  ref: https://www.iala.int
+  name: International Organization for Marine Aids to Navigation
+  abbreviation: IALA
+kind:
+  scheme: iala
+  concept: Policy Advisory Panel
+  shared: policy-advisory-panel
+  duration: standing
+identifiers:
+- scheme: iala-abbreviation
+  notation: PAP
+  canonical: true
+names:
+- language: en
+  text: Policy Advisory Panel
+abbreviations:
+- language: en
+  text: PAP
+status:
+- status: active
+  source:
+    feed: iala-web
+    page: https://www.iala.int/about-iala/committees/arm
+    at: '2026-12-06T07:43:37Z'
+    sha256: ff2a261cf399f5daca0607c8144db408c34b118030bbc0d9296f71dd8b1f35d0
+  certainty: inferred
+scope:
+- language: en
+  text: The Committee works to a Work Programme which has been agreed by the PAP (Policy
+    Advisory Panel), and the Committee's progress with its work and achievement of
+    its deliverables is reported to PAP and Council at regular intervals.
+sources:
+- feed: iala-web
+  page: https://www.iala.int/about-iala/committees/arm
+  at: '2026-12-06T07:43:37Z'
+  sha256: ff2a261cf399f5daca0607c8144db408c34b118030bbc0d9296f71dd8b1f35d0

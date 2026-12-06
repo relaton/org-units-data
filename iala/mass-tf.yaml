@@ -1,0 +1,31 @@
+---
+id: https://relaton.org/units/iala/mass-tf
+sdo:
+  ref: https://www.iala.int
+  name: International Organization for Marine Aids to Navigation
+  abbreviation: IALA
+kind:
+  scheme: iala
+  concept: Task Force
+  shared: task-group
+  duration: time-bound
+identifiers:
+- scheme: iala-abbreviation
+  notation: MASS-TF
+  canonical: true
+abbreviations:
+- language: en
+  text: MASS-TF
+status:
+- status: active
+  source:
+    feed: iala-web
+    page: https://www.iala.int/committee-dashboards/committee-structure
+    at: '2026-12-06T07:43:31Z'
+    sha256: d66200414c9b6d6b1e86e528e92a21e9fd497d8c1482a6518b7f39905974aade
+  certainty: inferred
+sources:
+- feed: iala-web
+  page: https://www.iala.int/committee-dashboards/committee-structure
+  at: '2026-12-06T07:43:31Z'
+  sha256: d66200414c9b6d6b1e86e528e92a21e9fd497d8c1482a6518b7f39905974aade

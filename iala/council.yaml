@@ -1,0 +1,127 @@
+---
+id: https://relaton.org/units/iala/council
+sdo:
+  ref: https://www.iala.int
+  name: International Organization for Marine Aids to Navigation
+  abbreviation: IALA
+kind:
+  scheme: iala
+  concept: Council
+  shared: council
+  duration: standing
+identifiers:
+- scheme: iala-abbreviation
+  notation: Council
+  canonical: true
+names:
+- language: en
+  text: IALA Council
+status:
+- status: active
+  source:
+    feed: iala-web
+    page: https://www.iala.int/about-iala/council
+    at: '2026-12-06T07:43:29Z'
+    sha256: '097917159f6a298354c0a294fbb2315baaefd38fab6a62ac3bd617715fc77240'
+  certainty: inferred
+parents:
+- organization:
+    ref: https://relaton.org/orgs/iala
+    name: International Organization for Marine Aids to Navigation
+    abbreviation: IALA
+members:
+- member:
+    name: Albania
+  role: member
+- member:
+    name: Australia
+  role: member
+- member:
+    name: Belgium
+  role: member
+- member:
+    name: Brazil
+  role: member
+- member:
+    name: Canada
+  role: member
+- member:
+    name: Chile
+  role: member
+- member:
+    name: People's Republic of China
+  role: member
+- member:
+    name: Croatia
+  role: member
+- member:
+    name: Denmark
+  role: member
+- member:
+    name: Finland
+  role: member
+- member:
+    name: France
+  role: member
+- member:
+    name: Germany
+  role: member
+- member:
+    name: India
+  role: member
+- member:
+    name: Ireland
+  role: member
+- member:
+    name: Japan
+  role: member
+- member:
+    name: Republic of Korea
+  role: member
+- member:
+    name: Malaysia
+  role: member
+- member:
+    name: The Netherlands
+  role: member
+- member:
+    name: Norway
+  role: member
+- member:
+    name: Romania
+  role: member
+- member:
+    name: Singapore
+  role: member
+- member:
+    name: Spain
+  role: member
+- member:
+    name: Sweden
+  role: member
+- member:
+    name: Türkiye
+  role: member
+- member:
+    name: United Kingdom
+  role: member
+posts:
+- role: president
+  holder:
+    name: Marine Aids to Navigation Center “Almirante Moraes Rego” (Brazil)
+- role: vice-president
+  holder:
+    name: Directorate General of Lighthouses and Lightships (India)
+- role: treasurer
+  holder:
+    name: Trinity House (United Kingdom)
+scope:
+- language: en
+  text: The Council is the governing body of IALA, comprising 23 elected members,
+    a President and a Vice President. The Council is elected by the Member States
+    of the Organization during a General Assembly and meets twice a year.
+sources:
+- feed: iala-web
+  page: https://www.iala.int/about-iala/council
+  at: '2026-12-06T07:43:29Z'
+  sha256: '097917159f6a298354c0a294fbb2315baaefd38fab6a62ac3bd617715fc77240'

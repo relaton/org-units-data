@@ -1,0 +1,37 @@
+---
+id: https://relaton.org/units/iala/eng-wg1
+sdo:
+  ref: https://www.iala.int
+  name: International Organization for Marine Aids to Navigation
+  abbreviation: IALA
+kind:
+  scheme: iala
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: iala-working-group
+  notation: ENG/WG1
+  canonical: false
+names:
+- language: en
+  text: Physical AtoN
+abbreviations:
+- language: en
+  text: WG1
+status:
+- status: active
+  source:
+    feed: iala-web
+    page: https://www.iala.int/about-iala/committees/eng
+    at: '2026-12-06T07:43:40Z'
+    sha256: 47e7021bee56f83f912f19df9b835910572398ea8f61bfd605f868d13671d521
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iala/eng
+sources:
+- feed: iala-web
+  page: https://www.iala.int/about-iala/committees/eng
+  at: '2026-12-06T07:43:40Z'
+  sha256: 47e7021bee56f83f912f19df9b835910572398ea8f61bfd605f868d13671d521
