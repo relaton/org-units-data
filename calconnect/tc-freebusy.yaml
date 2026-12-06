@@ -1,0 +1,60 @@
+---
+id: https://relaton.org/units/calconnect/tc-freebusy
+sdo:
+  ref: https://www.calconnect.org
+  name: CalConnect
+kind:
+  scheme: calconnect
+  concept: Technical Committee
+  shared: technical-committee
+  duration: time-bound
+identifiers:
+- scheme: calconnect
+  notation: TC-FREEBUSY
+  canonical: true
+names:
+- language: en
+  text: FREEBUSY Technical Committee
+abbreviations:
+- language: en
+  text: TC-FREEBUSY
+status:
+- status: concluded
+  valid:
+    from: '2017'
+  source:
+    feed: calconnect-closed-tcs-page
+    page: https://www.calconnect.org/about/technical-committees/closed-tcs/
+    at: '2026-12-06T07:53:52Z'
+    sha256: 2c901cab12afc5c59732970148e5b3f0a8748e0cfaf30f483af9795898b86bff
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/calconnect/tcc
+scope:
+- language: en
+  text: The FREEBUSY Technical Committee was originally chartered to collaborate with
+    The Open Group on their "Federated FREEBUSY Vendor Challenge", to produce a working,
+    standards-based solution, using current products, to the problem of determining
+    a mutually agreeable time for online meetings spanning many timezones. This concentrated
+    on the delivery of freebusy information across platforms and systems. Subsequent
+    experience demonstrated that freebusy information is inadequate for this purpose
+    and the committee concentrated on other solutions, such as identifying available
+    times through VAVAILABILITY and a standardization of the popular consensus scheduling
+    approach taken by services such as Doodle and Timetrade, in order to integrate
+    those capabilities into mainstream calendaring and scheduling and enable interoperability.
+    TC-FREEBUSY was closed in 2017 and responsibility for its outstanding specification
+    (VPOLL) transferred to the new TC-CALENDAR.
+events:
+- type: replacement
+  date: '2017'
+  successors:
+  - ref: https://relaton.org/units/calconnect/tc-calendar
+  certainty: stated
+sources:
+- feed: calconnect-closed-tcs-page
+  page: https://www.calconnect.org/about/technical-committees/closed-tcs/
+  at: '2026-12-06T07:53:52Z'
+  sha256: 2c901cab12afc5c59732970148e5b3f0a8748e0cfaf30f483af9795898b86bff
+- feed: org-units-research calconnect.md
+  at: '2026-12-05'

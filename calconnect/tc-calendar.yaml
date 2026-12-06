@@ -1,0 +1,57 @@
+---
+id: https://relaton.org/units/calconnect/tc-calendar
+sdo:
+  ref: https://www.calconnect.org
+  name: CalConnect
+kind:
+  scheme: calconnect
+  concept: Technical Committee
+  shared: technical-committee
+  duration: time-bound
+identifiers:
+- scheme: calconnect
+  notation: TC-CALENDAR
+  canonical: true
+names:
+- language: en
+  text: Calendar improvements and extensions
+abbreviations:
+- language: en
+  text: TC-CALENDAR
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:53:51Z'
+  source:
+    feed: calconnect-technical-committees-page
+    page: https://www.calconnect.org/about/technical-committees/
+    at: '2026-12-06T07:53:51Z'
+    sha256: 436fef847e299250b3b7f1919a22a8a265bf6688bcf11f5555ee947325cb1fed
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/calconnect/tcc
+charter:
+  document:
+    ref: https://www.calconnect.org/about/technical-committees/tc-calendar/
+    identifier: TC-CALENDAR Charter
+scope:
+- language: en
+  text: 'Improvements and extensions to iCalendar, CalDAV, and iTIP transports, including
+    but not limited to: iCalendar diff/patch, more compact recurrences, extensions
+    to tasks, consensus scheduling, best current practices for iMIP, and iTIP over
+    HTTP (iSchedule).'
+events:
+- type: charter
+  decidedBy:
+    ref: https://relaton.org/units/calconnect/tcc
+    name: Technical Coordination Committee
+    abbreviation: TCC
+  certainty: stated
+sources:
+- feed: calconnect-technical-committees-page
+  page: https://www.calconnect.org/about/technical-committees/
+  at: '2026-12-06T07:53:51Z'
+  sha256: 436fef847e299250b3b7f1919a22a8a265bf6688bcf11f5555ee947325cb1fed
+- feed: org-units-research calconnect.md
+  at: '2026-12-05'

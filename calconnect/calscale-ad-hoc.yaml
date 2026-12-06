@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/calconnect/calscale-ad-hoc
+sdo:
+  ref: https://www.calconnect.org
+  name: CalConnect
+kind:
+  scheme: calconnect
+  concept: Ad-hoc committee
+  shared: ad-hoc-group
+  duration: time-bound
+identifiers:
+- scheme: calconnect
+  notation: CALSCALE Ad Hoc
+  canonical: true
+names:
+- language: en
+  text: CALSCALE Ad Hoc
+status:
+- status: concluded
+  source:
+    feed: calconnect-closed-tcs-page
+    page: https://www.calconnect.org/about/technical-committees/closed-tcs/
+    at: '2026-12-06T07:53:52Z'
+    sha256: 2c901cab12afc5c59732970148e5b3f0a8748e0cfaf30f483af9795898b86bff
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/calconnect/tcc
+scope:
+- language: en
+  text: 'RSCALE for iCalendar: Recurrences in non-Gregorian calendars (included in
+    Closed TCs due to its duration and contributions)'
+events:
+- type: conclusion
+  certainty: stated
+sources:
+- feed: calconnect-closed-tcs-page
+  page: https://www.calconnect.org/about/technical-committees/closed-tcs/
+  at: '2026-12-06T07:53:52Z'
+  sha256: 2c901cab12afc5c59732970148e5b3f0a8748e0cfaf30f483af9795898b86bff
+- feed: org-units-research calconnect.md
+  at: '2026-12-05'

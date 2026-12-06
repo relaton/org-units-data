@@ -1,0 +1,34 @@
+---
+id: https://relaton.org/units/calconnect/ical4j-development
+sdo:
+  ref: https://www.calconnect.org
+  name: CalConnect
+kind:
+  scheme: calconnect
+  concept: Ad-hoc committee
+  shared: ad-hoc-group
+  duration: time-bound
+names:
+- language: en
+  text: iCal4J development
+status:
+- status: active
+  valid:
+    from: '2026-12-06T07:53:51Z'
+  source:
+    feed: calconnect-technical-committees-page
+    page: https://www.calconnect.org/about/technical-committees/
+    at: '2026-12-06T07:53:51Z'
+    sha256: 436fef847e299250b3b7f1919a22a8a265bf6688bcf11f5555ee947325cb1fed
+  certainty: inferred
+scope:
+- language: en
+  text: Develop a CalConnect version of iCal4J usable by all members and drive back
+    into the mainline iCal4J.
+sources:
+- feed: calconnect-technical-committees-page
+  page: https://www.calconnect.org/about/technical-committees/
+  at: '2026-12-06T07:53:51Z'
+  sha256: 436fef847e299250b3b7f1919a22a8a265bf6688bcf11f5555ee947325cb1fed
+- feed: org-units-research calconnect.md
+  at: '2026-12-05'
