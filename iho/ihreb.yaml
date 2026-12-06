@@ -1,0 +1,32 @@
+---
+id: https://relaton.org/units/iho/ihreb
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Editorial board
+  shared: board
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: IHREB
+abbreviations:
+- language: en
+  text: IHREB
+status:
+- status: active
+  source:
+    feed: org-units-research iho.md
+    page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+    at: '2026-12-05'
+  certainty: inferred
+parents:
+- unit:
+    scheme: iho-abbreviation
+    notation: IHR
+sources:
+- feed: org-units-research iho.md
+  page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+  at: '2026-12-05'

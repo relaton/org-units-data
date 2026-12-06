@@ -1,0 +1,64 @@
+---
+id: https://relaton.org/units/iho/ircc
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Inter-Regional Coordination Committee
+  shared: coordination-committee
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: IRCC
+names:
+- language: en
+  text: Inter-Regional Coordination Committee
+abbreviations:
+- language: en
+  text: IRCC
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/ircc
+    at: '2026-12-06T07:32:36Z'
+    sha256: af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c
+  certainty: inferred
+parents:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+posts:
+- role: chair
+  holder:
+    name: Mr Thomas DEHLING (Germany)
+- role: vice-chair
+  holder:
+    name: Ms Jennifer JENCKS (USA)
+- role: secretary
+  holder:
+    name: Director Adam GREENLAND (IHO Secretariat)
+- role: assistant-director
+  holder:
+    name: Assistant Director Leonel MANTEIGAS (IHO Secretariat)
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+scope:
+- language: en
+  text: The Inter-Regional Coordination Committee (Programme 3 of the IHO Work Programme)
+    is the steering committee of the IHO for inter-regional coordination and support.
+    It supervises the IHO Capacity Development Strategy, promotes the wider use and
+    collection of marine data and is responsible for the policy matters related to
+    the Worldwide Electronic Navigational Chart Database (WEND), unless otherwise
+    instructed by the Council.
+sources:
+- feed: iho-web
+  page: https://iho.int/en/ircc
+  at: '2026-12-06T07:32:36Z'
+  sha256: af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c

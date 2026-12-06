@@ -1,0 +1,38 @@
+---
+id: https://relaton.org/units/iho/assembly
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Assembly
+  shared: general-assembly
+  duration: standing
+names:
+- language: en
+  text: IHO Assembly
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/iho-assembly
+    at: '2026-12-06T07:32:32Z'
+    sha256: ccceef77ceaf203ba06c84ca650983ea1a716d7f1d2e59d43155fd0db4b58b45
+  certainty: inferred
+parents:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+scope:
+- language: en
+  text: The Assembly as the main organ of the Organization is formed by the representatives
+    of the Member States. It meets every three years to provide general guidance on
+    the functioning and work of the Organization, as well as taking decisions of technical
+    and administrative nature.
+sources:
+- feed: iho-web
+  page: https://iho.int/en/iho-assembly
+  at: '2026-12-06T07:32:32Z'
+  sha256: ccceef77ceaf203ba06c84ca650983ea1a716d7f1d2e59d43155fd0db4b58b45

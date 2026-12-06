@@ -1,0 +1,49 @@
+---
+id: https://relaton.org/units/iho/ncwg
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: NCWG
+names:
+- language: en
+  text: Nautical Cartography Working Group
+abbreviations:
+- language: en
+  text: NCWG
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/ncwg
+    at: '2026-12-06T07:40:35Z'
+    sha256: 87c7cc2ed023d4e2a62f04cb84af8467d604f8f03b0590dd26c301dc5e25eab4
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/hssc
+events:
+- type: renaming
+  predecessors:
+  - scheme: iho-abbreviation
+    notation: CSPCWG
+  certainty: stated
+sources:
+- feed: iho-web
+  page: https://iho.int/en/ncwg
+  at: '2026-12-06T07:40:35Z'
+  sha256: 87c7cc2ed023d4e2a62f04cb84af8467d604f8f03b0590dd26c301dc5e25eab4
+- feed: iho-web
+  page: https://iho.int/en/hssc
+  at: '2026-12-06T07:32:38Z'
+  sha256: ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042
+- feed: org-units-research iho.md
+  page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+  at: '2026-12-05'

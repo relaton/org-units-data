@@ -1,0 +1,68 @@
+---
+id: https://relaton.org/units/iho/ibsc
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Board / Guiding Committee
+  shared: board
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: IBSC
+names:
+- language: en
+  text: FIG/IHO/ICA International Board on Standards of Competence for Hydrographic
+    Surveyors and Nautical Cartographers
+abbreviations:
+- language: en
+  text: IBSC
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/ibsc
+    at: '2026-12-06T07:40:14Z'
+    sha256: ed881c086c7d457e881cafc6dde65f499665eb7a05100214482295767e9eefa6
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+posts:
+- role: chair
+  holder:
+    name: Mr Sobri SYAWIE (FIG)
+- role: vice-chair
+  holder:
+    name: Professor Emeritus Lysandros TSOULOS (ICA)
+- role: vice-chair
+  holder:
+    name: Cdre. Rod NAIRN (IHO)
+- role: secretary
+  holder:
+    name: Assistant Director Leonel MANTEIGAS (IHO Secretariat)
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+liaisons:
+- target:
+    scheme: organization
+    notation: FIG
+  type: joint
+- target:
+    scheme: organization
+    notation: ICA
+  type: joint
+sources:
+- feed: iho-web
+  page: https://iho.int/en/ibsc
+  at: '2026-12-06T07:40:14Z'
+  sha256: ed881c086c7d457e881cafc6dde65f499665eb7a05100214482295767e9eefa6
+- feed: iho-web
+  page: https://iho.int/en/ircc
+  at: '2026-12-06T07:32:36Z'
+  sha256: af8d1f96c101cc7e9894d898ac30aee23355314cfbb905f784e8cd89c345a22c

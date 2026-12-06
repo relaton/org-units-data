@@ -1,0 +1,58 @@
+---
+id: https://relaton.org/units/iho/hswg
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: HSWG
+names:
+- language: en
+  text: Hydrographic Surveys Working Group
+abbreviations:
+- language: en
+  text: HSWG
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/hswg
+    at: '2026-12-06T07:40:32Z'
+    sha256: 5f91d3db269005a8f75a8f23982e8794c2b4493ff592533a9484774e45acae1c
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/hssc
+posts:
+- role: chair
+  holder:
+    name: Megan GREENAWAY (USA)
+- role: vice-chair
+  holder:
+    name: Carlos Videira MARQUES (Portugal)
+- role: vice-chair
+  holder:
+    name: Jani POTRONEN (Finland)
+- role: secretary
+  holder:
+    name: Lilei LV (China)
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+sources:
+- feed: iho-web
+  page: https://iho.int/en/hswg
+  at: '2026-12-06T07:40:32Z'
+  sha256: 5f91d3db269005a8f75a8f23982e8794c2b4493ff592533a9484774e45acae1c
+- feed: iho-web
+  page: https://iho.int/en/hssc
+  at: '2026-12-06T07:32:38Z'
+  sha256: ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042

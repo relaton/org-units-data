@@ -1,0 +1,65 @@
+---
+id: https://relaton.org/units/iho/wwnws
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Sub-Committee
+  shared: subcommittee
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: WWNWS-SC
+  canonical: true
+- scheme: iho-abbreviation
+  notation: WWNWS
+  canonical: false
+names:
+- language: en
+  text: Sub-Committee on the World-Wide Navigational Warning Service
+abbreviations:
+- language: en
+  text: WWNWS-SC
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/wwnws
+    at: '2026-12-06T07:40:01Z'
+    sha256: 24bf62b4607a4b90b1a6781cd8f08d59201496ab03e584a69fbc73d51c20d163
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+posts:
+- role: chair
+  holder:
+    name: Christopher G JANUS (USA)
+- role: vice-chair
+  holder:
+    name: Trond SKI (Norway)
+- role: secretary
+  holder:
+    name: Assistant Director Sam HARPER (IHO)
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+liaisons:
+- target:
+    scheme: wmo-abbreviation
+    notation: WWMIWS-SubC
+  type: organizational-liaison
+scope:
+- language: en
+  text: To monitor and guide the International Hydrographic Organization (IHO) / International
+    Maritime Organization (IMO) World Wide Navigational Warning Service (WWNWS), which
+    includes NAVAREAs and coastal warnings.
+sources:
+- feed: iho-web
+  page: https://iho.int/en/wwnws
+  at: '2026-12-06T07:40:01Z'
+  sha256: 24bf62b4607a4b90b1a6781cd8f08d59201496ab03e584a69fbc73d51c20d163

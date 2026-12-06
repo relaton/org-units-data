@@ -1,0 +1,57 @@
+---
+id: https://relaton.org/units/iho/twcwg
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Working Group
+  shared: working-group
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: TWCWG
+abbreviations:
+- language: en
+  text: TWCWG
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/twcwg
+    at: '2026-12-06T07:40:43Z'
+    sha256: 3ec0bc0bab821f35a63d0229a724df867ac619825519e8ce51610016e2900739
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/hssc
+posts:
+- role: chair
+  holder:
+    name: Mr Christopher JONES (UK)
+- role: vice-chair
+  holder:
+    name: Ms Ruth FARRE (South Africa)
+- role: secretary
+  holder:
+    name: Assistant Director Sam HARPER (IHO)
+secretariats:
+- organization:
+    ref: https://relaton.org/orgs/iho
+    name: International Hydrographic Organization
+    abbreviation: IHO
+scope:
+- language: en
+  text: The TWCWG is tasked with providing technical advice and coordination on matters
+    related to tides, water levels, currents and vertical datum, including integrated
+    water level/current data models.
+sources:
+- feed: iho-web
+  page: https://iho.int/en/twcwg
+  at: '2026-12-06T07:40:43Z'
+  sha256: 3ec0bc0bab821f35a63d0229a724df867ac619825519e8ce51610016e2900739
+- feed: iho-web
+  page: https://iho.int/en/hssc
+  at: '2026-12-06T07:32:38Z'
+  sha256: ecd1a7f344e1bb413194e6133d416fd006c263bc70695eabd4c0871c82d57042

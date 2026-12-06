@@ -1,0 +1,31 @@
+---
+id: https://relaton.org/units/iho/tscom
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Board / Guiding Committee
+  shared: board
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: TSCOM
+abbreviations:
+- language: en
+  text: TSCOM
+status:
+- status: active
+  source:
+    feed: org-units-research iho.md
+    page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+    at: '2026-12-05'
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/gebco
+sources:
+- feed: org-units-research iho.md
+  page: "~/src/relaton/relaton-iho/lib/relaton_iho/eg.yml"
+  at: '2026-12-05'

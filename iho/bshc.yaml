@@ -1,0 +1,83 @@
+---
+id: https://relaton.org/units/iho/bshc
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Regional Hydrographic Commission
+  shared: regional-commission
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: BSHC
+  canonical: true
+- scheme: iho-abbreviation
+  notation: BHSC
+  canonical: false
+names:
+- language: en
+  text: Baltic Sea Hydrographic Commission
+abbreviations:
+- language: en
+  text: BSHC
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/baltic-sea-hc
+    at: '2026-12-06T07:37:24Z'
+    sha256: 8b18636c95853065d99cc191d8591beeb1fb2eed28a8d5cc6cdcd20ae245e4f3
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+members:
+- member:
+    name: Denmark
+  role: member
+- member:
+    name: Estonia
+  role: member
+- member:
+    name: Finland
+  role: member
+- member:
+    name: Germany
+  role: member
+- member:
+    name: Latvia
+  role: member
+- member:
+    name: Lithuania
+  role: member
+- member:
+    name: Poland
+  role: member
+- member:
+    name: Russian Federation
+  role: member
+- member:
+    name: Sweden
+  role: member
+posts:
+- role: chair
+  holder:
+    name: Mr. Tomas Kolendo (Lithuania)
+- role: vice-chair
+  holder:
+    name: Mr. Thomas Dehling (Germany)
+events:
+- type: formation
+  date: 1983-05
+  certainty: stated
+sources:
+- feed: iho-web
+  page: https://iho.int/en/baltic-sea-hc
+  at: '2026-12-06T07:37:24Z'
+  sha256: 8b18636c95853065d99cc191d8591beeb1fb2eed28a8d5cc6cdcd20ae245e4f3
+- feed: iho-web
+  page: https://iho.int/en/rhcs
+  at: '2026-12-06T07:32:39Z'
+  sha256: 62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1

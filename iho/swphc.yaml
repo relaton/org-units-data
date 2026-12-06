@@ -1,0 +1,92 @@
+---
+id: https://relaton.org/units/iho/swphc
+sdo:
+  ref: https://iho.int
+  name: International Hydrographic Organization
+  abbreviation: IHO
+kind:
+  scheme: iho
+  concept: Regional Hydrographic Commission
+  shared: regional-commission
+  duration: standing
+identifiers:
+- scheme: iho-abbreviation
+  notation: SWPHC
+  canonical: true
+names:
+- language: en
+  text: South West Pacific Hydrographic Commission
+abbreviations:
+- language: en
+  text: SWPHC
+status:
+- status: active
+  source:
+    feed: iho-web
+    page: https://iho.int/en/swphc
+    at: '2026-12-06T07:37:34Z'
+    sha256: d7b55fa9c296cf11bcae7a951d66d69f930462562156513025968138ca31c88b
+  certainty: inferred
+parents:
+- unit:
+    ref: https://relaton.org/units/iho/ircc
+members:
+- member:
+    name: Australia
+  role: member
+- member:
+    name: Fiji
+  role: member
+- member:
+    name: France
+  role: member
+- member:
+    name: Kiribati
+  role: member
+- member:
+    name: New Zealand
+  role: member
+- member:
+    name: Papua New Guinea
+  role: member
+- member:
+    name: Samoa
+  role: member
+- member:
+    name: Solomon Islands
+  role: member
+- member:
+    name: Tonga
+  role: member
+- member:
+    name: UK
+  role: member
+- member:
+    name: USA
+  role: member
+- member:
+    name: Vanuatu
+  role: member
+- member:
+    name: New Caledonia
+  role: observer
+posts:
+- role: chair
+  holder:
+    name: Ms Hilary Thompson (Australia)
+- role: vice-chair
+  holder:
+    name: LCDR Jervis Robinson (Fiji)
+events:
+- type: formation
+  date: 1993-10
+  certainty: stated
+sources:
+- feed: iho-web
+  page: https://iho.int/en/swphc
+  at: '2026-12-06T07:37:34Z'
+  sha256: d7b55fa9c296cf11bcae7a951d66d69f930462562156513025968138ca31c88b
+- feed: iho-web
+  page: https://iho.int/en/rhcs
+  at: '2026-12-06T07:32:39Z'
+  sha256: 62cebbcff6ab5d106e15d6e9e654b4fbb90f52e69046f0188b4358c4ce5058d1
