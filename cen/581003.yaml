@@ -1,0 +1,39 @@
+---
+id: https://relaton.org/units/cen/581003
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: CEN-CENELEC Joint Technical Committee
+  shared: joint-technical-committee
+  duration: standing
+identifiers:
+- scheme: cen-reference
+  notation: CEN/CLC/JTC 3
+  canonical: true
+- scheme: cen-org-id
+  notation: '581003'
+names:
+- language: en
+  text: Quality management and corresponding general aspects for medical devices
+status:
+- status: active
+  source:
+    feed: cen-apex-register
+    page: https://standards.cencenelec.eu/ords/f?p=CEN:6
+    at: '2026-12-06T06:11:27Z'
+    sha256: 4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/cen
+    abbreviation: CEN
+- organization:
+    ref: https://relaton.org/orgs/clc
+    abbreviation: CLC
+sources:
+- feed: cen-apex-register
+  page: https://standards.cencenelec.eu/ords/f?p=CEN:6
+  at: '2026-12-06T06:11:27Z'
+  sha256: 4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b

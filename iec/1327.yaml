@@ -1,0 +1,37 @@
+---
+id: https://relaton.org/units/iec/1327
+sdo:
+  ref: https://www.iec.ch
+  name: IEC
+kind:
+  scheme: iec
+  concept: CISPR and CIS/A … CIS/I
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: iec-reference
+  notation: CIS/A
+  canonical: true
+- scheme: iec-org-id
+  notation: '1327'
+names:
+- language: en
+  text: Radio-interference measurements and statistical methods
+status:
+- status: active
+  source:
+    feed: iec-committee-list
+    page: https://www.iec.ch/technical-committees-and-subcommittees
+    at: '2026-12-06T06:13:09Z'
+    sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/iec/1298
+    scheme: iec-reference
+    notation: CISPR
+sources:
+- feed: iec-committee-list
+  page: https://www.iec.ch/technical-committees-and-subcommittees
+  at: '2026-12-06T06:13:09Z'
+  sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777

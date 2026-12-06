@@ -1,0 +1,40 @@
+---
+id: https://relaton.org/units/cen/1955227
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: CEN Workshop
+  shared: workshop
+  duration: time-bound
+identifiers:
+- scheme: cen-reference
+  notation: CEN/WS PFT
+  canonical: true
+- scheme: cen-org-id
+  notation: '1955227'
+names:
+- language: en
+  text: Police firearms technologies
+status:
+- status: concluded
+  valid:
+    from: '2017-02-21'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: conclusion
+  date: '2017-02-21'
+  decision:
+    identifier: "2017-02-21: WS disbanded on Secretary request to dataservice on 2017-02-21.\r\n\r\n2015-01-21 EMA: CEN/WS created as per AI 's request to dataservice on 2015-01-21."
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

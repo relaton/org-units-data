@@ -1,0 +1,40 @@
+---
+id: https://relaton.org/units/cen/2838662
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: CEN Workshop
+  shared: workshop
+  duration: time-bound
+identifiers:
+- scheme: cen-reference
+  notation: CEN/WS 111
+  canonical: true
+- scheme: cen-org-id
+  notation: '2838662'
+names:
+- language: en
+  text: Guidelines for Micro-SMEs on GDPR Compliance
+status:
+- status: concluded
+  valid:
+    from: '2020-09-16'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: conclusion
+  date: '2020-09-16'
+  decision:
+    identifier: '2020-09-16 (data): Kick off meeting on 2020-09-14'
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

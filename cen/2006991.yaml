@@ -1,0 +1,43 @@
+---
+id: https://relaton.org/units/cen/2006991
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: CEN Workshop
+  shared: workshop
+  duration: time-bound
+identifiers:
+- scheme: cen-reference
+  notation: CEN/WS 080
+  canonical: true
+- scheme: cen-org-id
+  notation: '2006991'
+names:
+- language: en
+  text: Humanitarian Mine Action
+status:
+- status: concluded
+  valid:
+    from: '2017-02-01'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: conclusion
+  date: '2017-02-01'
+  decidedBy:
+    name: CEN Technical Board
+    abbreviation: BT
+  decision:
+    identifier: BT C2/2015
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

@@ -1,0 +1,36 @@
+---
+id: https://relaton.org/units/iec/23364
+sdo:
+  ref: https://www.iec.ch
+  name: IEC
+kind:
+  scheme: iec
+  concept: Project committee
+  shared: project-committee
+  duration: time-bound
+identifiers:
+- scheme: iec-reference
+  notation: PC 127
+  canonical: true
+- scheme: iec-org-id
+  notation: '23364'
+names:
+- language: en
+  text: Low-voltage auxiliary power systems for electric power stations and substations
+status:
+- status: active
+  source:
+    feed: iec-committee-list
+    page: https://www.iec.ch/technical-committees-and-subcommittees
+    at: '2026-12-06T06:13:09Z'
+    sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/iec
+    abbreviation: IEC
+sources:
+- feed: iec-committee-list
+  page: https://www.iec.ch/technical-committees-and-subcommittees
+  at: '2026-12-06T06:13:09Z'
+  sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777

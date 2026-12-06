@@ -1,0 +1,40 @@
+---
+id: https://relaton.org/units/cen/1170121
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: CEN Workshop
+  shared: workshop
+  duration: time-bound
+identifiers:
+- scheme: cen-reference
+  notation: CEN/WS 074
+  canonical: true
+- scheme: cen-org-id
+  notation: '1170121'
+names:
+- language: en
+  text: GoT-HOMBRE
+status:
+- status: concluded
+  valid:
+    from: '2015-01-19'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: conclusion
+  date: '2015-01-19'
+  decision:
+    identifier: "2015-01-19 GVN: WS closed as CWA 16833  has been published in December 2014.\r\n\r\n2014-04-04 EMA: Mrs Körfer added as secretary following e-mail from MO sent to dataservice on 2014-04-03.\r\n\r\n2013-10-10 EMA: Sub-Sector S24 added as per MO request (2013-10-10 in dataservice)"
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

@@ -1,0 +1,48 @@
+---
+id: https://relaton.org/units/cen/2584849
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: CEN Workshop
+  shared: workshop
+  duration: time-bound
+identifiers:
+- scheme: cen-reference
+  notation: CEN/CLC/WS 017
+  canonical: true
+- scheme: cen-org-id
+  notation: '2584849'
+names:
+- language: en
+  text: Development of a GALILEO enabled label
+status:
+- status: concluded
+  valid:
+    from: '2026-04-07'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/cen
+    abbreviation: CEN
+- organization:
+    ref: https://relaton.org/orgs/clc
+    abbreviation: CLC
+events:
+- type: conclusion
+  date: '2026-04-07'
+  decision:
+    identifier: '2026-04-07 CVT: Workshop disbanded at the request of WS secretary,
+      Mr Jiminez, on 3/4/2026.'
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

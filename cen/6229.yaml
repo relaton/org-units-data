@@ -1,0 +1,42 @@
+---
+id: https://relaton.org/units/cen/6229
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: Technical Committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: cen-reference
+  notation: CEN/TC 248
+  canonical: true
+- scheme: cen-org-id
+  notation: '6229'
+names:
+- language: en
+  text: Textiles and textile products
+status:
+- status: active
+  source:
+    feed: cen-apex-register
+    page: https://standards.cencenelec.eu/ords/f?p=CEN:6
+    at: '2026-12-06T06:11:27Z'
+    sha256: 4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b
+  certainty: stated
+events:
+- type: replacement
+  date: '2019-02-13'
+  decision:
+    identifier: '2019-02-13: TC 382 disbanded - WI transferred to CEN/TC 248'
+  predecessors:
+  - ref: https://relaton.org/units/cen/637692
+    scheme: cen-reference
+    notation: CEN/TC 382
+  certainty: stated
+sources:
+- feed: cen-apex-register
+  page: https://standards.cencenelec.eu/ords/f?p=CEN:6
+  at: '2026-12-06T06:11:27Z'
+  sha256: 4e8ab5b96ee0a24aaa428f91015c983f99b39efa0d5c3cf44348bf6aba0b958b

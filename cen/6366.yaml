@@ -1,0 +1,43 @@
+---
+id: https://relaton.org/units/cen/6366
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: Technical Committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: cen-reference
+  notation: ECISS/TC 30
+  canonical: true
+- scheme: cen-org-id
+  notation: '6366'
+names:
+- language: en
+  text: Steel wires
+status:
+- status: replaced
+  valid:
+    from: '2010-04-20'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: replacement
+  date: '2010-04-20'
+  decision:
+    identifier: "2010-04-20 EMA: ECISS/TC 30 became ECISS/TC 106 following the restructuration.\r\n\r\n2007-03-31  Made \"active\" per ECISS/TC 30 resolution C1/2007.\r\n2001-06-14  Chairman appointment by Res C1/2001 of ECISS/TC 30. Start Date: 2001-05-18 . End Date: 2004-05-18."
+  successors:
+  - scheme: cen-reference
+    notation: ECISS/TC 106
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

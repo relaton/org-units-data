@@ -1,0 +1,44 @@
+---
+id: https://relaton.org/units/cen/6361
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: Technical Committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: cen-reference
+  notation: ECISS/TC 24
+  canonical: true
+- scheme: cen-org-id
+  notation: '6361'
+names:
+- language: en
+  text: Electrical steel sheet and strip qualities - Qualities, dimensions, tolerances
+    and specific tests
+status:
+- status: replaced
+  valid:
+    from: '2010-04-20'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: replacement
+  date: '2010-04-20'
+  decision:
+    identifier: '2010-04-20 EMA: ECISS/TC 24 became ECISS/TC 108 following the restructuration.'
+  successors:
+  - scheme: cen-reference
+    notation: ECISS/TC 108
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

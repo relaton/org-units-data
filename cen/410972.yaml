@@ -1,0 +1,40 @@
+---
+id: https://relaton.org/units/cen/410972
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: CEN Workshop
+  shared: workshop
+  duration: time-bound
+identifiers:
+- scheme: cen-reference
+  notation: CEN/WS eCAT
+  canonical: true
+- scheme: cen-org-id
+  notation: '410972'
+names:
+- language: en
+  text: eCataloguing (Multilingual catalogue strategies for ecommerce and ebusiness
+status:
+- status: concluded
+  valid:
+    from: '2017-02-06'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: conclusion
+  date: '2017-02-06'
+  decision:
+    identifier: "2017-02-06: Disbanded on PM (AD) request to dataservice on 2017-02-02.\r\n\r\n2011-02-03 EMA: WS reactivated following e-mail from BG sent to tcminares on 2011-02-03.\r\n\r\n2009-09-29 EMA: WS eCAT disbanded following e-mail from BG (see e-mail in WI WSCAT007 folder under Current)."
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

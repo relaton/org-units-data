@@ -1,0 +1,49 @@
+---
+id: https://relaton.org/units/iec/tc-98
+sdo:
+  ref: https://www.iec.ch
+  name: IEC
+kind:
+  scheme: iec
+  concept: Technical committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: iec-reference
+  notation: TC 98
+  canonical: true
+names:
+- language: en
+  text: Electrical insulation systems (EIS)
+status:
+- status: replaced
+  valid:
+    from: 2005-05
+  source:
+    feed: iec-committee-list
+    page: https://www.iec.ch/technical-committees-and-subcommittees
+    at: '2026-12-06T06:13:09Z'
+    sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/iec
+    abbreviation: IEC
+events:
+- type: replacement
+  date: 2005-05
+  decidedBy:
+    name: Standardization Management Board
+    abbreviation: SMB
+  decision:
+    identifier: see SMB/3019/QP and SMB/3019A/RV
+  successors:
+  - ref: https://relaton.org/units/iec/1310
+    scheme: iec-reference
+    notation: TC 112
+  certainty: stated
+sources:
+- feed: iec-committee-list
+  page: https://www.iec.ch/technical-committees-and-subcommittees
+  at: '2026-12-06T06:13:09Z'
+  sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777

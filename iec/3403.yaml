@@ -1,0 +1,39 @@
+---
+id: https://relaton.org/units/iec/3403
+sdo:
+  ref: https://www.iec.ch
+  name: IEC
+kind:
+  scheme: iec
+  concept: Subcommittee
+  shared: subcommittee
+  duration: standing
+identifiers:
+- scheme: iec-reference
+  notation: ISO/IEC JTC 1/SC 29
+  canonical: true
+- scheme: iso-reference
+  notation: ISO/IEC JTC 1/SC 29
+- scheme: iec-org-id
+  notation: '3403'
+names:
+- language: en
+  text: Coding of audio, picture, multimedia and hypermedia information
+status:
+- status: active
+  source:
+    feed: iec-committee-list
+    page: https://www.iec.ch/technical-committees-and-subcommittees
+    at: '2026-12-06T06:13:09Z'
+    sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/iec/3387
+    scheme: iec-reference
+    notation: ISO/IEC JTC 1
+sources:
+- feed: iec-committee-list
+  page: https://www.iec.ch/technical-committees-and-subcommittees
+  at: '2026-12-06T06:13:09Z'
+  sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777

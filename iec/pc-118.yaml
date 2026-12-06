@@ -1,0 +1,45 @@
+---
+id: https://relaton.org/units/iec/pc-118
+sdo:
+  ref: https://www.iec.ch
+  name: IEC
+kind:
+  scheme: iec
+  concept: Project committee
+  shared: project-committee
+  duration: time-bound
+identifiers:
+- scheme: iec-reference
+  notation: PC 118
+  canonical: true
+names:
+- language: en
+  text: Smart grid user interface
+status:
+- status: concluded
+  valid:
+    from: 2018-03
+  source:
+    feed: iec-committee-list
+    page: https://www.iec.ch/technical-committees-and-subcommittees
+    at: '2026-12-06T06:13:09Z'
+    sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/iec
+    abbreviation: IEC
+events:
+- type: conclusion
+  date: 2018-03
+  decidedBy:
+    name: Standardization Management Board
+    abbreviation: SMB
+  decision:
+    identifier: DECISION 2018/03
+  certainty: stated
+sources:
+- feed: iec-committee-list
+  page: https://www.iec.ch/technical-committees-and-subcommittees
+  at: '2026-12-06T06:13:09Z'
+  sha256: 2a138241657bf89733eb3bd42723a8fb792ef02d26a3acecf185010ade53c777

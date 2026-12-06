@@ -1,0 +1,40 @@
+---
+id: https://relaton.org/units/cen/6273
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: Technical Committee
+  shared: technical-committee
+  duration: standing
+identifiers:
+- scheme: cen-reference
+  notation: CEN/TC 292
+  canonical: true
+- scheme: cen-org-id
+  notation: '6273'
+names:
+- language: en
+  text: Characterization of waste
+status:
+- status: concluded
+  valid:
+    from: '2015-12-22'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: conclusion
+  date: '2015-12-22'
+  decision:
+    identifier: "2015-12-22 EMA: CEN/TC 292 agreed to a TC cooperation with CEN/TC 444 (see tcminares on 2015-12-15).\r\n\r\n2014-11-24 EMA: Mr Lamé appointed as chairperson as from 2015-01-01 as per Decision 848 taken on 2014-10-23. End: 2021-01-01.\r\n\r\n2014-07-15 EMA: CEN/TC 292 approved the Liaison with CERAME-UNIE (see Decision 826/2014 taken on 2014-07-03).\r\n\r\n2012-05-24 EMA: Liaison with CEN/TC 352 agreed through resolution 754 taken on 2012-05-22.\r\n\r\nChairman re-appointment by Res. 332/2001 of CEN/TC 292. Start Date: 2001-09-16 . End Date: 2004-09-15. (Note by STDSUP, 2001-11-19)."
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe

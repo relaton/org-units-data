@@ -1,0 +1,40 @@
+---
+id: https://relaton.org/units/cen/779115
+sdo:
+  ref: https://www.cencenelec.eu
+  name: CEN
+kind:
+  scheme: cen
+  concept: CEN Workshop
+  shared: workshop
+  duration: time-bound
+identifiers:
+- scheme: cen-reference
+  notation: CEN/WS 060
+  canonical: true
+- scheme: cen-org-id
+  notation: '779115'
+names:
+- language: en
+  text: Framework For Consumer Rental Conditions
+status:
+- status: concluded
+  valid:
+    from: '2011-11-22'
+  source:
+    feed: cen-apex-register-disbanded
+    page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+    at: '2026-12-06T06:11:27Z'
+    sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
+  certainty: stated
+events:
+- type: conclusion
+  date: '2011-11-22'
+  decision:
+    identifier: "2011-11-22 GVN: WS disbanded following e-mail from F. Wanson sent to dataservice on 2011-11-17\r\n2010-07-06 EMA: Following e-mail from A. Hamel sent to dataservice on 2010-07-01, Mr. Fauroux is secretary and Mr. Petitjean is chairperson of this WS.\r\n2010-06-22 EMA: WS created following e-mail from GLG sent to dataservice on 2010-06-18."
+  certainty: stated
+sources:
+- feed: cen-apex-register-disbanded
+  page: https://standards.cencenelec.eu/ords/f?p=205:6:::::FSP_DISB,FSP_LANG_ID:YES,25
+  at: '2026-12-06T06:11:27Z'
+  sha256: 9a81a911ae9323dfd41dd26318504dc082bef4ace4a18859970270bfcacfd3fe
