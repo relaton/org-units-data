@@ -54,7 +54,7 @@ A unit present in the previous snapshot and absent from the new one keeps its re
 | ISO | 810 | `iso_technical_committees.jsonl` (ISO Open Data) | 2026-12-06T04:38:51Z | f162244792 |
 | IETF | 1356 | datatracker `group` API, 1614 groups (258 held by the exclusions scheme as not units) | 2026-12-06T04:39:07Z | f162244792 |
 | IEC | 372 | the committee list and its disbanded table, read from the Internet Archive capture of 2026-07-15 13:00:50 UTC (`https://web.archive.org/web/20260715130050id_/https://www.iec.ch/technical-committees-and-subcommittees`; the live page answers a WAF challenge): 222 current and 150 disbanded rows, transcribed as the parser reads them | 2026-12-06T06:33:34Z | ff5a5363ee |
-| CEN and CENELEC | 1065 | the APEX register read live with a session: 617 active rows and the 448 disbanded rows with their notes | 2026-12-06 | 0bb0d457bd |
+| CEN | 1065 | the APEX register of CEN read live with a session: 617 active rows and the 448 disbanded rows with their notes; the CENELEC register is not read, and every record here is a body of the CEN register | 2026-12-06 | 0bb0d457bd |
 | 3GPP | 34 | the TSG and working group pages, the Closed Groups page, the PCG and MCC pages and the 33 histories of officials, read as 39 page readings (`readings/3gpp/`, fetched 2026-12-06T06:14:27Z): 1,137 officer posts | 2026-12-06T06:14:27Z | dc33b6cd18 |
 | OGC | 97 | the standards working group and domain working group registers and the two area taxonomies of the WordPress REST API, read live (62 and 35 records); the state, the vote and the roster are not published as data and are stated by the procedures' default, with the certainty `inferred` | 2026-12-06 | 1856b44921 |
 | ITU-T | 230 | the structure ITU publishes per study period: the study groups pages of the two periods the lists application serves and their structure and management lists, the focus groups pages (in operation and concluded), the two pages that state the mergers, read live: 19 study groups, 40 working parties, 154 questions, 15 focus groups, TSAG and SCV | 2026-12-06T07:14:58Z | 0db2928c69 |
@@ -76,7 +76,7 @@ The text of a record is the text of the feed as published: a title a body publis
 
 This snapshot holds **4,442 records**: the feeds and registers of six bodies, ITU's two sectors, and the twelve bodies that publish no register.
 
-One kind is reported by its records rather than guessed: `CEN/SS nnn` (105 records), because the expansion of SS is not established. A reported kind is a finding about the register, not an error in the record.
+Kinds the scheme holds no term for are reported by their records rather than guessed — 145 records in all, counted from the records' own diagnostics: 132 CEN records in 26 words (`CEN/SS nnn`, 105 of them, because the expansion of SS is not established, and 27 records in 25 other words), 5 NIST, 4 OIML, 3 BSI and 1 JISC record. A reported kind is a finding about the register, not an error in the record.
 
 A structure list of an ITU-T study group names more than its working parties and its questions; the rows that are neither (regional groups, joint coordination activities, correspondence groups, ad hoc groups) are set aside on a full run with a count — 138 rows on this snapshot, of which about 90 are designations of units no page of the sector records elsewhere. Their recording is relaton/relaton's to extend, not a defect of this register.
 

@@ -5,7 +5,7 @@ sdo:
   name: NIST
 kind:
   scheme: nist
-  concept: Major Programs in the site menu
+  concept: Major Program
   shared: program
 identifiers:
 - scheme: nist-unit-name
