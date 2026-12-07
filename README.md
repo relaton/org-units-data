@@ -76,7 +76,7 @@ The text of a record is the text of the feed as published: a title a body publis
 
 This snapshot holds **4,488 records**: the feeds and registers of six bodies, ITU's two sectors, and the twelve bodies that publish no register.
 
-Kinds the scheme holds no term for are reported by their records rather than guessed — 145 records in all, counted from the records' own diagnostics: 132 CEN records in 26 words (`CEN/SS nnn`, 105 of them, because the expansion of SS is not established, and 27 records in 25 other words), 5 NIST, 4 OIML, 3 BSI and 1 JISC record. A reported kind is a finding about the register, not an error in the record.
+Kinds the scheme holds no term for are reported by their records rather than guessed — 127 CEN records in 21 words, counted from the records' own diagnostics: `CEN/SS nnn`, 105 of them, because the expansion of SS is not established; `CLC` and `Guides`, 2 each, and `ASD-STAN`, whose kind is not established; and 17 AECMA and ASD sector designations that state a subject and no kind. A reported kind is a finding about the register, not an error in the record. Three BSI mirror committees report a `mirror-of` liaison that the liaison types hold no value for: that is a function of a document, and where a function lives is a decision still open (the critique's D4).
 
 A structure list of an ITU-T study group names more than its working parties and its questions: its regional groups, joint coordination activities and groups, ad hoc groups, intersector rapporteur groups and correspondence groups are units of their own since relaton/relaton#710, and a run now sets aside only the headings of the structure tables and the page's own `Other` rows — 50 rows on this snapshot.
 

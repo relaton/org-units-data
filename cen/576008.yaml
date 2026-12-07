@@ -6,6 +6,8 @@ sdo:
 kind:
   scheme: cen
   concept: '246'
+  shared: working-group
+  duration: time-bound
 identifiers:
 - scheme: cen-reference
   notation: CEN/TC JWG 229/246

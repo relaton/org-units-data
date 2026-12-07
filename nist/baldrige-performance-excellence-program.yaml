@@ -6,6 +6,7 @@ sdo:
 kind:
   scheme: nist
   concept: Program
+  duration: time-bound
   shared: program
 identifiers:
 - scheme: nist-path

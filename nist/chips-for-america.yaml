@@ -6,6 +6,7 @@ sdo:
 kind:
   scheme: nist
   concept: Major Program
+  duration: time-bound
   shared: program
 identifiers:
 - scheme: nist-unit-name

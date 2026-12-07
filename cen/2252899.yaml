@@ -6,6 +6,8 @@ sdo:
 kind:
   scheme: cen
   concept: CG-SG
+  shared: coordination-group
+  duration: standing
 identifiers:
 - scheme: cen-reference
   notation: CEN/CLC/ETSI/CG-SG
