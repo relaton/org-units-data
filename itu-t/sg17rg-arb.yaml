@@ -1,0 +1,57 @@
+---
+id: https://relaton.org/units/itu-t/sg17rg-arb
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: RG
+  shared: regional-group
+  duration: standing
+identifiers:
+- notation: SG17RG-ARB
+names:
+- language: en
+  text: ITU-T Study Group 17 Regional Group for Arab Region
+  valid:
+    from: '2022'
+    to: '2024'
+- language: en
+  text: ITU-T SG17 Regional Group for Arab Region
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: SG17RG-ARB
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=17
+    at: '2026-12-07T03:02:34Z'
+    sha256: 7a9e5dd4544a4ab9ffa055bae6941e9ca0f0608ce65112842dd4f8ccc34fbe71
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=18
+    at: '2026-12-07T03:02:34Z'
+    sha256: 6c35b1799ae72d4eea607c3d6a2d460451a2c5b3aafca779874b47d5a85ecbf5
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/sg17
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=18
+  at: '2026-12-07T03:02:34Z'
+  sha256: 6c35b1799ae72d4eea607c3d6a2d460451a2c5b3aafca779874b47d5a85ecbf5

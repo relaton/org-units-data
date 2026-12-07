@@ -5,7 +5,7 @@ sdo:
   name: ITU
 kind:
   scheme: itu
-  concept: Focus Group
+  concept: FG
   shared: focus-group
   duration: time-bound
 identifiers:
@@ -13,19 +13,35 @@ identifiers:
   notation: FG-EAI
 names:
 - language: en
+  text: ITU Focus Group on Embodied AI for Multimedia Technologies
+  valid:
+    from: '2025'
+    to: '2028'
+- language: en
   text: Focus Group on Embodied Artificial Intelligence for Multimedia Technologies
 abbreviations:
 - language: en
   text: FG-EAI
 status:
 - status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=21&Period=18
+    at: '2026-12-07T03:02:34Z'
+    sha256: 9bfa231ebe85fde7c2d7af19d859a05156fe9e30f6e757adfe49242e00b5ff29
+  certainty: stated
+- status: active
   valid:
     from: 2026-02
   source:
     feed: itu-t-focusgroups
     page: https://www.itu.int/en/ITU-T/focusgroups/Pages/default.aspx
-    at: '2026-12-06T07:14:58Z'
-    sha256: 499b466091e6cd1c526a245180268b0a22f91ffdefbeae93490694c8c4cd647c
+    at: '2026-12-07T03:02:34Z'
+    sha256: '09b77ad88efe4bf98e750a520ecfd4719200ddcbbe14e28f5c7d72338d5c53a6'
   certainty: stated
 parents:
 - unit:
@@ -35,7 +51,7 @@ events:
   date: 2026-02
   certainty: stated
 sources:
-- feed: itu-t-focusgroups
-  page: https://www.itu.int/en/ITU-T/focusgroups/Pages/default.aspx
-  at: '2026-12-06T07:14:58Z'
-  sha256: 499b466091e6cd1c526a245180268b0a22f91ffdefbeae93490694c8c4cd647c
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=21&Period=18
+  at: '2026-12-07T03:02:34Z'
+  sha256: 9bfa231ebe85fde7c2d7af19d859a05156fe9e30f6e757adfe49242e00b5ff29

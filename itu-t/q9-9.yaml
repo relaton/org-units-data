@@ -31,8 +31,8 @@ status:
   source:
     feed: itu-list-sgstructure
     page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=09&Period=17
-    at: '2026-12-06T07:14:58Z'
-    sha256: 89a5c027f48ac59ab9198bc5fe3866c1d6d9c5657dbe0eded58ab6baef5d269c
+    at: '2026-12-07T03:02:34Z'
+    sha256: b6ccb804dab546eef81eca6a6aceb9fc54256a6453df2bc432c2610f029f2357
   certainty: stated
 parents:
 - unit:
@@ -40,5 +40,5 @@ parents:
 sources:
 - feed: itu-list-sgstructure
   page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=09&Period=17
-  at: '2026-12-06T07:14:58Z'
-  sha256: 89a5c027f48ac59ab9198bc5fe3866c1d6d9c5657dbe0eded58ab6baef5d269c
+  at: '2026-12-07T03:02:34Z'
+  sha256: b6ccb804dab546eef81eca6a6aceb9fc54256a6453df2bc432c2610f029f2357

@@ -1,0 +1,52 @@
+---
+id: https://relaton.org/units/itu-t/qsdg
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: QSDG
+  shared: working-group
+  duration: time-bound
+identifiers:
+- notation: QSDG
+names:
+- language: en
+  text: Quality of Service Development Group
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: QSDG
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=12&Period=17
+    at: '2026-12-07T03:02:34Z'
+    sha256: 0c20ca6fa332c12163d900067449d38eb888f3db59b7e3c0b827382be5b2e1c9
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=12&Period=18
+    at: '2026-12-07T03:02:34Z'
+    sha256: ca331f22e11f34947b79a1f258b09b781b77477cc97a4835e1abd4f1179ec9b6
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/sg12
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=12&Period=18
+  at: '2026-12-07T03:02:34Z'
+  sha256: ca331f22e11f34947b79a1f258b09b781b77477cc97a4835e1abd4f1179ec9b6

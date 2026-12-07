@@ -24,8 +24,8 @@ status:
   source:
     feed: itu-t-focusgroups
     page: https://www.itu.int/en/ITU-T/focusgroups/Pages/default.aspx
-    at: '2026-12-06T07:14:58Z'
-    sha256: 499b466091e6cd1c526a245180268b0a22f91ffdefbeae93490694c8c4cd647c
+    at: '2026-12-07T03:02:34Z'
+    sha256: '09b77ad88efe4bf98e750a520ecfd4719200ddcbbe14e28f5c7d72338d5c53a6'
   certainty: stated
 parents:
 - unit:
@@ -37,5 +37,5 @@ events:
 sources:
 - feed: itu-t-focusgroups
   page: https://www.itu.int/en/ITU-T/focusgroups/Pages/default.aspx
-  at: '2026-12-06T07:14:58Z'
-  sha256: 499b466091e6cd1c526a245180268b0a22f91ffdefbeae93490694c8c4cd647c
+  at: '2026-12-07T03:02:34Z'
+  sha256: '09b77ad88efe4bf98e750a520ecfd4719200ddcbbe14e28f5c7d72338d5c53a6'

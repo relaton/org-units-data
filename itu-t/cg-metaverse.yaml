@@ -1,0 +1,41 @@
+---
+id: https://relaton.org/units/itu-t/cg-metaverse
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: CG
+  shared: correspondence-group
+  duration: time-bound
+identifiers:
+- notation: CG-Metaverse
+names:
+- language: en
+  text: SG16 Correspondence group on metaverse
+  valid:
+    from: '2022'
+    to: '2024'
+abbreviations:
+- language: en
+  text: CG-Metaverse
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=16&Period=17
+    at: '2026-12-07T03:02:34Z'
+    sha256: 86f7514edfd7f2b42eaafcfb216e0b650f43683ccae0d0004028b6b718efe9ef
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/sg16
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=16&Period=17
+  at: '2026-12-07T03:02:34Z'
+  sha256: 86f7514edfd7f2b42eaafcfb216e0b650f43683ccae0d0004028b6b718efe9ef

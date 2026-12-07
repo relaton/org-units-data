@@ -1,0 +1,57 @@
+---
+id: https://relaton.org/units/itu-t/sg2rg-afr
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: RG
+  shared: regional-group
+  duration: standing
+identifiers:
+- notation: SG2RG-AFR
+names:
+- language: en
+  text: Regional Group for the Africa Region
+  valid:
+    from: '2022'
+    to: '2024'
+- language: en
+  text: ITU-T SG2 Regional Group for the Africa Region
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: SG2RG-AFR
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=02&Period=17
+    at: '2026-12-07T03:02:34Z'
+    sha256: 3cccc3529d2e61833102f2aed0c49eeeb7c4c79a604723215f98296cf6962c09
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=02&Period=18
+    at: '2026-12-07T03:02:34Z'
+    sha256: 3db1757c6c294722205ee294796e4a427c70f632a7da8874373af871cd54728b
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/sg2
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=02&Period=18
+  at: '2026-12-07T03:02:34Z'
+  sha256: 3db1757c6c294722205ee294796e4a427c70f632a7da8874373af871cd54728b
