@@ -1,5 +1,10 @@
 ---
 id: https://relaton.org/units/itu-r/sg9
+schema_version: 1.0.0
+generated_by:
+  relaton: 3.1.27
+  parser: Relaton::Org::Parsers::Itu
+  at: '2026-12-07T15:28:22Z'
 sdo:
   ref: https://www.itu.int
   name: ITU
@@ -11,9 +16,19 @@ kind:
 identifiers:
 - scheme: itu-r-sg
   notation: SG 9
+  source:
+    feed: itu-r-disbanded-groups
+    page: https://www.itu.int/en/ITU-R/study-groups/Pages/Disbanded-Groups.aspx
+    at: '2026-12-07T15:28:22Z'
+    sha256: 81c4b4154e3c9a63a2ed9484c1a553654982d7ab6201cf0b9acd38116d416a78
 names:
 - language: en
   text: Fixed service
+  source:
+    feed: itu-r-disbanded-groups
+    page: https://www.itu.int/en/ITU-R/study-groups/Pages/Disbanded-Groups.aspx
+    at: '2026-12-07T15:28:22Z'
+    sha256: 81c4b4154e3c9a63a2ed9484c1a553654982d7ab6201cf0b9acd38116d416a78
 abbreviations:
 - language: en
   text: SG 9
@@ -22,19 +37,24 @@ status:
   source:
     feed: itu-r-disbanded-groups
     page: https://www.itu.int/en/ITU-R/study-groups/Pages/Disbanded-Groups.aspx
-    at: '2026-12-06T07:16:06Z'
-    sha256: fbe175a4139eb07dc1fb731aad3c73982573b4401b209bbffe2c6eb4b2fb47e7
+    at: '2026-12-07T15:28:22Z'
+    sha256: 81c4b4154e3c9a63a2ed9484c1a553654982d7ab6201cf0b9acd38116d416a78
   certainty: stated
 parents:
 - organization:
     ref: https://relaton.org/orgs/itu-r
     name: Radiocommunication Sector
     abbreviation: ITU-R
+  source:
+    feed: itu-r-disbanded-groups
+    page: https://www.itu.int/en/ITU-R/study-groups/Pages/Disbanded-Groups.aspx
+    at: '2026-12-07T15:28:22Z'
+    sha256: 81c4b4154e3c9a63a2ed9484c1a553654982d7ab6201cf0b9acd38116d416a78
 events:
 - type: state-change
   certainty: stated
 sources:
 - feed: itu-r-disbanded-groups
   page: https://www.itu.int/en/ITU-R/study-groups/Pages/Disbanded-Groups.aspx
-  at: '2026-12-06T07:16:06Z'
-  sha256: fbe175a4139eb07dc1fb731aad3c73982573b4401b209bbffe2c6eb4b2fb47e7
+  at: '2026-12-07T15:28:22Z'
+  sha256: 81c4b4154e3c9a63a2ed9484c1a553654982d7ab6201cf0b9acd38116d416a78

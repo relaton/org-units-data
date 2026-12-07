@@ -1,5 +1,10 @@
 ---
 id: https://relaton.org/units/itu-r/wp-3k
+schema_version: 1.0.0
+generated_by:
+  relaton: 3.1.27
+  parser: Relaton::Org::Parsers::Itu
+  at: '2026-12-07T15:28:22Z'
 sdo:
   ref: https://www.itu.int
   name: ITU
@@ -11,12 +16,22 @@ kind:
 identifiers:
 - scheme: itu-r-wp
   notation: WP 3K
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg3
+    at: '2026-12-07T15:28:22Z'
+    sha256: 67f0264654dfb44ecc0a73feded2b57e6ce0bbc771aba3898d4825e73a17e117
 names:
 - language: en
   text: Radio-wave propagation prediction for point-to-area propagation paths
   valid:
     from: '2023'
     to: '2027'
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg3
+    at: '2026-12-07T15:28:22Z'
+    sha256: 67f0264654dfb44ecc0a73feded2b57e6ce0bbc771aba3898d4825e73a17e117
 abbreviations:
 - language: en
   text: WP 3K
@@ -29,14 +44,19 @@ status:
   source:
     feed: itu-r-studygroups
     page: https://www.itu.int/en/ITU-R/study-groups/rsg3
-    at: '2026-12-06T07:16:06Z'
-    sha256: d398065fe2f429601dc26228f14fa3d7a72fd965359b78f568b5fca74f5eadb3
+    at: '2026-12-07T15:28:22Z'
+    sha256: 67f0264654dfb44ecc0a73feded2b57e6ce0bbc771aba3898d4825e73a17e117
   certainty: stated
 parents:
 - unit:
     ref: https://relaton.org/units/itu-r/sg3
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg3
+    at: '2026-12-07T15:28:22Z'
+    sha256: 67f0264654dfb44ecc0a73feded2b57e6ce0bbc771aba3898d4825e73a17e117
 sources:
 - feed: itu-r-studygroups
   page: https://www.itu.int/en/ITU-R/study-groups/rsg3
-  at: '2026-12-06T07:16:06Z'
-  sha256: d398065fe2f429601dc26228f14fa3d7a72fd965359b78f568b5fca74f5eadb3
+  at: '2026-12-07T15:28:22Z'
+  sha256: 67f0264654dfb44ecc0a73feded2b57e6ce0bbc771aba3898d4825e73a17e117
