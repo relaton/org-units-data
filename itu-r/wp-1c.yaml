@@ -1,5 +1,10 @@
 ---
 id: https://relaton.org/units/itu-r/wp-1c
+schema_version: 1.0.0
+generated_by:
+  relaton: 3.1.27
+  parser: Relaton::Org::Parsers::Itu
+  at: '2026-12-07T15:28:22Z'
 sdo:
   ref: https://www.itu.int
   name: ITU
@@ -11,12 +16,22 @@ kind:
 identifiers:
 - scheme: itu-r-wp
   notation: WP 1C
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg1
+    at: '2026-12-07T15:28:22Z'
+    sha256: 4b95d29cdf5b9d82b53f66cd6a0bacd8968ce254f962248e8c5f5f9efa3d0ec4
 names:
 - language: en
   text: Spectrum monitoring
   valid:
     from: '2023'
     to: '2027'
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg1
+    at: '2026-12-07T15:28:22Z'
+    sha256: 4b95d29cdf5b9d82b53f66cd6a0bacd8968ce254f962248e8c5f5f9efa3d0ec4
 abbreviations:
 - language: en
   text: WP 1C
@@ -29,14 +44,19 @@ status:
   source:
     feed: itu-r-studygroups
     page: https://www.itu.int/en/ITU-R/study-groups/rsg1
-    at: '2026-12-06T07:16:06Z'
-    sha256: '078101966d2d63e6386edd084349eca6878a670c80dddb02c2973d95e8f72180'
+    at: '2026-12-07T15:28:22Z'
+    sha256: 4b95d29cdf5b9d82b53f66cd6a0bacd8968ce254f962248e8c5f5f9efa3d0ec4
   certainty: stated
 parents:
 - unit:
     ref: https://relaton.org/units/itu-r/sg1
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg1
+    at: '2026-12-07T15:28:22Z'
+    sha256: 4b95d29cdf5b9d82b53f66cd6a0bacd8968ce254f962248e8c5f5f9efa3d0ec4
 sources:
 - feed: itu-r-studygroups
   page: https://www.itu.int/en/ITU-R/study-groups/rsg1
-  at: '2026-12-06T07:16:06Z'
-  sha256: '078101966d2d63e6386edd084349eca6878a670c80dddb02c2973d95e8f72180'
+  at: '2026-12-07T15:28:22Z'
+  sha256: 4b95d29cdf5b9d82b53f66cd6a0bacd8968ce254f962248e8c5f5f9efa3d0ec4

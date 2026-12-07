@@ -1,5 +1,10 @@
 ---
 id: https://relaton.org/units/itu-r/wp-4b
+schema_version: 1.0.0
+generated_by:
+  relaton: 3.1.27
+  parser: Relaton::Org::Parsers::Itu
+  at: '2026-12-07T15:28:22Z'
 sdo:
   ref: https://www.itu.int
   name: ITU
@@ -11,6 +16,11 @@ kind:
 identifiers:
 - scheme: itu-r-wp
   notation: WP 4B
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg4
+    at: '2026-12-07T15:28:22Z'
+    sha256: c7cf814d5c6842c1431b8d9c20989aa6a804854c184e98e6451168faa8ebfdb9
 names:
 - language: en
   text: Systems, air interfaces, performance and availability objectives for FSS,
@@ -18,6 +28,11 @@ names:
   valid:
     from: '2023'
     to: '2027'
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg4
+    at: '2026-12-07T15:28:22Z'
+    sha256: c7cf814d5c6842c1431b8d9c20989aa6a804854c184e98e6451168faa8ebfdb9
 abbreviations:
 - language: en
   text: WP 4B
@@ -30,14 +45,19 @@ status:
   source:
     feed: itu-r-studygroups
     page: https://www.itu.int/en/ITU-R/study-groups/rsg4
-    at: '2026-12-06T07:16:06Z'
-    sha256: 71f37207fbb645504810b5fe6263384dd1ac89c686beb91b9262fc83ec604314
+    at: '2026-12-07T15:28:22Z'
+    sha256: c7cf814d5c6842c1431b8d9c20989aa6a804854c184e98e6451168faa8ebfdb9
   certainty: stated
 parents:
 - unit:
     ref: https://relaton.org/units/itu-r/sg4
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg4
+    at: '2026-12-07T15:28:22Z'
+    sha256: c7cf814d5c6842c1431b8d9c20989aa6a804854c184e98e6451168faa8ebfdb9
 sources:
 - feed: itu-r-studygroups
   page: https://www.itu.int/en/ITU-R/study-groups/rsg4
-  at: '2026-12-06T07:16:06Z'
-  sha256: 71f37207fbb645504810b5fe6263384dd1ac89c686beb91b9262fc83ec604314
+  at: '2026-12-07T15:28:22Z'
+  sha256: c7cf814d5c6842c1431b8d9c20989aa6a804854c184e98e6451168faa8ebfdb9

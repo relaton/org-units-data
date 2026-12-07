@@ -1,5 +1,10 @@
 ---
 id: https://relaton.org/units/itu-r/wp-6a
+schema_version: 1.0.0
+generated_by:
+  relaton: 3.1.27
+  parser: Relaton::Org::Parsers::Itu
+  at: '2026-12-07T15:28:22Z'
 sdo:
   ref: https://www.itu.int
   name: ITU
@@ -11,12 +16,22 @@ kind:
 identifiers:
 - scheme: itu-r-wp
   notation: WP 6A
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg6
+    at: '2026-12-07T15:28:22Z'
+    sha256: 0fbd04dc6b4bc4cab1e2def4a582e2e869eb72163da8a1b060541907f7ede1a1
 names:
 - language: en
   text: Terrestrial broadcasting delivery
   valid:
     from: '2023'
     to: '2027'
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg6
+    at: '2026-12-07T15:28:22Z'
+    sha256: 0fbd04dc6b4bc4cab1e2def4a582e2e869eb72163da8a1b060541907f7ede1a1
 abbreviations:
 - language: en
   text: WP 6A
@@ -29,14 +44,19 @@ status:
   source:
     feed: itu-r-studygroups
     page: https://www.itu.int/en/ITU-R/study-groups/rsg6
-    at: '2026-12-06T07:16:06Z'
-    sha256: c8a190bcb7cec7738cbf587d79fa592fbd918e14083bdbce06411d28fe8cbd28
+    at: '2026-12-07T15:28:22Z'
+    sha256: 0fbd04dc6b4bc4cab1e2def4a582e2e869eb72163da8a1b060541907f7ede1a1
   certainty: stated
 parents:
 - unit:
     ref: https://relaton.org/units/itu-r/sg6
+  source:
+    feed: itu-r-studygroups
+    page: https://www.itu.int/en/ITU-R/study-groups/rsg6
+    at: '2026-12-07T15:28:22Z'
+    sha256: 0fbd04dc6b4bc4cab1e2def4a582e2e869eb72163da8a1b060541907f7ede1a1
 sources:
 - feed: itu-r-studygroups
   page: https://www.itu.int/en/ITU-R/study-groups/rsg6
-  at: '2026-12-06T07:16:06Z'
-  sha256: c8a190bcb7cec7738cbf587d79fa592fbd918e14083bdbce06411d28fe8cbd28
+  at: '2026-12-07T15:28:22Z'
+  sha256: 0fbd04dc6b4bc4cab1e2def4a582e2e869eb72163da8a1b060541907f7ede1a1
