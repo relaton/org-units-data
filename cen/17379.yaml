@@ -6,6 +6,8 @@ sdo:
 kind:
   scheme: cen
   concept: JTF
+  shared: task-group
+  duration: time-bound
 identifiers:
 - scheme: cen-reference
   notation: CEN/CLC/JTF PE

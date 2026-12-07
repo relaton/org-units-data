@@ -6,6 +6,8 @@ sdo:
 kind:
   scheme: cen
   concept: SF-SSCC
+  shared: forum
+  duration: standing
 identifiers:
 - scheme: cen-reference
   notation: CEN/CLC/ETSI/SF-SSCC

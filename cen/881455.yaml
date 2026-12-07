@@ -6,6 +6,8 @@ sdo:
 kind:
   scheme: cen
   concept: SMCG
+  shared: coordination-group
+  duration: standing
 identifiers:
 - scheme: cen-reference
   notation: CEN/CLC/ETSI/SMCG
