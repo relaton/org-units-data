@@ -1,0 +1,57 @@
+---
+id: https://relaton.org/units/itu-t/sg3rg-eecat
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: RG
+  shared: regional-group
+  duration: standing
+identifiers:
+- notation: SG3RG-EECAT
+names:
+- language: en
+  text: SG3 Regional Group for Eastern Europe, Central Asia and Transcaucasia
+  valid:
+    from: '2022'
+    to: '2024'
+- language: en
+  text: ITU-T SG3 Regional Group for Eastern Europe, Central Asia and Transcaucasia
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: SG3RG-EECAT
+status:
+- status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=03&Period=17
+    at: '2026-12-07T03:02:34Z'
+    sha256: 2aaae49cb87e10bd059213595fa336703188038819e185313ffa62b71b8b8c73
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=03&Period=18
+    at: '2026-12-07T03:02:34Z'
+    sha256: 6e3488a8750f0718d2e860d2ca8b4fda795aaf3e108eb3403c1651c62a6f66d7
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/sg3
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=03&Period=18
+  at: '2026-12-07T03:02:34Z'
+  sha256: 6e3488a8750f0718d2e860d2ca8b4fda795aaf3e108eb3403c1651c62a6f66d7

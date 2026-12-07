@@ -1,0 +1,44 @@
+---
+id: https://relaton.org/units/itu-t/jca-iot-dt-and-ssc-c
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: JCA
+  shared: coordination-group
+  duration: standing
+identifiers:
+- notation: JCA-IoT, DT and SSC&C
+names:
+- language: en
+  text: Joint Coordination Activity on Internet of Things, digital twins and smart
+    sustainable cities and communities
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: JCA-IoT, DT and SSC&C
+status:
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=20&Period=18
+    at: '2026-12-07T03:02:34Z'
+    sha256: 9bfd5db43d4434eac1fba40207f7e639f846070e91ef0cc628fbbaa06d5b6478
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/itu-t
+    name: Telecommunication Standardization Sector
+    abbreviation: ITU-T
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=20&Period=18
+  at: '2026-12-07T03:02:34Z'
+  sha256: 9bfd5db43d4434eac1fba40207f7e639f846070e91ef0cc628fbbaa06d5b6478

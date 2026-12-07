@@ -1,0 +1,41 @@
+---
+id: https://relaton.org/units/itu-t/ahg-fqs
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: AHG
+  shared: ad-hoc-group
+  duration: time-bound
+identifiers:
+- notation: AHG-FQS
+names:
+- language: en
+  text: SG21 Ad hoc Group on future questions structure
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: AHG-FQS
+status:
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=21&Period=18
+    at: '2026-12-07T03:02:34Z'
+    sha256: 9bfa231ebe85fde7c2d7af19d859a05156fe9e30f6e757adfe49242e00b5ff29
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/sg21
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=21&Period=18
+  at: '2026-12-07T03:02:34Z'
+  sha256: 9bfa231ebe85fde7c2d7af19d859a05156fe9e30f6e757adfe49242e00b5ff29

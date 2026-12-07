@@ -1,0 +1,41 @@
+---
+id: https://relaton.org/units/itu-t/sg15rg-afr
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: RG
+  shared: regional-group
+  duration: standing
+identifiers:
+- notation: SG15RG-AFR
+names:
+- language: en
+  text: ITU-T SG15 Regional Group for Africa
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: SG15RG-AFR
+status:
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=15&Period=18
+    at: '2026-12-07T03:02:34Z'
+    sha256: 43ea28ea7a351a67e98a090c675b007f2e22ead22945018d96dccf1144d9a72b
+  certainty: stated
+parents:
+- unit:
+    ref: https://relaton.org/units/itu-t/sg15
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=15&Period=18
+  at: '2026-12-07T03:02:34Z'
+  sha256: 43ea28ea7a351a67e98a090c675b007f2e22ead22945018d96dccf1144d9a72b

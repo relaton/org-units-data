@@ -34,8 +34,8 @@ status:
   source:
     feed: itu-t-studygroups
     page: https://www.itu.int/en/ITU-T/studygroups/2022-2024/Pages/default.aspx
-    at: '2026-12-06T07:14:58Z'
-    sha256: cb8c7da91fbb01fe6547d9201ae65520dbee472f521bf033b7f4ede2d6d69b7b
+    at: '2026-12-07T03:02:34Z'
+    sha256: 3f082efac8f177069de5bc56d8bd9494442bb996b8da64270555cda4ed7a40d6
   certainty: stated
 - status: active
   period: 2025-2028
@@ -45,8 +45,8 @@ status:
   source:
     feed: itu-t-studygroups
     page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
-    at: '2026-12-06T07:14:58Z'
-    sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+    at: '2026-12-07T03:02:34Z'
+    sha256: 421b86bf05766f5cdede1eb0246bbd02ecf8c22b001700266ddf7e240ec64318
   certainty: stated
 parents:
 - organization:
@@ -435,13 +435,13 @@ posts:
 sources:
 - feed: itu-t-studygroups
   page: https://www.itu.int/en/ITU-T/studygroups/Pages/default.aspx
-  at: '2026-12-06T07:14:58Z'
-  sha256: 0f8d9f1c3ccaf8b3794ed78091803a4eec9706074da52bf4117fd3f2d80591f2
+  at: '2026-12-07T03:02:34Z'
+  sha256: 421b86bf05766f5cdede1eb0246bbd02ecf8c22b001700266ddf7e240ec64318
 - feed: itu-list-mgmt
   page: https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=20&Period=18
-  at: '2026-12-06T07:14:58Z'
-  sha256: 7704fae4cfdbf73b6d5c926dd7ed40b0ffbe0958e3b66c7275a51c1d09b91090
+  at: '2026-12-07T03:02:34Z'
+  sha256: f19d333cc76b32ec787b0b456e094a0eb337461380cffbb24ecdda5fd8ea64f0
 - feed: itu-list-mgmt
   page: https://www.itu.int/net4/ITU-T/lists/mgmt.aspx?Group=20&Period=17
-  at: '2026-12-06T07:14:58Z'
-  sha256: '01441951804d7b9d66f77ee1f888fb8cf9019298ec552659a8a6c095e25740bc'
+  at: '2026-12-07T03:02:34Z'
+  sha256: b12ec8781830fa766d993c55ec47109d140bbc2233c804d934b2e2416c7cb986

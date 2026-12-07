@@ -57,7 +57,7 @@ A unit present in the previous snapshot and absent from the new one keeps its re
 | CEN | 1065 | the APEX register of CEN read live with a session: 617 active rows and the 448 disbanded rows with their notes; the CENELEC register is not read, and every record here is a body of the CEN register | 2026-12-06 | 0bb0d457bd |
 | 3GPP | 34 | the TSG and working group pages, the Closed Groups page, the PCG and MCC pages and the 33 histories of officials, read as 39 page readings (`readings/3gpp/`, fetched 2026-12-06T06:14:27Z): 1,137 officer posts | 2026-12-06T06:14:27Z | dc33b6cd18 |
 | OGC | 97 | the standards working group and domain working group registers and the two area taxonomies of the WordPress REST API, read live (62 and 35 records); the state, the vote and the roster are not published as data and are stated by the procedures' default, with the certainty `inferred` | 2026-12-06 | 1856b44921 |
-| ITU-T | 230 | the structure ITU publishes per study period: the study groups pages of the two periods the lists application serves and their structure and management lists, the focus groups pages (in operation and concluded), the two pages that state the mergers, read live: 19 study groups, 40 working parties, 154 questions, 15 focus groups, TSAG and SCV | 2026-12-06T07:14:58Z | 0db2928c69 |
+| ITU-T | 276 | the structure ITU publishes per study period: the study groups pages of the two periods the lists application serves and their structure and management lists, the focus groups pages (in operation and concluded), the two pages that state the mergers, read live: 19 study groups, 40 working parties, 154 questions, 15 focus groups, 28 regional groups, 6 joint coordination activities and groups, 6 ad hoc groups, 2 intersector rapporteur groups, and TSAG, SCV, CASC, QSDG, JVET and CG-Metaverse | 2026-12-07T03:02:34Z | edae811b4 |
 | ITU-R | 54 | the study groups page of study period 2023-2027, the page of each of its six study groups (21 working parties), the joint task groups and the Disbanded Groups page, read live; the leadership query answers a plain fetch with an access-policy page, so the register carries no post | 2026-12-06T07:16:06Z | 0db2928c69 |
 | IHO | 51 | the IHO site read live (38 pages) and the relaton-iho data file for the facts no page states: the Assembly, Council, IRCC, HSSC, the regional hydrographic commissions, the working groups and the project teams | 2026-12-06T07:40:45Z | 0db2928c69 |
 | IALA | 16 | the IALA site read live (7 pages): the General Assembly, Council, the technical committees, the working groups and the task forces | 2026-12-06T07:43:42Z | 0db2928c69 |
@@ -74,11 +74,11 @@ A unit present in the previous snapshot and absent from the new one keeps its re
 
 The text of a record is the text of the feed as published: a title a body publishes between quotation marks is carried between quotation marks.
 
-This snapshot holds **4,442 records**: the feeds and registers of six bodies, ITU's two sectors, and the twelve bodies that publish no register.
+This snapshot holds **4,488 records**: the feeds and registers of six bodies, ITU's two sectors, and the twelve bodies that publish no register.
 
 Kinds the scheme holds no term for are reported by their records rather than guessed — 145 records in all, counted from the records' own diagnostics: 132 CEN records in 26 words (`CEN/SS nnn`, 105 of them, because the expansion of SS is not established, and 27 records in 25 other words), 5 NIST, 4 OIML, 3 BSI and 1 JISC record. A reported kind is a finding about the register, not an error in the record.
 
-A structure list of an ITU-T study group names more than its working parties and its questions; the rows that are neither (regional groups, joint coordination activities, correspondence groups, ad hoc groups) are set aside on a full run with a count — 138 rows on this snapshot, of which about 90 are designations of units no page of the sector records elsewhere. Their recording is relaton/relaton's to extend, not a defect of this register.
+A structure list of an ITU-T study group names more than its working parties and its questions: its regional groups, joint coordination activities and groups, ad hoc groups, intersector rapporteur groups and correspondence groups are units of their own since relaton/relaton#710, and a run now sets aside only the headings of the structure tables and the page's own `Other` rows — 50 rows on this snapshot.
 
 ## Rulings in force
 

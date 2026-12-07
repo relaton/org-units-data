@@ -5,7 +5,7 @@ sdo:
   name: ITU
 kind:
   scheme: itu
-  concept: Focus Group
+  concept: FG
   shared: focus-group
   duration: time-bound
 identifiers:
@@ -13,19 +13,46 @@ identifiers:
   notation: FG-TIDA
 names:
 - language: en
+  text: ITU-T Focus Group on Trust and Identity for Humans and Agentic A
+  valid:
+    from: '2025'
+    to: '2028'
+- language: en
   text: Focus Group on Trust and Identity for Humans and Agentic AI
 abbreviations:
 - language: en
   text: FG-TIDA
 status:
 - status: active
+  period: 2022-2024
+  valid:
+    from: '2022'
+    to: '2024'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=17
+    at: '2026-12-07T03:02:34Z'
+    sha256: 7a9e5dd4544a4ab9ffa055bae6941e9ca0f0608ce65112842dd4f8ccc34fbe71
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=18
+    at: '2026-12-07T03:02:34Z'
+    sha256: 6c35b1799ae72d4eea607c3d6a2d460451a2c5b3aafca779874b47d5a85ecbf5
+  certainty: stated
+- status: active
   valid:
     from: 2026-06
   source:
     feed: itu-t-focusgroups
     page: https://www.itu.int/en/ITU-T/focusgroups/Pages/default.aspx
-    at: '2026-12-06T07:14:58Z'
-    sha256: 499b466091e6cd1c526a245180268b0a22f91ffdefbeae93490694c8c4cd647c
+    at: '2026-12-07T03:02:34Z'
+    sha256: '09b77ad88efe4bf98e750a520ecfd4719200ddcbbe14e28f5c7d72338d5c53a6'
   certainty: stated
 parents:
 - unit:
@@ -35,7 +62,7 @@ events:
   date: 2026-06
   certainty: stated
 sources:
-- feed: itu-t-focusgroups
-  page: https://www.itu.int/en/ITU-T/focusgroups/Pages/default.aspx
-  at: '2026-12-06T07:14:58Z'
-  sha256: 499b466091e6cd1c526a245180268b0a22f91ffdefbeae93490694c8c4cd647c
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=18
+  at: '2026-12-07T03:02:34Z'
+  sha256: 6c35b1799ae72d4eea607c3d6a2d460451a2c5b3aafca779874b47d5a85ecbf5

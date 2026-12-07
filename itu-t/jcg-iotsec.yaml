@@ -1,0 +1,54 @@
+---
+id: https://relaton.org/units/itu-t/jcg-iotsec
+sdo:
+  ref: https://www.itu.int
+  name: ITU
+kind:
+  scheme: itu
+  concept: JCG
+  shared: coordination-group
+  duration: standing
+identifiers:
+- notation: JCG-IoTSec
+names:
+- language: en
+  text: Joint Correspondence Group on IoT Security
+  valid:
+    from: '2025'
+    to: '2028'
+abbreviations:
+- language: en
+  text: JCG-IoTSec
+status:
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=18
+    at: '2026-12-07T03:02:34Z'
+    sha256: 6c35b1799ae72d4eea607c3d6a2d460451a2c5b3aafca779874b47d5a85ecbf5
+  certainty: stated
+- status: active
+  period: 2025-2028
+  valid:
+    from: '2025'
+    to: '2028'
+  source:
+    feed: itu-list-sgstructure
+    page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=20&Period=18
+    at: '2026-12-07T03:02:34Z'
+    sha256: 9bfd5db43d4434eac1fba40207f7e639f846070e91ef0cc628fbbaa06d5b6478
+  certainty: stated
+parents:
+- organization:
+    ref: https://relaton.org/orgs/itu-t
+    name: Telecommunication Standardization Sector
+    abbreviation: ITU-T
+sources:
+- feed: itu-list-sgstructure
+  page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=18
+  at: '2026-12-07T03:02:34Z'
+  sha256: 6c35b1799ae72d4eea607c3d6a2d460451a2c5b3aafca779874b47d5a85ecbf5

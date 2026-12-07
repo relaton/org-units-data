@@ -29,8 +29,8 @@ status:
   source:
     feed: itu-list-sgstructure
     page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=17
-    at: '2026-12-06T07:14:58Z'
-    sha256: 0d8866cefda4ecb0a79f1d34b3390a20f6ac56739e8505a25b31a14bb5fbe6db
+    at: '2026-12-07T03:02:34Z'
+    sha256: 7a9e5dd4544a4ab9ffa055bae6941e9ca0f0608ce65112842dd4f8ccc34fbe71
   certainty: stated
 - status: active
   period: 2025-2028
@@ -40,8 +40,8 @@ status:
   source:
     feed: itu-list-sgstructure
     page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=18
-    at: '2026-12-06T07:14:58Z'
-    sha256: 2973628914ba59bbfe6cd03a861a71d8de41941593456d2b71cfbde3709995f6
+    at: '2026-12-07T03:02:34Z'
+    sha256: 6c35b1799ae72d4eea607c3d6a2d460451a2c5b3aafca779874b47d5a85ecbf5
   certainty: stated
 parents:
 - unit:
@@ -49,5 +49,5 @@ parents:
 sources:
 - feed: itu-list-sgstructure
   page: https://www.itu.int/net4/ITU-T/lists/sgstructure.aspx?Group=17&Period=18
-  at: '2026-12-06T07:14:58Z'
-  sha256: 2973628914ba59bbfe6cd03a861a71d8de41941593456d2b71cfbde3709995f6
+  at: '2026-12-07T03:02:34Z'
+  sha256: 6c35b1799ae72d4eea607c3d6a2d460451a2c5b3aafca779874b47d5a85ecbf5
